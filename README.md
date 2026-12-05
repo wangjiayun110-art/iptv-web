@@ -4,13 +4,13 @@
 
 ## 订阅地址
 
-- **直链版（推荐）**：https://wangjiayun110-art.github.io/iptv-web/live.m3u
+- **直链版（推荐）**：https://yleo.de5.net/live.m3u
   - 140+ 频道：央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片，带台标与 EPG 节目单
   - 支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器
-- **P2P 版（酷9 专用）**：https://wangjiayun110-art.github.io/iptv-web/tvbus.m3u
+- **P2P 版（酷9 专用）**：https://yleo.de5.net/tvbus.m3u
   - 642 台 tvbus P2P 源（含台湾、日本全台），须用酷9播放器导入 P2P 协议观看
 
-站点首页：https://wangjiayun110-art.github.io/iptv-web/
+站点首页：https://yleo.de5.net/
 
 ## 自动更新
 
