@@ -1,593 +1,181 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="免费IPTV直播源导航 - 港台央视卫视直播源，支持PotPlayer、VLC、nPlayer等播放器 | 每日更新">
-    <title>IPTV导航 - 港台央视卫视直播源</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
-        :root {
-            --primary: #6366f1;
-            --primary-hover: #818cf8;
-            --secondary: #8b5cf6;
-            --accent: #06b6d4;
-            --success: #10b981;
-            --warning: #f59e0b;
-            --danger: #ef4444;
-            --bg-dark: #0f172a;
-            --bg-darker: #020617;
-            --bg-card: rgba(30, 41, 59, 0.8);
-            --bg-card-hover: rgba(51, 65, 85, 0.9);
-            --text-primary: #f1f5f9;
-            --text-secondary: #94a3b8;
-            --text-muted: #64748b;
-            --border-color: rgba(148, 163, 184, 0.2);
-            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
-            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-            --shadow-glow: 0 0 30px rgba(99, 102, 241, 0.3);
-            --gradient-primary: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #06b6d4 100%);
-            --gradient-success: linear-gradient(135deg, #10b981 0%, #059669 100%);
-        }
-
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            background: linear-gradient(135deg, #0f172a 0%, #020617 50%, #0f172a 100%);
-            min-height: 100vh;
-            color: var(--text-primary);
-            line-height: 1.7;
-            overflow-x: hidden;
-        }
-
-        /* Animated Background */
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: 
-                radial-gradient(circle at 20% 20%, rgba(99, 102, 241, 0.15) 0%, transparent 40%),
-                radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.15) 0%, transparent 40%),
-                radial-gradient(circle at 50% 50%, rgba(6, 182, 212, 0.1) 0%, transparent 50%);
-            z-index: -1;
-            animation: bgPulse 15s ease-in-out infinite;
-        }
-
-        @keyframes bgPulse {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.7; }
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* Header */
-        .header {
-            text-align: center;
-            padding: 50px 0 30px;
-            position: relative;
-        }
-
-        .header h1 {
-            font-size: clamp(2.2rem, 7vw, 3.5rem);
-            margin-bottom: 12px;
-            background: var(--gradient-primary);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            animation: titleGlow 3s ease-in-out infinite;
-        }
-
-        @keyframes titleGlow {
-            0%, 100% { filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.5)); }
-            50% { filter: drop-shadow(0 0 20px rgba(139, 92, 246, 0.7)); }
-        }
-
-        .header p {
-            color: var(--text-secondary);
-            font-size: 1.15rem;
-            max-width: 600px;
-            margin: 0 auto 25px;
-        }
-
-        .tag {
-            display: inline-block;
-            background: rgba(99, 102, 241, 0.2);
-            border: 1px solid rgba(99, 102, 241, 0.3);
-            padding: 6px 16px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            color: var(--primary-hover);
-            margin-bottom: 20px;
-        }
-
-        /* Stats Row */
-        .stats {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-            margin-bottom: 35px;
-        }
-
-        .stat-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 16px 28px;
-            text-align: center;
-            backdrop-filter: blur(10px);
-            transition: all 0.3s ease;
-            min-width: 140px;
-        }
-
-        .stat-card:hover {
-            transform: translateY(-3px);
-            border-color: var(--primary);
-            box-shadow: var(--shadow-glow);
-        }
-
-        .stat-card.success {
-            background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(5, 150, 105, 0.15) 100%);
-            border-color: rgba(16, 185, 129, 0.4);
-        }
-
-        .stat-value {
-            font-size: 1.8rem;
-            font-weight: 700;
-            background: var(--gradient-primary);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .stat-card.success .stat-value {
-            background: var(--gradient-success);
-            -webkit-background-clip: text;
-            background-clip: text;
-        }
-
-        .stat-label {
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            margin-top: 4px;
-        }
-
-        /* Search */
-        .search-box {
-            max-width: 550px;
-            margin: 0 auto 40px;
-            position: relative;
-        }
-
-        .search-box input {
-            width: 100%;
-            padding: 16px 50px 16px 20px;
-            border: 2px solid var(--border-color);
-            border-radius: 14px;
-            background: var(--bg-card);
-            color: var(--text-primary);
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            backdrop-filter: blur(10px);
-        }
-
-        .search-box input:focus {
-            outline: none;
-            border-color: var(--primary);
-            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
-        }
-
-        .search-box .icon {
-            position: absolute;
-            right: 18px;
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--text-muted);
-        }
-
-        /* Section */
-        .section {
-            margin-bottom: 28px;
-            animation: fadeIn 0.5s ease;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(15px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .section h2 {
-            font-size: 1.3rem;
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-
-        .section h2 .count {
-            background: var(--primary);
-            color: white;
-            font-size: 0.8rem;
-            padding: 4px 12px;
-            border-radius: 12px;
-            font-weight: 600;
-        }
-
-        /* Hero Section - Featured */
-        .hero-section {
-            background: linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(6, 182, 212, 0.12) 100%);
-            border: 2px solid rgba(16, 185, 129, 0.4);
-            border-radius: 20px;
-            padding: 28px;
-            margin-bottom: 35px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero-section::before {
-            content: '🏆';
-            position: absolute;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            font-size: 5rem;
-            opacity: 0.15;
-        }
-
-        .hero-section h2 {
-            color: var(--success);
-            font-size: 1.5rem;
-        }
-
-        .hero-section h2 .count {
-            background: var(--success);
-        }
-
-        .hero-desc {
-            color: var(--text-secondary);
-            margin-bottom: 18px;
-            font-size: 1rem;
-        }
-
-        .btn-group {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 12px 24px;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            border: none;
-            background: var(--gradient-primary);
-            color: white;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
-        }
-
-        .btn.success {
-            background: var(--gradient-success);
-        }
-
-        .btn.success:hover {
-            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
-        }
-
-        .btn-outline {
-            background: transparent;
-            border: 2px solid var(--border-color);
-            color: var(--text-primary);
-        }
-
-        .btn-outline:hover {
-            border-color: var(--primary);
-            background: rgba(99, 102, 241, 0.1);
-        }
-
-        /* Link Cards */
-        .link-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 14px;
-            padding: 16px 20px;
-            margin-bottom: 14px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .link-card::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 4px;
-            background: var(--gradient-primary);
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
-
-        .link-card:hover {
-            background: var(--bg-card-hover);
-            transform: translateX(4px);
-            border-color: rgba(99, 102, 241, 0.3);
-        }
-
-        .link-card:hover::before {
-            opacity: 1;
-        }
-
-        .link-card .name {
-            font-weight: 600;
-            margin-bottom: 6px;
-            font-size: 1rem;
-        }
-
-        .link-card .url {
-            font-size: 0.82rem;
-            color: var(--text-muted);
-            word-break: break-all;
-            display: none;
-            margin-top: 10px;
-            padding-top: 10px;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .link-card.show .url {
-            display: block;
-        }
-
-        .link-card .hint {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            margin-top: 8px;
-        }
-
-        /* Tutorial Section */
-        .tutorial {
-            background: var(--bg-card);
-            border-radius: 16px;
-            padding: 24px;
-            margin-top: 40px;
-        }
-
-        .tutorial h3 {
-            margin-bottom: 16px;
-            font-size: 1.2rem;
-        }
-
-        .tutorial-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 16px;
-        }
-
-        .tutorial-item {
-            background: rgba(0, 0, 0, 0.2);
-            border-radius: 12px;
-            padding: 16px;
-            text-align: center;
-        }
-
-        .tutorial-item .icon {
-            font-size: 2rem;
-            margin-bottom: 8px;
-        }
-
-        .tutorial-item .title {
-            font-weight: 600;
-            margin-bottom: 4px;
-        }
-
-        .tutorial-item .desc {
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-        }
-
-        /* Footer */
-        .footer {
-            text-align: center;
-            padding: 40px 0;
-            margin-top: 50px;
-            border-top: 1px solid var(--border-color);
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-
-        .footer a {
-            color: var(--primary-hover);
-            text-decoration: none;
-        }
-
-        /* Responsive */
-        @media (max-width: 600px) {
-            .stats { gap: 12px; }
-            .stat-card { min-width: 100px; padding: 12px 16px; }
-            .stat-value { font-size: 1.4rem; }
-            .btn-group { flex-direction: column; }
-            .btn { justify-content: center; }
-            .hero-section { padding: 20px; }
-            .hero-section::before { font-size: 3rem; right: 10px; }
-        }
-
-        /* Hidden */
-        .hidden { display: none !important; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreeTV 免费直播源 - 港台直播源 m3u 免费订阅 | 央视卫视台湾香港电视直播</title>
+<meta name="description" content="FreeTV 免费直播源：港台直播源 m3u 免费订阅，含翡翠台、民视新闻、东森电影、凤凰中文、CCTV、卫视等 140+ 频道，每日自动检测更新。支持 TiviMate、VLC、酷9、PotPlayer 导入。">
+<meta name="keywords" content="免费直播源,港台直播源,m3u订阅,IPTV直播源,翡翠台直播,台湾电视直播,免费电视直播源">
+<meta property="og:title" content="FreeTV 免费直播源 - 港台直播源 m3u 免费订阅">
+<meta property="og:description" content="140+ 频道免费订阅：央视卫视、港澳台、新闻、电影、纪录片，每日自动更新。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 60px}
+header{padding:44px 0 10px;text-align:center}
+header h1{font-size:2.2rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);margin-top:6px}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px 0 6px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 18px;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:var(--accent)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.adslot{border:1px dashed var(--border);border-radius:12px;padding:14px;text-align:center;color:var(--muted);margin:18px 0;font-size:.9rem;background:rgba(56,189,248,.04)}
+.adslot a{font-weight:700}
+h2{margin:34px 0 14px;font-size:1.35rem;border-left:4px solid var(--accent);padding-left:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);font-size:.92rem}
+.suburl{display:flex;gap:8px;margin-top:12px}
+.suburl input{flex:1;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:9px 10px;font-size:.82rem;min-width:0}
+button{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f;border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer;white-space:nowrap}
+button:active{opacity:.85}
+.tag{display:inline-block;background:var(--card2);border:1px solid var(--border);border-radius:20px;padding:2px 10px;font-size:.75rem;color:var(--muted);margin:2px 2px 0 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
+.step b.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#04121f;align-items:center;justify-content:center;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.92rem}
+.group{margin-top:22px}
+.group h3{font-size:1.05rem;margin-bottom:10px;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ch{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px;display:flex;align-items:center;gap:8px;font-size:.85rem}
+.ch img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:6px;flex:none}
+.dot{width:8px;height:8px;border-radius:50%;background:#64748b;flex:none;margin-left:auto}
+.dot.on{background:var(--ok)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.qr{width:150px;height:150px;border:1px dashed var(--border);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.8rem;text-align:center;margin:10px auto;background:var(--bg)}
+ul{padding-left:20px;color:var(--muted);font-size:.92rem}
+footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
+.lang{position:fixed;top:12px;right:12px;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:20px;padding:6px 14px;cursor:pointer;z-index:9}
+.updated{color:var(--muted);font-size:.85rem;text-align:center}
+</style>
 </head>
 <body>
-    <div class="container">
-        <header class="header">
-            <div class="tag">✨ 每日自动验证更新</div>
-            <h1>📺 IPTV 直播源导航</h1>
-            <p>免费港台央视卫视电视频道 · 每日更新</p>
-        </header>
+<button class="lang" id="langBtn">繁體</button>
+<div class="wrap">
+<header>
+<h1>📺 FreeTV <span data-t="免费直播源">免费直播源</span></h1>
+<p data-t="港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片 · 每日自动检测更新">港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片 · 每日自动检测更新</p>
+<div class="stats">
+<div class="stat"><b id="stTotal">-</b><span data-t="精选频道">精选频道</span></div>
+<div class="stat"><b id="stAlive">-</b><span data-t="今日检测可播">今日检测可播</span></div>
+<div class="stat"><b>642</b><span data-t="P2P 频道（酷9）">P2P 频道（酷9）</span></div>
+<div class="stat"><b>0 元</b><span data-t="完全免费">完全免费</span></div>
+</div>
+<p class="updated" id="updated"></p>
+</header>
 
-        <div class="stats">
-            <div class="stat-card success">
-                <div class="stat-value">100+</div>
-                <div class="stat-label">精选频道</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-value">每日</div>
-                <div class="stat-label">更新</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-value">HD</div>
-                <div class="stat-label">高清画质</div>
-            </div>
-        </div>
+<div class="adslot">🔥 <span data-t="看港台台卡顿？试试高速线路">看港台台卡顿？试试高速线路</span> · <a href="#" id="adLink" rel="nofollow sponsored">AD</a> <span data-t="（广告位）">（广告位）</span></div>
 
-        <div class="search-box">
-            <input type="text" id="searchInput" placeholder="🔍 搜索频道名称..." oninput="filterChannels()">
-            <span class="icon">🔍</span>
-        </div>
+<h2 data-t="订阅地址">订阅地址</h2>
+<div class="cards">
+<div class="card">
+<h3>📡 <span data-t="直链版（推荐）">直链版（推荐）</span></h3>
+<p data-t="通用 m3u 订阅，观众直连上游播放。支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，带台标与节目单（EPG）。">通用 m3u 订阅，观众直连上游播放。支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，带台标与节目单（EPG）。</p>
+<div class="suburl"><input id="urlLive" readonly><button onclick="copyUrl('urlLive',this)">复制</button></div>
+<div><span class="tag">央视卫视</span><span class="tag">港澳台</span><span class="tag">新闻</span><span class="tag">电影</span><span class="tag">纪录片</span></div>
+</div>
+<div class="card">
+<h3>🧲 <span data-t="P2P 版（酷9 专用）">P2P 版（酷9 专用）</span></h3>
+<p data-t="642 台 tvbus P2P 源，含台湾、日本全台。须用酷9播放器导入 P2P 协议后观看，观众之间互相传流。">642 台 tvbus P2P 源，含台湾、日本全台。须用酷9播放器导入 P2P 协议后观看，观众之间互相传流。</p>
+<div class="suburl"><input id="urlTvbus" readonly><button onclick="copyUrl('urlTvbus',this)">复制</button></div>
+<div><span class="tag">台湾133台</span><span class="tag">日本38台</span><span class="tag">港澳</span><span class="tag">体育</span></div>
+</div>
+</div>
 
-        <!-- Hero Section -->
-        <div class="hero-section" id="hero">
-            <h2>✅ 精选直播源 <span class="count">推荐</span></h2>
-            <p class="hero-desc">🏆 港台央视卫视 · 每日更新 · 稳定可用</p>
-            <div class="btn-group">
-                <a class="btn success" href="iptv4.m3u" download>⬇️ 下载直播源</a>
-                <button class="btn btn-outline" onclick="previewChannels()">📋 预览频道列表</button>
-            </div>
-        </div>
+<h2 data-t="三步开始看">三步开始看</h2>
+<div class="steps">
+<div class="step"><b class="num">1</b><p><b data-t="复制订阅地址">复制订阅地址</b><br><span data-t="点上方「复制」按钮，拿到 live.m3u 地址。">点上方「复制」按钮，拿到 live.m3u 地址。</span></p></div>
+<div class="step"><b class="num">2</b><p><b data-t="导入播放器">导入播放器</b><br><span data-t="打开 TiviMate / VLC / PotPlayer，在「添加播放列表 / 网络流」里粘贴地址。电视端推荐 TiviMate 或酷9。">打开 TiviMate / VLC / PotPlayer，在「添加播放列表 / 网络流」里粘贴地址。电视端推荐 TiviMate 或酷9。</span></p></div>
+<div class="step"><b class="num">3</b><p><b data-t="选台观看">选台观看</b><br><span data-t="按分组选台即可。个别台在你的网络下打不开属正常现象，换同组其他台或等次日更新。">按分组选台即可。个别台在你的网络下打不开属正常现象，换同组其他台或等次日更新。</span></p></div>
+</div>
 
-        <!-- Main Sources -->
-        <div class="section">
-            <h2>🔥 热门直播源</h2>
-            
-            <div class="link-card" onclick="toggle(this)">
-                <div class="name">📡 vbskycn 直播源 (推荐)</div>
-                <div class="url">https://sb.790221.xyz/iptv4.m3u</div>
-                <div class="hint">港台央视卫视 · 每日更新</div>
-            </div>
-            
-            <div class="link-card" onclick="toggle(this)">
-                <div class="name">📦 完整合集</div>
-                <div class="url">https://sb.790221.xyz/complete.m3u</div>
-                <div class="hint">港台 + 央视 + 卫视 精选合集</div>
-            </div>
-        </div>
+<h2 data-t="酷9 导入 P2P 版说明">酷9 导入 P2P 版说明</h2>
+<div class="card">
+<ul>
+<li data-t="电视安装酷9播放器，首次打开如遇配置报错，先清除酷9应用数据再重开。">电视安装酷9播放器，首次打开如遇配置报错，先清除酷9应用数据再重开。</li>
+<li data-t="在酷9设置中导入 P2P 协议引擎（tvbus），再添加上方 tvbus.m3u 订阅地址。">在酷9设置中导入 P2P 协议引擎（tvbus），再添加上方 tvbus.m3u 订阅地址。</li>
+<li data-t="P2P 台首次打开需缓冲找源，冷门台可能等待较久，属正常现象。">P2P 台首次打开需缓冲找源，冷门台可能等待较久，属正常现象。</li>
+</ul>
+</div>
 
-        <!-- Regional Channels -->
-        <div class="section">
-            <h2>🇭🇰🇨🇳🇹🇼 地区频道</h2>
-            
-            <div class="link-card" onclick="toggle(this)">
-                <div class="name">🇭🇰 香港频道</div>
-                <div class="url">https://sb.790221.xyz/hktw.m3u</div>
-                <div class="hint">翡翠台 · J2 · 无线新闻台 · ViuTV</div>
-            </div>
-            
-            <div class="link-card" onclick="toggle(this)">
-                <div class="name">🇨🇳 央视频道</div>
-                <div class="url">https://sb.790221.xyz/cctv.m3u</div>
-                <div class="hint">CCTV1-15 全部央视频道</div>
-            </div>
-            
-            <div class="link-card" onclick="toggle(this)">
-                <div class="name">📡 国内卫视</div>
-                <div class="url">https://sb.790221.xyz/cn-stv.m3u</div>
-                <div class="hint">湖南卫视 · 浙江卫视 · 江苏卫视等</div>
-            </div>
-            
-            
-        </div>
+<h2 data-t="频道列表">频道列表</h2>
+<div id="channels"><p class="updated" data-t="加载中…">加载中…</p></div>
 
-        <!-- Tutorial -->
-        <div class="tutorial">
-            <h3>📱 使用教程</h3>
-            <div class="tutorial-grid">
-                <div class="tutorial-item">
-                    <div class="icon">🪟</div>
-                    <div class="title">Windows</div>
-                    <div class="desc">下载M3U → VLC/PotPlayer → 打开网络串流</div>
-                </div>
-                <div class="tutorial-item">
-                    <div class="icon">🍎</div>
-                    <div class="title">Mac</div>
-                    <div class="desc">下载M3U → VLC/IINA → 打开文件</div>
-                </div>
-                <div class="tutorial-item">
-                    <div class="icon">📱</div>
-                    <div class="title">iOS</div>
-                    <div class="desc">下载M3U → nPlayer/Infuse → 添加播放列表</div>
-                </div>
-                <div class="tutorial-item">
-                    <div class="icon">🤖</div>
-                    <div class="title">Android</div>
-                    <div class="desc">下载M3U → Pluto TV/Kodi → 导入播放列表</div>
-                </div>
-            </div>
-        </div>
+<h2 data-t="支持与服务">支持与服务</h2>
+<div class="two">
+<div class="card" style="text-align:center">
+<h3>☕ <span data-t="随缘打赏">随缘打赏</span></h3>
+<p data-t="本站免费维护，你的支持是持续更新的动力。">本站免费维护，你的支持是持续更新的动力。</p>
+<div class="qr" data-t="收款码待更新">收款码待更新</div>
+</div>
+<div class="card">
+<h3>🛠 <span data-t="电视直播搭建服务">电视直播搭建服务</span></h3>
+<p data-t="想要专属稳定的电视直播系统？我们提供一对一搭建：">想要专属稳定的电视直播系统？我们提供一对一搭建：</p>
+<ul>
+<li data-t="个人专属订阅 + 多线路自动切换，断台自动恢复">个人专属订阅 + 多线路自动切换，断台自动恢复</li>
+<li data-t="港台、央视、卫视、新闻、电影全覆盖，带台标节目单">港台、央视、卫视、新闻、电影全覆盖，带台标节目单</li>
+<li data-t="电视 / 盒子 / 手机全平台配置，远程协助安装">电视 / 盒子 / 手机全平台配置，远程协助安装</li>
+<li data-t="长期维护：源失效自动修复更新">长期维护：源失效自动修复更新</li>
+</ul>
+<p style="margin-top:8px"><span data-t="联系方式">联系方式</span>：<a href="#" id="contactLink">待更新</a></p>
+</div>
+</div>
 
-        <!-- Footer -->
-        <footer class="footer">
-            <p>📺 IPTV 直播源导航 | <a href="https://github.com/wangjiayun110-art/iptv-web" target="_blank">GitHub</a></p>
-            <p style="margin-top: 8px; font-size: 0.85rem;">免费分享 · 请勿商用 · 侵权请联系删除</p>
-        </footer>
-    </div>
-
-    <script>
-        // Toggle card visibility
-        function toggle(card) {
-            card.classList.toggle('show');
-        }
-
-        // Filter channels
-        function filterChannels() {
-            const query = document.getElementById('searchInput').value.toLowerCase();
-            const cards = document.querySelectorAll('.link-card');
-            const sections = document.querySelectorAll('.section');
-            
-            cards.forEach(card => {
-                const name = card.querySelector('.name').textContent.toLowerCase();
-                card.style.display = name.includes(query) ? 'block' : 'none';
-            });
-
-            sections.forEach(section => {
-                const visibleCards = section.querySelectorAll('.link-card[style="display: block"], .link-card:not([style*="display"])');
-                const allCards = section.querySelectorAll('.link-card');
-                if (query === '') {
-                    allCards.forEach(c => c.style.display = 'block');
-                }
-            });
-        }
-
-        // Preview channels (simple alert)
-        function previewChannels() {
-            alert('频道预览功能开发中...\n\n当前精选直播源: 100+频道\n\n请直接下载M3U文件导入播放器查看完整列表。');
-        }
-
-        // Add animation delay to sections
-        document.querySelectorAll('.section').forEach((section, index) => {
-            section.style.animationDelay = `${index * 0.1}s`;
-        });
-    </script>
+<footer>
+<p data-t="本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。如涉及版权问题，请联系处理。">本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。如涉及版权问题，请联系处理。</p>
+<p><span data-t="版权联系">版权联系</span>：<span id="mailAddr">待更新</span> · FreeTV · <span data-t="每日自动更新">每日自动更新</span></p>
+</footer>
+</div>
+<script>
+const base = location.origin + location.pathname.replace(/[^/]*$/, '');
+document.getElementById('urlLive').value = base + 'live.m3u';
+document.getElementById('urlTvbus').value = base + 'tvbus.m3u';
+function copyUrl(id, btn){
+  const el = document.getElementById(id);
+  el.select(); el.setSelectionRange(0, 99999);
+  const done = () => { const o = btn.textContent; btn.textContent = '已复制 ✓'; setTimeout(()=>btn.textContent=o, 1500); };
+  if (navigator.clipboard) navigator.clipboard.writeText(el.value).then(done).catch(()=>{document.execCommand('copy');done();});
+  else { document.execCommand('copy'); done(); }
+}
+const LOGO = 'https://epg.112114.xyz/logo/';
+fetch('channels.json').then(r=>r.json()).then(d=>{
+  document.getElementById('stTotal').textContent = d.total;
+  document.getElementById('stAlive').textContent = d.alive;
+  document.getElementById('updated').textContent = '最近更新：' + d.updated + '（北京时间）· 绿点为今日检测可播';
+  const order = ['央视卫视','港澳台','新闻','电影','纪录片'];
+  const groups = {};
+  d.channels.forEach(c=>{ (groups[c.group] = groups[c.group]||[]).push(c); });
+  const host = document.getElementById('channels');
+  host.innerHTML = '';
+  order.forEach(g=>{
+    if(!groups[g]) return;
+    const div = document.createElement('div'); div.className='group';
+    div.innerHTML = '<h3>'+g+'（'+groups[g].length+'）</h3>';
+    const grid = document.createElement('div'); grid.className='grid';
+    groups[g].forEach(c=>{
+      const el = document.createElement('div'); el.className='ch';
+      el.innerHTML = '<img loading="lazy" src="'+LOGO+encodeURIComponent(c.logo)+'.png" onerror="this.style.visibility=\'hidden\'"><span>'+c.name+'</span><span class="dot'+(c.alive?' on':'')+'"></span>';
+      grid.appendChild(el);
+    });
+    div.appendChild(grid); host.appendChild(div);
+  });
+}).catch(()=>{ document.getElementById('channels').innerHTML = '<p class="updated">频道列表加载失败，请直接使用上方订阅地址。</p>'; });
+// 简繁切换（界面文案）
+const T2S = {'免费直播源':'免費直播源','港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片 · 每日自动检测更新':'港台直播源 m3u 免費訂閱 · 央視衛視 / 港澳台 / 新聞 / 電影 / 紀錄片 · 每日自動檢測更新','精选频道':'精選頻道','今日检测可播':'今日檢測可播','完全免费':'完全免費','看港台台卡顿？试试高速线路':'看港台台卡頓？試試高速線路','（广告位）':'（廣告位）','订阅地址':'訂閱地址','直链版（推荐）':'直鏈版（推薦）','通用 m3u 订阅，观众直连上游播放。支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，带台标与节目单（EPG）。':'通用 m3u 訂閱，觀眾直連上游播放。支援 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，帶台標與節目單（EPG）。','P2P 版（酷9 专用）':'P2P 版（酷9 專用）','642 台 tvbus P2P 源，含台湾、日本全台。须用酷9播放器导入 P2P 协议后观看，观众之间互相传流。':'642 台 tvbus P2P 源，含台灣、日本全台。須用酷9播放器匯入 P2P 協議後觀看，觀眾之間互相傳流。','三步开始看':'三步開始看','复制订阅地址':'複製訂閱地址','点上方「复制」按钮，拿到 live.m3u 地址。':'點上方「複製」按鈕，拿到 live.m3u 地址。','导入播放器':'匯入播放器','打开 TiviMate / VLC / PotPlayer，在「添加播放列表 / 网络流」里粘贴地址。电视端推荐 TiviMate 或酷9。':'打開 TiviMate / VLC / PotPlayer，在「添加播放列表 / 網絡流」裡貼上地址。電視端推薦 TiviMate 或酷9。','选台观看':'選台觀看','按分组选台即可。个别台在你的网络下打不开属正常现象，换同组其他台或等次日更新。':'按分組選台即可。個別台在你的網絡下打不開屬正常現象，換同組其他台或等次日更新。','酷9 导入 P2P 版说明':'酷9 匯入 P2P 版說明','频道列表':'頻道列表','加载中…':'載入中…','支持与服务':'支援與服務','随缘打赏':'隨緣打賞','本站免费维护，你的支持是持续更新的动力。':'本站免費維護，你的支持是持續更新的動力。','收款码待更新':'收款碼待更新','电视直播搭建服务':'電視直播搭建服務','想要专属稳定的电视直播系统？我们提供一对一搭建：':'想要專屬穩定的電視直播系統？我們提供一對一搭建：','联系方式':'聯繫方式','本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。如涉及版权问题，请联系处理。':'本站所有直播源均收集自互聯網公開資源，僅供技術學習與交流測試，請在 24 小時內刪除。如涉及版權問題，請聯繫處理。','版权联系':'版權聯繫','每日自动更新':'每日自動更新'};
+let trad = false;
+document.getElementById('langBtn').addEventListener('click', function(){
+  trad = !trad;
+  document.querySelectorAll('[data-t]').forEach(el=>{
+    const zh = el.getAttribute('data-t');
+    el.textContent = trad ? (T2S[zh] || zh) : zh;
+  });
+  this.textContent = trad ? '简体' : '繁體';
+});
+</script>
 </body>
 </html>
