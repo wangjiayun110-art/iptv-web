@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-06 04:35 (Asia/Shanghai) · 共 146 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-06 07:02 (Asia/Shanghai) · 共 147 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://epg.112114.xyz/logo/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://xsmt.ccwu.cc/xsmt/smt.php?id=710
@@ -25,6 +25,8 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=717
 http://xsmt.ccwu.cc/xsmt/smt.php?id=718
 #EXTINF:-1 tvg-id="CCTV-9 纪录" tvg-name="CCTV-9 纪录" tvg-logo="https://epg.112114.xyz/logo/CCTV-9%E7%BA%AA%E5%BD%95.png" group-title="央视卫视",CCTV-9 纪录
 http://xsmt.ccwu.cc/xsmt/smt.php?id=719
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",东方卫视
+http://xsmt.ccwu.cc/xsmt/smt.php?id=2229
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",北京卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=605
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",四川卫视
@@ -47,6 +49,8 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=690
 http://xsmt.ccwu.cc/xsmt/smt.php?id=697
 #EXTINF:-1 tvg-id="Asia Food Network" tvg-name="Asia Food Network" tvg-logo="https://epg.112114.xyz/logo/AsiaFoodNetwork.png" group-title="港澳台",Asia Food Network
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
+#EXTINF:-1 tvg-id="EYETV 戏剧" tvg-name="EYETV 戏剧" tvg-logo="https://epg.112114.xyz/logo/EYETV%E6%88%8F%E5%89%A7.png" group-title="港澳台",EYETV 戏剧
+http://xsmt.ccwu.cc/xsmt/smt.php?id=2101
 #EXTINF:-1 tvg-id="EYETV 旅游" tvg-name="EYETV 旅游" tvg-logo="https://epg.112114.xyz/logo/EYETV%E6%97%85%E6%B8%B8.png" group-title="港澳台",EYETV 旅游
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2100
 #EXTINF:-1 tvg-id="J 2" tvg-name="J 2" tvg-logo="https://epg.112114.xyz/logo/J2.png" group-title="港澳台",J 2
@@ -81,8 +85,6 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=1967
 http://xsmt.ccwu.cc/xsmt/smt.php?id=529
 #EXTINF:-1 tvg-id="中天综合" tvg-name="中天综合" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88.png" group-title="港澳台",中天综合
 http://xsmt.ccwu.cc/xsmt/smt.php?id=741
-#EXTINF:-1 tvg-id="中视" tvg-name="中视" tvg-logo="https://epg.112114.xyz/logo/%E4%B8%AD%E8%A7%86.png" group-title="港澳台",中视
-http://xsmt.ccwu.cc/xsmt/smt.php?id=1988
 #EXTINF:-1 tvg-id="亚洲旅游" tvg-name="亚洲旅游" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9A%E6%B4%B2%E6%97%85%E6%B8%B8.png" group-title="港澳台",亚洲旅游
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
 #EXTINF:-1 tvg-id="亚洲美食" tvg-name="亚洲美食" tvg-logo="https://epg.112114.xyz/logo/%E4%BA%9A%E6%B4%B2%E7%BE%8E%E9%A3%9F.png" group-title="港澳台",亚洲美食
