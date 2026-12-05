@@ -1,3 +1,27 @@
+# 📺 FreeTV 免费直播源
+
+港台直播源 m3u 免费订阅，每日自动检测更新。
+
+## 订阅地址
+
+- **直链版（推荐）**：https://wangjiayun110-art.github.io/iptv-web/live.m3u
+  - 140+ 频道：央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片，带台标与 EPG 节目单
+  - 支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器
+- **P2P 版（酷9 专用）**：https://wangjiayun110-art.github.io/iptv-web/tvbus.m3u
+  - 642 台 tvbus P2P 源（含台湾、日本全台），须用酷9播放器导入 P2P 协议观看
+
+站点首页：https://wangjiayun110-art.github.io/iptv-web/
+
+## 自动更新
+
+GitHub Actions 每日 06:00（北京时间）运行 `gen-public-m3u.py`：逐台检测存活后重生成 `live.m3u` 与 `channels.json`。策展台单在 `channels-public.json`。
+
+## 免责声明
+
+本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。如涉及版权问题，请联系处理。
+
+---
+
 # My IPTV 直播源导航
 
 免费IPTV直播源导航网站，提供港台、央视、卫视、全球等1300+免费电视频道。
