@@ -76,7 +76,7 @@ input[type=file]{color:var(--muted);font-size:.85rem}
 </div>
 </div>
 
-<footer>FreeTV 免费直播源 · <a href="./">首页</a> · 本工具在浏览器本地运行，台单内容不会上传</footer>
+<footer>FreeTV 免费直播源 · <a href="./">首页</a> · 本工具在浏览器本地运行，台单内容不会上传<br>本站总访问量 <span id="busuanzi_value_site_pv">—</span> 次 · 访客数 <span id="busuanzi_value_site_uv">—</span> 人</footer>
 </div>
 
 <script>
@@ -173,5 +173,6 @@ function copyOut(btn){
   navigator.clipboard.writeText(out).then(()=>{ btn.textContent='已复制 ✓'; setTimeout(()=>btn.textContent='复制结果',1500); });
 }
 </script>
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 </body>
 </html>
