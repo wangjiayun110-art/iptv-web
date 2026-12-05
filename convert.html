@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>直播源格式转换工具 - M3U / TXT / JSON 互转 | FreeTV</title>
+<meta name="description" content="免费直播源格式转换工具：M3U、TXT（酷9/电视家格式）、JSON 互转，支持去重、分组整理，浏览器本地转换不上传。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 60px}
+header{padding:36px 0 6px;text-align:center}
+header h1{font-size:1.9rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);margin-top:6px;font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:18px}
+.card h3{margin-bottom:10px;font-size:1.05rem}
+textarea{width:100%;height:220px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:12px;font-size:.82rem;font-family:ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+button{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f;border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+button.ghost{background:var(--card2);color:var(--text);border:1px solid var(--border)}
+button:active{opacity:.85}
+select{background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:9px 10px}
+label.chk{display:inline-flex;gap:6px;align-items:center;color:var(--muted);font-size:.9rem;cursor:pointer}
+.stat{color:var(--muted);font-size:.88rem}
+.stat b{color:var(--ok)}
+.hint{color:var(--muted);font-size:.85rem;margin-top:8px}
+footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
+input[type=file]{color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>🔄 直播源格式转换工具</h1>
+<p>M3U / TXT（酷9·电视家）/ JSON 互转 · 浏览器本地转换，不上传任何数据</p>
+<p><a href="./">← 返回 FreeTV 首页</a></p>
+</header>
+
+<div class="card">
+<h3>1. 输入台单（粘贴或上传，自动识别格式）</h3>
+<textarea id="input" placeholder="把 m3u 或 txt 台单内容粘贴到这里，或点下方按钮载入本站台单试试"></textarea>
+<div class="row">
+<input type="file" id="file" accept=".m3u,.m3u8,.txt,.json">
+<button class="ghost" onclick="loadSite('live.m3u')">载入本站直链版</button>
+<button class="ghost" onclick="loadSite('tvbus.m3u')">载入本站 P2P 版</button>
+<span class="stat" id="inStat"></span>
+</div>
+</div>
+
+<div class="card">
+<h3>2. 选择输出格式与选项</h3>
+<div class="row">
+<select id="fmt">
+<option value="m3u">M3U（通用订阅）</option>
+<option value="txt">TXT（酷9 / 电视家）</option>
+<option value="json">JSON</option>
+</select>
+<label class="chk"><input type="checkbox" id="dedupe" checked> 按地址去重</label>
+<label class="chk"><input type="checkbox" id="keepLogo" checked> 保留台标（M3U）</label>
+<label class="chk"><input type="checkbox" id="groupSort"> 按分组排序</label>
+<button onclick="convert()">转换</button>
+</div>
+<p class="hint">TXT 格式说明：分组行用「分组名,#genre#」，频道行用「频道名,地址」，酷9、电视家等国产播放器可直接导入。</p>
+</div>
+
+<div class="card">
+<h3>3. 转换结果</h3>
+<textarea id="output" readonly placeholder="转换结果会出现在这里"></textarea>
+<div class="row">
+<button onclick="download()">下载文件</button>
+<button class="ghost" onclick="copyOut(this)">复制结果</button>
+<span class="stat" id="outStat"></span>
+</div>
+</div>
+
+<footer>FreeTV 免费直播源 · <a href="./">首页</a> · 本工具在浏览器本地运行，台单内容不会上传</footer>
+</div>
+
+<script>
+let channels=[]; // {name,url,group,logo}
+function parseInput(text){
+  channels=[];
+  text=text.replace(/^\uFEFF/,'').trim();
+  if(!text) return '空';
+  if(text.startsWith('{')||text.startsWith('[')){
+    try{
+      const j=JSON.parse(text);
+      const arr=Array.isArray(j)?j:(j.channels||[]);
+      arr.forEach(c=>{ if(c.url) channels.push({name:c.name||c.title||'未命名',url:c.url,group:c.group||'默认分组',logo:c.logo||''}); });
+      return 'JSON';
+    }catch(e){}
+  }
+  const lines=text.split(/\r?\n/);
+  if(text.includes('#EXTINF')){
+    let cur=null;
+    lines.forEach(l=>{
+      l=l.trim(); if(!l) return;
+      if(l.startsWith('#EXTINF')){
+        const name=l.includes(',')?l.slice(l.lastIndexOf(',')+1).trim():'未命名';
+        const g=(l.match(/group-title="([^"]*)"/)||[])[1]||'默认分组';
+        const logo=(l.match(/tvg-logo="([^"]*)"/)||[])[1]||'';
+        cur={name,group:g,logo,url:''};
+      }else if(!l.startsWith('#')&&cur){
+        cur.url=l; channels.push(cur); cur=null;
+      }
+    });
+    return 'M3U';
+  }
+  // TXT
+  let group='默认分组';
+  lines.forEach(l=>{
+    l=l.trim(); if(!l) return;
+    if(l.endsWith(',#genre#')){ group=l.slice(0,-8).trim()||'默认分组'; return; }
+    const i=l.indexOf(',');
+    if(i>0){
+      const name=l.slice(0,i).trim(), url=l.slice(i+1).trim();
+      if(/^(https?|rtmp|rtsp|tvbus|sop|p2p):\/\//i.test(url)||url.includes('://')) channels.push({name,url,group,logo:''});
+    }
+  });
+  return 'TXT';
+}
+function refreshIn(){
+  const fmt=parseInput(document.getElementById('input').value);
+  const groups=new Set(channels.map(c=>c.group)).size;
+  document.getElementById('inStat').innerHTML=channels.length?`识别为 <b>${fmt}</b>，共 <b>${channels.length}</b> 台 / ${groups} 个分组`:'';
+}
+document.getElementById('input').addEventListener('input',refreshIn);
+document.getElementById('file').addEventListener('change',e=>{
+  const f=e.target.files[0]; if(!f) return;
+  f.text().then(t=>{ document.getElementById('input').value=t; refreshIn(); });
+});
+function loadSite(name){
+  fetch(name).then(r=>r.text()).then(t=>{ document.getElementById('input').value=t; refreshIn(); })
+  .catch(()=>alert('载入失败，请检查网络'));
+}
+function convert(){
+  refreshIn();
+  if(!channels.length){ alert('没有识别到频道，请检查输入内容'); return; }
+  let list=channels.slice();
+  if(document.getElementById('dedupe').checked){
+    const seen=new Set(); list=list.filter(c=>{ if(seen.has(c.url)) return false; seen.add(c.url); return true; });
+  }
+  if(document.getElementById('groupSort').checked){
+    list.sort((a,b)=>a.group.localeCompare(b.group,'zh')||a.name.localeCompare(b.name,'zh'));
+  }
+  const fmt=document.getElementById('fmt').value;
+  const keepLogo=document.getElementById('keepLogo').checked;
+  let out='';
+  if(fmt==='m3u'){
+    out='#EXTM3U\n'+list.map(c=>`#EXTINF:-1 group-title="${c.group}"${keepLogo&&c.logo?` tvg-logo="${c.logo}"`:''},${c.name}\n${c.url}`).join('\n')+'\n';
+  }else if(fmt==='txt'){
+    const byG={}; list.forEach(c=>{ (byG[c.group]=byG[c.group]||[]).push(c); });
+    out=Object.keys(byG).map(g=>`${g},#genre#\n`+byG[g].map(c=>`${c.name},${c.url}`).join('\n')).join('\n\n')+'\n';
+  }else{
+    out=JSON.stringify({channels:list.map(c=>({name:c.name,url:c.url,group:c.group,logo:c.logo||undefined}))},null,2);
+  }
+  document.getElementById('output').value=out;
+  document.getElementById('outStat').innerHTML=`输出 <b>${list.length}</b> 台`;
+}
+function download(){
+  const out=document.getElementById('output').value; if(!out){ alert('先转换再下载'); return; }
+  const fmt=document.getElementById('fmt').value;
+  const ext=fmt==='json'?'json':fmt;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([out],{type:'text/plain;charset=utf-8'}));
+  a.download='freetv-converted.'+ext; a.click(); URL.revokeObjectURL(a.href);
+}
+function copyOut(btn){
+  const out=document.getElementById('output').value; if(!out) return;
+  navigator.clipboard.writeText(out).then(()=>{ btn.textContent='已复制 ✓'; setTimeout(()=>btn.textContent='复制结果',1500); });
+}
+</script>
+</body>
+</html>
