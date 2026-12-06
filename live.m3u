@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-06 09:27 (Asia/Shanghai) · 共 180 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-06 10:32 (Asia/Shanghai) · 共 180 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://xsmt.ccwu.cc/xsmt/smt.php?id=710
@@ -8,7 +8,7 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=720
 #EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" tvg-logo="https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png" group-title="央视卫视",CCTV-11 戏曲
 http://xsmt.ccwu.cc/xsmt/smt.php?id=721
 #EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
-http://xsmt.ccwu.cc/xsmt/smt.php?id=722
+http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-15 音娱" tvg-name="CCTV-15 音娱" tvg-logo="https://img.freetv.us.ci/CCTV-15%E9%9F%B3%E5%A8%B1.png" group-title="央视卫视",CCTV-15 音娱
 http://xsmt.ccwu.cc/xsmt/smt.php?id=726
 #EXTINF:-1 tvg-id="CCTV-2 财经" tvg-name="CCTV-2 财经" tvg-logo="https://img.freetv.us.ci/CCTV-2%E8%B4%A2%E7%BB%8F.png" group-title="央视卫视",CCTV-2 财经
@@ -24,7 +24,7 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=717
 #EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" tvg-logo="https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视卫视",CCTV-8 电视剧
 http://xsmt.ccwu.cc/xsmt/smt.php?id=718
 #EXTINF:-1 tvg-id="CCTV-9 纪录" tvg-name="CCTV-9 纪录" tvg-logo="https://img.freetv.us.ci/CCTV-9%E7%BA%AA%E5%BD%95.png" group-title="央视卫视",CCTV-9 纪录
-http://xsmt.ccwu.cc/xsmt/smt.php?id=719
+http://74.91.26.218:82/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://img.freetv.us.ci/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",东方卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2229
 #EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://img.freetv.us.ci/%E4%B9%8B%E6%B1%9F%E7%BA%AA%E5%BD%95.png" group-title="央视卫视",之江纪录
@@ -73,14 +73,14 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=1615
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
 #EXTINF:-1 tvg-id="RHK 31" tvg-name="RHK 31" tvg-logo="https://img.freetv.us.ci/RHK31.png" group-title="港澳台",RHK 31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 tvg-id="RHK 32" tvg-name="RHK 32" tvg-logo="https://img.freetv.us.ci/RHK32.png" group-title="港澳台",RHK 32
-http://xsmt.ccwu.cc/xsmt/smt.php?id=2230
 #EXTINF:-1 tvg-id="TVB Asia" tvg-name="TVB Asia" tvg-logo="https://img.freetv.us.ci/TVBAsia.png" group-title="港澳台",TVB Asia
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2729
 #EXTINF:-1 tvg-id="TVB Classic" tvg-name="TVB Classic" tvg-logo="https://img.freetv.us.ci/TVBClassic.png" group-title="港澳台",TVB Classic
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2731
 #EXTINF:-1 tvg-id="TVB Entertainment" tvg-name="TVB Entertainment" tvg-logo="https://img.freetv.us.ci/TVBEntertainment.png" group-title="港澳台",TVB Entertainment
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2730
+#EXTINF:-1 tvg-id="TVBS-Asia" tvg-name="TVBS-Asia" tvg-logo="https://img.freetv.us.ci/TVBS-Asia.png" group-title="港澳台",TVBS-Asia
+http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="VIUTV1" tvg-name="VIUTV1" tvg-logo="https://img.freetv.us.ci/VIUTV1.png" group-title="港澳台",VIUTV1
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1825
 #EXTINF:-1 tvg-id="三立台湾" tvg-name="三立台湾" tvg-logo="https://img.freetv.us.ci/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE.png" group-title="港澳台",三立台湾
