@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>直播源订阅生成器 - 自定义频道生成 m3u 订阅 | FreeTV</title>
+<meta name="description" content="免费直播源订阅生成器：勾选央视卫视、港澳台、新闻、电影、纪录片频道，一键生成专属 m3u / TXT 订阅文件，支持 TiviMate、VLC、酷9 导入。">
+<link rel="canonical" href="https://freetv.us.ci/generator.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 60px}
+header{padding:36px 0 6px;text-align:center}
+header h1{font-size:1.9rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);margin-top:6px;font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:18px}
+.card h3{margin-bottom:10px;font-size:1.05rem}
+.group{margin-top:16px}
+.group h4{color:var(--accent);margin-bottom:8px;font-size:.98rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.ch{display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:7px 10px;font-size:.85rem;cursor:pointer}
+.ch img{width:30px;height:30px;object-fit:contain;background:#fff;border-radius:5px;flex:none}
+.ch.off{opacity:.45}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+button{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f;border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+button.ghost{background:var(--card2);color:var(--text);border:1px solid var(--border)}
+select{background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:9px 10px}
+.stat{color:var(--muted);font-size:.9rem}.stat b{color:var(--ok)}
+textarea{width:100%;height:150px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:12px;font-size:.8rem;font-family:ui-monospace,Menlo,Consolas,monospace;margin-top:12px}
+footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>🧩 直播源订阅生成器</h1>
+<p>勾选想要的频道，生成专属 m3u / TXT 订阅 · 频道每日自动检测更新</p>
+<p><a href="./">← 返回 FreeTV 首页</a></p>
+</header>
+
+<div class="card">
+<h3>1. 勾选频道</h3>
+<div class="row" style="margin-top:0">
+<button class="ghost" onclick="toggleAll(true)">全选</button>
+<button class="ghost" onclick="toggleAll(false)">全不选</button>
+<button class="ghost" onclick="onlyAlive()">只选今日可播</button>
+<span class="stat" id="selStat">加载中…</span>
+</div>
+<div id="groups"></div>
+</div>
+
+<div class="card">
+<h3>2. 生成订阅</h3>
+<div class="row" style="margin-top:0">
+<select id="fmt"><option value="m3u">M3U（通用）</option><option value="txt">TXT（酷9/电视家）</option></select>
+<button onclick="gen()">生成</button>
+<button class="ghost" onclick="download()">下载订阅文件</button>
+<button class="ghost" onclick="copyOut(this)">复制内容</button>
+</div>
+<textarea id="output" readonly placeholder="生成结果会出现在这里，下载后导入播放器即可"></textarea>
+</div>
+
+<footer>FreeTV 免费直播源 · <a href="./">首页</a> · <a href="convert.html">格式转换</a> · <a href="checker.html">直播源检测</a> · <a href="logos.html">台标下载</a><br>本站总访问量 <span id="busuanzi_value_site_pv">—</span> 次 · 访客数 <span id="busuanzi_value_site_uv">—</span> 人</footer>
+</div>
+
+<script>
+const LOGO='https://img.freetv.us.ci/';
+let CH=[];
+fetch('channels.json').then(r=>r.json()).then(d=>{
+  CH=d.channels.filter(c=>c.url);
+  render();
+}).catch(()=>{ document.getElementById('selStat').textContent='频道加载失败，请刷新重试'; });
+function logoName(c){ const m=(c.logo||'').match(/logo\/(.+)\.png/); return m?decodeURIComponent(m[1]):''; }
+function render(){
+  const order=['央视卫视','港澳台','新闻','电影','纪录片'];
+  const byG={}; CH.forEach((c,i)=>{ (byG[c.group]=byG[c.group]||[]).push(i); });
+  const gs=Object.keys(byG).sort((a,b)=>(order.indexOf(a)+99)%99-(order.indexOf(b)+99)%99);
+  document.getElementById('groups').innerHTML=gs.map(g=>`
+    <div class="group"><h4>${g} <a href="#" onclick="toggleGroup('${g}',event)" style="font-size:.8rem">全选/反选</a></h4>
+    <div class="grid">${byG[g].map(i=>{const c=CH[i];const ln=logoName(c);return `
+      <label class="ch ${c.alive?'':'off'}"><input type="checkbox" data-i="${i}" ${c.alive?'checked':''} onchange="stat()">
+      ${ln?`<img loading="lazy" src="${LOGO}${encodeURIComponent(ln)}.png" onerror="this.onerror=null;this.src='${LOGO}${encodeURIComponent(ln)}.svg'">`:''}
+      <span>${c.name}</span></label>`}).join('')}
+    </div></div>`).join('');
+  stat();
+}
+function boxes(){ return [...document.querySelectorAll('input[data-i]')]; }
+function stat(){ const n=boxes().filter(b=>b.checked).length; document.getElementById('selStat').innerHTML=`已选 <b>${n}</b> / ${CH.length} 台`; }
+function toggleAll(v){ boxes().forEach(b=>b.checked=v); stat(); }
+function onlyAlive(){ boxes().forEach(b=>b.checked=!!CH[+b.dataset.i].alive); stat(); }
+function toggleGroup(g,e){ e.preventDefault(); const bs=boxes().filter(b=>CH[+b.dataset.i].group===g); const v=!bs.every(b=>b.checked); bs.forEach(b=>b.checked=v); stat(); }
+function selected(){ return boxes().filter(b=>b.checked).map(b=>CH[+b.dataset.i]); }
+function gen(){
+  const list=selected(); if(!list.length){ alert('先勾选频道'); return; }
+  const fmt=document.getElementById('fmt').value;
+  let out='';
+  if(fmt==='m3u'){
+    out='#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"\n'+list.map(c=>{const ln=logoName(c);return `#EXTINF:-1 tvg-id="${c.name}" tvg-name="${c.name}"${ln?` tvg-logo="${LOGO}${encodeURIComponent(ln)}.png"`:''} group-title="${c.group}",${c.name}\n${c.url}`}).join('\n')+'\n';
+  }else{
+    const byG={}; list.forEach(c=>{(byG[c.group]=byG[c.group]||[]).push(c)});
+    out=Object.keys(byG).map(g=>`${g},#genre#\n`+byG[g].map(c=>`${c.name},${c.url}`).join('\n')).join('\n\n')+'\n';
+  }
+  document.getElementById('output').value=out;
+}
+function download(){
+  if(!document.getElementById('output').value) gen();
+  const out=document.getElementById('output').value; if(!out) return;
+  const ext=document.getElementById('fmt').value;
+  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([out],{type:'text/plain;charset=utf-8'}));
+  a.download='freetv-custom.'+ext; a.click(); URL.revokeObjectURL(a.href);
+}
+function copyOut(btn){ const o=document.getElementById('output').value; if(!o) return; navigator.clipboard.writeText(o).then(()=>{btn.textContent='已复制 ✓'; setTimeout(()=>btn.textContent='复制内容',1500);}); }
+</script>
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
