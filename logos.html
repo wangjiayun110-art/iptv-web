@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>电视台标下载 - CCTV 翡翠台 民视等频道台标 PNG | FreeTV</title>
+<meta name="description" content="免费电视台标下载：CCTV、翡翠台、民视、东森、凤凰、卫视等 150+ 频道台标 PNG 高清图，适用于 IPTV 播放器 tvg-logo、台单制作。">
+<link rel="canonical" href="https://freetv.us.ci/logos.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 60px}
+header{padding:36px 0 6px;text-align:center}
+header h1{font-size:1.9rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);margin-top:6px;font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:18px}
+input[type=search]{width:100%;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:12px;font-size:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:16px}
+.logo{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center}
+.logo img{width:100%;height:64px;object-fit:contain;background:#fff;border-radius:6px}
+.logo p{font-size:.82rem;margin:8px 0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo a{font-size:.8rem}
+.group{margin-top:20px}.group h3{color:var(--accent);font-size:1rem}
+.stat{color:var(--muted);font-size:.9rem;margin-top:10px}
+footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>🖼 电视台标下载</h1>
+<p>150+ 频道台标 PNG · 适用于 IPTV 台单 tvg-logo · 点「下载」保存原图</p>
+<p><a href="./">← 返回 FreeTV 首页</a></p>
+</header>
+
+<div class="card">
+<input type="search" id="q" placeholder="搜索台标，如：翡翠台、CCTV、民视、凤凰…">
+<p class="stat" id="stat">加载中…</p>
+<div id="list"></div>
+</div>
+
+<footer>FreeTV 免费直播源 · <a href="./">首页</a> · <a href="generator.html">订阅生成器</a> · <a href="checker.html">直播源检测</a> · <a href="convert.html">格式转换</a><br>本站总访问量 <span id="busuanzi_value_site_pv">—</span> 次 · 访客数 <span id="busuanzi_value_site_uv">—</span> 人</footer>
+</div>
+
+<script>
+const LOGO='https://img.freetv.us.ci/';
+let CH=[];
+fetch('channels.json').then(r=>r.json()).then(d=>{
+  const seen=new Set();
+  CH=d.channels.filter(c=>{ const ln=logoName(c); if(!ln||seen.has(ln)) return false; seen.add(ln); return true; });
+  render('');
+}).catch(()=>{ document.getElementById('stat').textContent='加载失败，请刷新重试'; });
+function logoName(c){ const m=(c.logo||'').match(/logo\/(.+)\.png/); return m?decodeURIComponent(m[1]):''; }
+function render(q){
+  const order=['央视卫视','港澳台','新闻','电影','纪录片'];
+  const list=CH.filter(c=>!q||c.name.toLowerCase().includes(q.toLowerCase()));
+  const byG={}; list.forEach(c=>{(byG[c.group]=byG[c.group]||[]).push(c)});
+  const gs=Object.keys(byG).sort((a,b)=>(order.indexOf(a)+99)%99-(order.indexOf(b)+99)%99);
+  document.getElementById('list').innerHTML=gs.map(g=>`
+    <div class="group"><h3>${g}</h3><div class="grid">${byG[g].map(c=>{const ln=logoName(c);const u=LOGO+encodeURIComponent(ln);return `
+      <div class="logo"><img loading="lazy" src="${u}.png" onerror="this.onerror=null;this.src='${u}.svg'" alt="${c.name}台标">
+      <p>${c.name}</p><a href="${u}.png" download="${ln}.png" target="_blank" rel="noopener">下载 PNG</a></div>`}).join('')}
+    </div></div>`).join('')||'<p class="stat">没找到这个台标</p>';
+  document.getElementById('stat').textContent=`共 ${list.length} 个台标`;
+}
+document.getElementById('q').addEventListener('input',e=>render(e.target.value.trim()));
+</script>
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
