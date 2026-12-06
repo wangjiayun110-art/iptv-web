@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06 09:09",
- "total": 162,
- "alive": 148,
+ "updated": "2026-12-06 10:32",
+ "total": 194,
+ "alive": 180,
  "channels": [
   {
    "group": "央视卫视",
@@ -55,7 +55,7 @@
   {
    "group": "央视卫视",
    "name": "CCTV-9 纪录",
-   "url": "http://xsmt.ccwu.cc/xsmt/smt.php?id=719",
+   "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-9%E7%BA%AA%E5%BD%95.png",
    "alive": true
   },
@@ -76,7 +76,7 @@
   {
    "group": "央视卫视",
    "name": "CCTV-12 社会与法",
-   "url": "http://xsmt.ccwu.cc/xsmt/smt.php?id=722",
+   "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png",
    "alive": true
   },
@@ -342,7 +342,7 @@
   {
    "group": "新闻",
    "name": "BBC World News",
-   "url": "http://xsmt.ccwu.cc/xsmt/smt.php?id=2113",
+   "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
    "logo": "https://img.freetv.us.ci/BBCWorldNews.png",
    "alive": true
   },
@@ -386,7 +386,7 @@
    "name": "France 24",
    "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
    "logo": "https://img.freetv.us.ci/France24.png",
-   "alive": false
+   "alive": true
   },
   {
    "group": "新闻",
@@ -433,7 +433,7 @@
   {
    "group": "港澳台",
    "name": "RHK 31",
-   "url": "http://xsmt.ccwu.cc/xsmt/smt.php?id=1823",
+   "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
    "logo": "https://img.freetv.us.ci/RHK31.png",
    "alive": true
   },
@@ -449,7 +449,7 @@
    "name": "RHK 32",
    "url": "http://xsmt.ccwu.cc/xsmt/smt.php?id=2230",
    "logo": "https://img.freetv.us.ci/RHK32.png",
-   "alive": true
+   "alive": false
   },
   {
    "group": "港澳台",
@@ -1112,7 +1112,7 @@
   {
    "group": "纪录片",
    "name": "Discovery Asia",
-   "url": "http://xsmt.ccwu.cc/xsmt/smt.php?id=2888",
+   "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8",
    "logo": "https://img.freetv.us.ci/DiscoveryAsia.png",
    "alive": true
   },
@@ -1135,6 +1135,230 @@
    "name": "动物星球",
    "url": "http://xsmt.ccwu.cc/xsmt/smt.php?id=2937",
    "logo": "https://img.freetv.us.ci/%E5%8A%A8%E7%89%A9%E6%98%9F%E7%90%83.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "浙江钱江都市",
+   "url": "https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+   "logo": "https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E9%92%B1%E6%B1%9F%E9%83%BD%E5%B8%82.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "浙江国际",
+   "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+   "logo": "https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "浙江民生休闲",
+   "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+   "logo": "https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "浙江影视",
+   "url": "https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?",
+   "logo": "https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%BD%B1%E8%A7%86.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "浙江钱江",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+   "logo": "https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E9%92%B1%E6%B1%9F.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "之江纪录",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8?",
+   "logo": "https://img.freetv.us.ci/%E4%B9%8B%E6%B1%9F%E7%BA%AA%E5%BD%95.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "延边卫视",
+   "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+   "logo": "https://img.freetv.us.ci/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png",
+   "alive": true
+  },
+  {
+   "group": "港澳台",
+   "name": "好消息HD",
+   "url": "https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8",
+   "logo": "https://img.freetv.us.ci/%E5%A5%BD%E6%B6%88%E6%81%AF2.png",
+   "alive": true
+  },
+  {
+   "group": "港澳台",
+   "name": "好消息",
+   "url": "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8",
+   "logo": "https://img.freetv.us.ci/%E5%A5%BD%E6%B6%88%E6%81%AF2.png",
+   "alive": true
+  },
+  {
+   "group": "新闻",
+   "name": "NBC News",
+   "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003",
+   "logo": "https://img.freetv.us.ci/NBCNews.png",
+   "alive": true
+  },
+  {
+   "group": "新闻",
+   "name": "Newsmax",
+   "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
+   "logo": "https://img.freetv.us.ci/Newsmax.png",
+   "alive": true
+  },
+  {
+   "group": "新闻",
+   "name": "Euronews",
+   "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8",
+   "logo": "https://img.freetv.us.ci/Euronews.png",
+   "alive": true
+  },
+  {
+   "group": "新闻",
+   "name": "Rai News 24",
+   "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
+   "logo": "https://img.freetv.us.ci/RaiNews24.png",
+   "alive": true
+  },
+  {
+   "group": "新闻",
+   "name": "日テレNEWS",
+   "url": "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/NipponTVNews.png",
+   "alive": true
+  },
+  {
+   "group": "新闻",
+   "name": "半岛阿拉伯语",
+   "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+   "logo": "https://img.freetv.us.ci/AlJazeeraArabic.png",
+   "alive": true
+  },
+  {
+   "group": "电影",
+   "name": "24 Hour Free Movies",
+   "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8",
+   "logo": "https://img.freetv.us.ci/24HourFreeMovies.png",
+   "alive": true
+  },
+  {
+   "group": "电影",
+   "name": "Asianet",
+   "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8",
+   "logo": "https://img.freetv.us.ci/Asianet.png",
+   "alive": true
+  },
+  {
+   "group": "电影",
+   "name": "Asianet Movies",
+   "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8",
+   "logo": "https://img.freetv.us.ci/AsianetMovies.png",
+   "alive": true
+  },
+  {
+   "group": "电影",
+   "name": "Bhojpuri Cinema",
+   "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/BhojpuriCinema.png",
+   "alive": true
+  },
+  {
+   "group": "电影",
+   "name": "B4U Bhojpuri Plus",
+   "url": "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8",
+   "logo": "https://img.freetv.us.ci/B4U.png",
+   "alive": true
+  },
+  {
+   "group": "电影",
+   "name": "Action Hollywood Movies",
+   "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/ActionHollywood.png",
+   "alive": true
+  },
+  {
+   "group": "电影",
+   "name": "MovieBox",
+   "url": "https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8",
+   "logo": "https://img.freetv.us.ci/MovieBox.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "文旅纪录",
+   "url": "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8",
+   "logo": "https://img.freetv.us.ci/%E6%96%87%E6%97%85%E7%BA%AA%E5%BD%95.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "洛阳文旅",
+   "url": "https://live.lytv.com.cn/live/LYTV3.m3u8",
+   "logo": "https://img.freetv.us.ci/%E6%B4%9B%E9%98%B3%E6%96%87%E6%97%85.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "南宁文旅",
+   "url": "https://hls.nntv.cn/nnlive/WLSH_24.m3u8",
+   "logo": "https://img.freetv.us.ci/%E5%8D%97%E5%AE%81%E6%96%87%E6%97%85.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "RT Documentary",
+   "url": "https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/RTDocumentary.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "CGTN Documentary",
+   "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+   "logo": "https://img.freetv.us.ci/CGTNDocumentary.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "CGTN 纪录",
+   "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+   "logo": "https://img.freetv.us.ci/CGTN%E7%BA%AA%E5%BD%95.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "History Hit",
+   "url": "https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8",
+   "logo": "https://img.freetv.us.ci/HistoryHit.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "Asharq Discovery",
+   "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+   "logo": "https://img.freetv.us.ci/AsharqDiscovery.png",
+   "alive": true
+  },
+  {
+   "group": "纪录片",
+   "name": "BBC Earth",
+   "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/BBCEarthHD.png",
+   "alive": true
+  },
+  {
+   "name": "TVBS-Asia",
+   "group": "港澳台",
+   "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/TVBS-Asia.png",
    "alive": true
   }
  ]
