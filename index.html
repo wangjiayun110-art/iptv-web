@@ -169,7 +169,7 @@ function copyUrl(id, btn){
   if (navigator.clipboard) navigator.clipboard.writeText(el.value).then(done).catch(()=>{document.execCommand('copy');done();});
   else { document.execCommand('copy'); done(); }
 }
-const LOGO = 'https://epg.112114.xyz/logo/';
+const LOGO = 'https://img.freetv.us.ci/';
 fetch('channels.json').then(r=>r.json()).then(d=>{
   document.getElementById('stTotal').textContent = d.total;
   document.getElementById('stAlive').textContent = d.alive;
@@ -186,7 +186,8 @@ fetch('channels.json').then(r=>r.json()).then(d=>{
     const grid = document.createElement('div'); grid.className='grid';
     groups[g].forEach(c=>{
       const el = document.createElement('div'); el.className='ch';
-      el.innerHTML = '<img loading="lazy" src="'+LOGO+encodeURIComponent(c.logo)+'.png" onerror="this.style.visibility=\'hidden\'"><span>'+c.name+'</span><span class="dot'+(c.alive?' on':'')+'"></span>';
+      const lu = c.logo && c.logo.startsWith('http') ? c.logo : LOGO+encodeURIComponent(c.logo||'')+'.png';
+      el.innerHTML = '<img loading="lazy" src="'+lu+'" onerror="this.onerror=null;this.src=this.src.replace('.png','.svg')"><span>'+c.name+'</span><span class="dot'+(c.alive?' on':'')+'"></span>';
       grid.appendChild(el);
     });
     div.appendChild(grid); host.appendChild(div);
