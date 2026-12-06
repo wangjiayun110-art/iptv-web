@@ -187,7 +187,7 @@ fetch('channels.json').then(r=>r.json()).then(d=>{
     groups[g].forEach(c=>{
       const el = document.createElement('div'); el.className='ch';
       const lu = c.logo && c.logo.startsWith('http') ? c.logo : LOGO+encodeURIComponent(c.logo||'')+'.png';
-      el.innerHTML = '<img loading="lazy" src="'+lu+'" onerror="this.onerror=null;this.src=this.src.replace('.png','.svg')"><span>'+c.name+'</span><span class="dot'+(c.alive?' on':'')+'"></span>';
+      el.innerHTML = '<img loading="lazy" src="'+lu+'" onerror="this.onerror=null;this.src=this.src.slice(0,-3)+\'svg\'"><span>'+c.name+'</span><span class="dot'+(c.alive?' on':'')+'"></span>';
       grid.appendChild(el);
     });
     div.appendChild(grid); host.appendChild(div);
