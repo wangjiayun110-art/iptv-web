@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07 06:11",
- "total": 121,
- "alive": 121,
+ "updated": "2026-12-07 07:01",
+ "total": 112,
+ "alive": 99,
  "channels": [
   {
    "group": "央视卫视",
@@ -29,7 +29,7 @@
    "name": "France 24",
    "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
    "logo": "https://img.freetv.us.ci/France24.png",
-   "alive": true
+   "alive": false
   },
   {
    "group": "港澳台",
@@ -183,7 +183,7 @@
    "name": "文旅纪录",
    "url": "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8",
    "logo": "https://img.freetv.us.ci/%E6%96%87%E6%97%85%E7%BA%AA%E5%BD%95.png",
-   "alive": true
+   "alive": false
   },
   {
    "group": "纪录片",
@@ -316,21 +316,21 @@
    "url": "https://fast.hidns.vip/163189/hoy",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "HOY资讯",
    "url": "https://fast.hidns.vip/163189/hoy78",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "RTHK32",
    "url": "https://fast.hidns.vip/163189/rthk32",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "红牛运动",
@@ -358,49 +358,49 @@
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "中天新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "东森新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "中视新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "华视新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "民视新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "TVBS新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "新唐人",
@@ -533,7 +533,7 @@
    "url": "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
    "group": "新闻",
    "logo": "",
-   "alive": true
+   "alive": false
   },
   {
    "name": "🇹🇭泰国Thai PBS",
@@ -711,34 +711,6 @@
    "alive": true
   },
   {
-   "name": "澳门体育",
-   "url": "http://cdn6.123.rr.kg/163189/amty",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
-   "name": "澳门莲花",
-   "url": "http://cdn6.123.rr.kg/163189/amlh",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
-   "name": "八度空间",
-   "url": "http://cdn6.123.rr.kg/163189/8tv",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
-   "name": "CH5",
-   "url": "http://cdn6.123.rr.kg/163189/ch5",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
    "name": "CH8",
    "url": "http://cdn6.123.rr.kg/163189/ch8",
    "group": "港澳台",
@@ -755,13 +727,6 @@
   {
    "name": "TVB星河2",
    "url": "http://cdn6.123.rr.kg/163189/tvbxh",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
-   "name": "华丽翡翠台(硬字幕)",
-   "url": "http://cdn6.123.rr.kg/163189/jade",
    "group": "港澳台",
    "logo": "",
    "alive": true
@@ -816,36 +781,8 @@
    "alive": true
   },
   {
-   "name": "凤凰香港",
-   "url": "http://cdn6.123.rr.kg/163189/fhhk",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
    "name": "HOY资讯台",
    "url": "http://cdn.123.rr.kg/163189/hoy78",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
-   "name": "澳视澳门",
-   "url": "http://cdn6.123.rr.kg/163189/asam",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
-   "name": "澳视卫星",
-   "url": "http://cdn6.123.rr.kg/163189/as",
-   "group": "港澳台",
-   "logo": "",
-   "alive": true
-  },
-  {
-   "name": "澳门综艺",
-   "url": "http://cdn6.123.rr.kg/163189/amzy",
    "group": "港澳台",
    "logo": "",
    "alive": true
