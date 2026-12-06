@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-07 06:11 (Asia/Shanghai) · 共 121 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-07 06:53 (Asia/Shanghai) · 共 112 个频道
 # 官网 https://freetv.us.ci/ · 每日自动检测更新 · 失效台自动下线 · 转载请保留出处
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
@@ -28,8 +28,6 @@ https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="CGN TV中文台" tvg-name="CGN TV中文台" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",CGN TV中文台
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-#EXTINF:-1 tvg-id="CH5" tvg-name="CH5" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",CH5
-http://cdn6.123.rr.kg/163189/ch5
 #EXTINF:-1 tvg-id="CH8" tvg-name="CH8" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",CH8
 http://cdn6.123.rr.kg/163189/ch8
 #EXTINF:-1 tvg-id="CHU" tvg-name="CHU" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",CHU
@@ -78,16 +76,10 @@ https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 #EXTINF:-1 tvg-id="人间卫视" tvg-name="人间卫视" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",人间卫视
 http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-#EXTINF:-1 tvg-id="八度空间" tvg-name="八度空间" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",八度空间
-http://cdn6.123.rr.kg/163189/8tv
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",凤凰中文
 http://cdn6.123.rr.kg/163189/fhzw
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",凤凰资讯
 http://cdn6.123.rr.kg/163189/fhzx
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",凤凰香港
-http://cdn6.123.rr.kg/163189/fhhk
-#EXTINF:-1 tvg-id="华丽翡翠台(硬字幕)" tvg-name="华丽翡翠台(硬字幕)" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",华丽翡翠台(硬字幕)
-http://cdn6.123.rr.kg/163189/jade
 #EXTINF:-1 tvg-id="华视新闻" tvg-name="华视新闻" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",华视新闻
 https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 #EXTINF:-1 tvg-id="台视HD" tvg-name="台视HD" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",台视HD
@@ -106,16 +98,6 @@ http://cc.123.rr.kg/163189/wxxw
 http://cdn6.123.rr.kg/163189/wxxwt
 #EXTINF:-1 tvg-id="民视新闻" tvg-name="民视新闻" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",民视新闻
 https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
-#EXTINF:-1 tvg-id="澳视卫星" tvg-name="澳视卫星" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",澳视卫星
-http://cdn6.123.rr.kg/163189/as
-#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",澳视澳门
-http://cdn6.123.rr.kg/163189/asam
-#EXTINF:-1 tvg-id="澳门体育" tvg-name="澳门体育" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",澳门体育
-http://cdn6.123.rr.kg/163189/amty
-#EXTINF:-1 tvg-id="澳门综艺" tvg-name="澳门综艺" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",澳门综艺
-http://cdn6.123.rr.kg/163189/amzy
-#EXTINF:-1 tvg-id="澳门莲花" tvg-name="澳门莲花" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",澳门莲花
-http://cdn6.123.rr.kg/163189/amlh
 #EXTINF:-1 tvg-id="翡翠剧集台" tvg-name="翡翠剧集台" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",翡翠剧集台
 http://cdn6.123.rr.kg/163189/tvbd
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://img.freetv.us.ci/.png" group-title="港澳台",翡翠台
