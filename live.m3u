@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-06 09:09 (Asia/Shanghai) · 共 148 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-06 09:27 (Asia/Shanghai) · 共 180 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://xsmt.ccwu.cc/xsmt/smt.php?id=710
@@ -27,6 +27,8 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=718
 http://xsmt.ccwu.cc/xsmt/smt.php?id=719
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://img.freetv.us.ci/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",东方卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2229
+#EXTINF:-1 tvg-id="之江纪录" tvg-name="之江纪录" tvg-logo="https://img.freetv.us.ci/%E4%B9%8B%E6%B1%9F%E7%BA%AA%E5%BD%95.png" group-title="央视卫视",之江纪录
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8?
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://img.freetv.us.ci/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",北京卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=605
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://img.freetv.us.ci/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",四川卫视
@@ -35,10 +37,22 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=701
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2057
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广西卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=606
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://img.freetv.us.ci/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",延边卫视
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://img.freetv.us.ci/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",江苏卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=691
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",浙江卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=693
+#EXTINF:-1 tvg-id="浙江国际" tvg-name="浙江国际" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%9B%BD%E9%99%85.png" group-title="央视卫视",浙江国际
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江影视" tvg-name="浙江影视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%BD%B1%E8%A7%86.png" group-title="央视卫视",浙江影视
+https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?
+#EXTINF:-1 tvg-id="浙江民生休闲" tvg-name="浙江民生休闲" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E6%B0%91%E7%94%9F%E4%BC%91%E9%97%B2.png" group-title="央视卫视",浙江民生休闲
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 tvg-id="浙江钱江" tvg-name="浙江钱江" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E9%92%B1%E6%B1%9F.png" group-title="央视卫视",浙江钱江
+http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
+#EXTINF:-1 tvg-id="浙江钱江都市" tvg-name="浙江钱江都市" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E9%92%B1%E6%B1%9F%E9%83%BD%E5%B8%82.png" group-title="央视卫视",浙江钱江都市
+https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",深圳卫视
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1832
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖北卫视
@@ -58,7 +72,7 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=1615
 #EXTINF:-1 tvg-id="MTV Live" tvg-name="MTV Live" tvg-logo="https://img.freetv.us.ci/MTVLive.png" group-title="港澳台",MTV Live
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
 #EXTINF:-1 tvg-id="RHK 31" tvg-name="RHK 31" tvg-logo="https://img.freetv.us.ci/RHK31.png" group-title="港澳台",RHK 31
-http://xsmt.ccwu.cc/xsmt/smt.php?id=1823
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="RHK 32" tvg-name="RHK 32" tvg-logo="https://img.freetv.us.ci/RHK32.png" group-title="港澳台",RHK 32
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2230
 #EXTINF:-1 tvg-id="TVB Asia" tvg-name="TVB Asia" tvg-logo="https://img.freetv.us.ci/TVBAsia.png" group-title="港澳台",TVB Asia
@@ -115,8 +129,12 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=745
 http://xsmt.ccwu.cc/xsmt/smt.php?id=550
 #EXTINF:-1 tvg-id="大爱2台" tvg-name="大爱2台" tvg-logo="https://img.freetv.us.ci/%E5%A4%A7%E7%88%B12%E5%8F%B0.png" group-title="港澳台",大爱2台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=508
+#EXTINF:-1 tvg-id="好消息" tvg-name="好消息" tvg-logo="https://img.freetv.us.ci/%E5%A5%BD%E6%B6%88%E6%81%AF2.png" group-title="港澳台",好消息
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
 #EXTINF:-1 tvg-id="好消息 2" tvg-name="好消息 2" tvg-logo="https://img.freetv.us.ci/%E5%A5%BD%E6%B6%88%E6%81%AF2.png" group-title="港澳台",好消息 2
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2023
+#EXTINF:-1 tvg-id="好消息HD" tvg-name="好消息HD" tvg-logo="https://img.freetv.us.ci/%E5%A5%BD%E6%B6%88%E6%81%AF2.png" group-title="港澳台",好消息HD
+https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
 #EXTINF:-1 tvg-id="无线财经资讯台" tvg-name="无线财经资讯台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E8%B4%A2%E7%BB%8F%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="港澳台",无线财经资讯台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1820
 #EXTINF:-1 tvg-id="民视" tvg-name="民视" tvg-logo="https://img.freetv.us.ci/%E6%B0%91%E8%A7%86.png" group-title="港澳台",民视
@@ -150,7 +168,7 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=1766
 #EXTINF:-1 tvg-id="Al Jazeera" tvg-name="Al Jazeera" tvg-logo="https://img.freetv.us.ci/AlJazeera.png" group-title="新闻",Al Jazeera
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1089
 #EXTINF:-1 tvg-id="BBC World News" tvg-name="BBC World News" tvg-logo="https://img.freetv.us.ci/BBCWorldNews.png" group-title="新闻",BBC World News
-http://xsmt.ccwu.cc/xsmt/smt.php?id=2113
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1 tvg-id="Bloomberg TV" tvg-name="Bloomberg TV" tvg-logo="https://img.freetv.us.ci/BloombergTV.png" group-title="新闻",Bloomberg TV
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2884
 #EXTINF:-1 tvg-id="CBS HD" tvg-name="CBS HD" tvg-logo="https://img.freetv.us.ci/CBSHD.png" group-title="新闻",CBS HD
@@ -163,8 +181,18 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2562
 http://xsmt.ccwu.cc/xsmt/smt.php?id=265
 #EXTINF:-1 tvg-id="DW" tvg-name="DW" tvg-logo="https://img.freetv.us.ci/DW.png" group-title="新闻",DW
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2886
+#EXTINF:-1 tvg-id="Euronews" tvg-name="Euronews" tvg-logo="https://img.freetv.us.ci/Euronews.png" group-title="新闻",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 #EXTINF:-1 tvg-id="Fox News" tvg-name="Fox News" tvg-logo="https://img.freetv.us.ci/FoxNews.png" group-title="新闻",Fox News
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2535
+#EXTINF:-1 tvg-id="France 24" tvg-name="France 24" tvg-logo="https://img.freetv.us.ci/France24.png" group-title="新闻",France 24
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="NBC News" tvg-name="NBC News" tvg-logo="https://img.freetv.us.ci/NBCNews.png" group-title="新闻",NBC News
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+#EXTINF:-1 tvg-id="Newsmax" tvg-name="Newsmax" tvg-logo="https://img.freetv.us.ci/Newsmax.png" group-title="新闻",Newsmax
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 tvg-id="Rai News 24" tvg-name="Rai News 24" tvg-logo="https://img.freetv.us.ci/RaiNews24.png" group-title="新闻",Rai News 24
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 #EXTINF:-1 tvg-id="Skynews" tvg-name="Skynews" tvg-logo="https://img.freetv.us.ci/Skynews.png" group-title="新闻",Skynews
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2891
 #EXTINF:-1 tvg-id="TVBS HD" tvg-name="TVBS HD" tvg-logo="https://img.freetv.us.ci/TVBSHD.png" group-title="新闻",TVBS HD
@@ -187,6 +215,8 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=1989
 http://xsmt.ccwu.cc/xsmt/smt.php?id=60
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="新闻",凤凰资讯
 http://xsmt.ccwu.cc/xsmt/smt.php?id=61
+#EXTINF:-1 tvg-id="半岛阿拉伯语" tvg-name="半岛阿拉伯语" tvg-logo="https://img.freetv.us.ci/AlJazeeraArabic.png" group-title="新闻",半岛阿拉伯语
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 tvg-id="台视新闻台" tvg-name="台视新闻台" tvg-logo="https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="新闻",台视新闻台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2502
 #EXTINF:-1 tvg-id="壹新闻" tvg-name="壹新闻" tvg-logo="https://img.freetv.us.ci/%E5%A3%B9%E6%96%B0%E9%97%BB.png" group-title="新闻",壹新闻
@@ -195,16 +225,30 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2944
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2501
 #EXTINF:-1 tvg-id="年代新闻" tvg-name="年代新闻" tvg-logo="https://img.freetv.us.ci/%E5%B9%B4%E4%BB%A3%E6%96%B0%E9%97%BB.png" group-title="新闻",年代新闻
 http://xsmt.ccwu.cc/xsmt/smt.php?id=825
+#EXTINF:-1 tvg-id="日テレNEWS" tvg-name="日テレNEWS" tvg-logo="https://img.freetv.us.ci/NipponTVNews.png" group-title="新闻",日テレNEWS
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://img.freetv.us.ci/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="新闻",民视新闻台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=746
 #EXTINF:-1 tvg-id="非凡新闻台" tvg-name="非凡新闻台" tvg-logo="https://img.freetv.us.ci/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="新闻",非凡新闻台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=575
+#EXTINF:-1 tvg-id="24 Hour Free Movies" tvg-name="24 Hour Free Movies" tvg-logo="https://img.freetv.us.ci/24HourFreeMovies.png" group-title="电影",24 Hour Free Movies
+https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-id="AXN Taiwan" tvg-name="AXN Taiwan" tvg-logo="https://img.freetv.us.ci/AXNTaiwan.png" group-title="电影",AXN Taiwan
 http://xsmt.ccwu.cc/xsmt/smt.php?id=906
+#EXTINF:-1 tvg-id="Action Hollywood Movies" tvg-name="Action Hollywood Movies" tvg-logo="https://img.freetv.us.ci/ActionHollywood.png" group-title="电影",Action Hollywood Movies
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="Asianet" tvg-name="Asianet" tvg-logo="https://img.freetv.us.ci/Asianet.png" group-title="电影",Asianet
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="Asianet Movies" tvg-name="Asianet Movies" tvg-logo="https://img.freetv.us.ci/AsianetMovies.png" group-title="电影",Asianet Movies
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="Astrol Kplus" tvg-name="Astrol Kplus" tvg-logo="https://img.freetv.us.ci/AstrolKplus.png" group-title="电影",Astrol Kplus
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2697
 #EXTINF:-1 tvg-id="Axn HD" tvg-name="Axn HD" tvg-logo="https://img.freetv.us.ci/AxnHD.png" group-title="电影",Axn HD
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1023
+#EXTINF:-1 tvg-id="B4U Bhojpuri Plus" tvg-name="B4U Bhojpuri Plus" tvg-logo="https://img.freetv.us.ci/B4U.png" group-title="电影",B4U Bhojpuri Plus
+https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
+#EXTINF:-1 tvg-id="Bhojpuri Cinema" tvg-name="Bhojpuri Cinema" tvg-logo="https://img.freetv.us.ci/BhojpuriCinema.png" group-title="电影",Bhojpuri Cinema
+https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="CINEMAX" tvg-name="CINEMAX" tvg-logo="https://img.freetv.us.ci/CINEMAX.png" group-title="电影",CINEMAX
 http://xsmt.ccwu.cc/xsmt/smt.php?id=496
 #EXTINF:-1 tvg-id="Catchplay电影台" tvg-name="Catchplay电影台" tvg-logo="https://img.freetv.us.ci/Catchplay%E7%94%B5%E5%BD%B1%E5%8F%B0.png" group-title="电影",Catchplay电影台
@@ -231,6 +275,8 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2292
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
 #EXTINF:-1 tvg-id="Hollywood Movies" tvg-name="Hollywood Movies" tvg-logo="https://img.freetv.us.ci/HollywoodMovies.png" group-title="电影",Hollywood Movies
 http://xsmt.ccwu.cc/xsmt/smt.php?id=278
+#EXTINF:-1 tvg-id="MovieBox" tvg-name="MovieBox" tvg-logo="https://img.freetv.us.ci/MovieBox.png" group-title="电影",MovieBox
+https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
 #EXTINF:-1 tvg-id="One" tvg-name="One" tvg-logo="https://img.freetv.us.ci/One.png" group-title="电影",One
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2294
 #EXTINF:-1 tvg-id="Rock Actions" tvg-name="Rock Actions" tvg-logo="https://img.freetv.us.ci/RockActions.png" group-title="电影",Rock Actions
@@ -261,18 +307,26 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2099
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2024
 #EXTINF:-1 tvg-id="Animal Planet (Eng)" tvg-name="Animal Planet (Eng)" tvg-logo="https://img.freetv.us.ci/AnimalPlanet%28Eng%29.png" group-title="纪录片",Animal Planet (Eng)
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2011
+#EXTINF:-1 tvg-id="Asharq Discovery" tvg-name="Asharq Discovery" tvg-logo="https://img.freetv.us.ci/AsharqDiscovery.png" group-title="纪录片",Asharq Discovery
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Asia Food Network" tvg-name="Asia Food Network" tvg-logo="https://img.freetv.us.ci/AsiaFoodNetwork.png" group-title="纪录片",Asia Food Network
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
 #EXTINF:-1 tvg-id="Asia Travel" tvg-name="Asia Travel" tvg-logo="https://img.freetv.us.ci/AsiaTravel.png" group-title="纪录片",Asia Travel
 http://xsmt.ccwu.cc/xsmt/smt.php?id=479
+#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="https://img.freetv.us.ci/BBCEarthHD.png" group-title="纪录片",BBC Earth
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-id="BBC Earth HD" tvg-name="BBC Earth HD" tvg-logo="https://img.freetv.us.ci/BBCEarthHD.png" group-title="纪录片",BBC Earth HD
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2037
 #EXTINF:-1 tvg-id="BBC Earth Lifestyle" tvg-name="BBC Earth Lifestyle" tvg-logo="https://img.freetv.us.ci/BBCEarthLifestyle.png" group-title="纪录片",BBC Earth Lifestyle
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2038
+#EXTINF:-1 tvg-id="CGTN Documentary" tvg-name="CGTN Documentary" tvg-logo="https://img.freetv.us.ci/CGTNDocumentary.png" group-title="纪录片",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="CGTN 纪录" tvg-name="CGTN 纪录" tvg-logo="https://img.freetv.us.ci/CGTN%E7%BA%AA%E5%BD%95.png" group-title="纪录片",CGTN 纪录
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CI" tvg-name="CI" tvg-logo="https://img.freetv.us.ci/CI.png" group-title="纪录片",CI
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1243
 #EXTINF:-1 tvg-id="Discovery Asia" tvg-name="Discovery Asia" tvg-logo="https://img.freetv.us.ci/DiscoveryAsia.png" group-title="纪录片",Discovery Asia
-http://xsmt.ccwu.cc/xsmt/smt.php?id=2888
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 #EXTINF:-1 tvg-id="Dmax" tvg-name="Dmax" tvg-logo="https://img.freetv.us.ci/Dmax.png" group-title="纪录片",Dmax
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2889
 #EXTINF:-1 tvg-id="Fashion TV" tvg-name="Fashion TV" tvg-logo="https://img.freetv.us.ci/FashionTV.png" group-title="纪录片",Fashion TV
@@ -283,10 +337,14 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2615
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2508
 #EXTINF:-1 tvg-id="History" tvg-name="History" tvg-logo="https://img.freetv.us.ci/History.png" group-title="纪录片",History
 http://xsmt.ccwu.cc/xsmt/smt.php?id=472
+#EXTINF:-1 tvg-id="History Hit" tvg-name="History Hit" tvg-logo="https://img.freetv.us.ci/HistoryHit.png" group-title="纪录片",History Hit
+https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-id="NatGeo HD" tvg-name="NatGeo HD" tvg-logo="https://img.freetv.us.ci/NatGeoHD.png" group-title="纪录片",NatGeo HD
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2235
 #EXTINF:-1 tvg-id="NatGeo Wild HD" tvg-name="NatGeo Wild HD" tvg-logo="https://img.freetv.us.ci/NatGeoWildHD.png" group-title="纪录片",NatGeo Wild HD
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2106
+#EXTINF:-1 tvg-id="RT Documentary" tvg-name="RT Documentary" tvg-logo="https://img.freetv.us.ci/RTDocumentary.png" group-title="纪录片",RT Documentary
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="https://img.freetv.us.ci/TLC.png" group-title="纪录片",TLC
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1595
 #EXTINF:-1 tvg-id="亚洲旅游" tvg-name="亚洲旅游" tvg-logo="https://img.freetv.us.ci/%E4%BA%9A%E6%B4%B2%E6%97%85%E6%B8%B8.png" group-title="纪录片",亚洲旅游
@@ -295,5 +353,11 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2035
 #EXTINF:-1 tvg-id="动物星球" tvg-name="动物星球" tvg-logo="https://img.freetv.us.ci/%E5%8A%A8%E7%89%A9%E6%98%9F%E7%90%83.png" group-title="纪录片",动物星球
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
+#EXTINF:-1 tvg-id="南宁文旅" tvg-name="南宁文旅" tvg-logo="https://img.freetv.us.ci/%E5%8D%97%E5%AE%81%E6%96%87%E6%97%85.png" group-title="纪录片",南宁文旅
+https://hls.nntv.cn/nnlive/WLSH_24.m3u8
 #EXTINF:-1 tvg-id="探索频道" tvg-name="探索频道" tvg-logo="https://img.freetv.us.ci/%E6%8E%A2%E7%B4%A2%E9%A2%91%E9%81%93.png" group-title="纪录片",探索频道
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
+#EXTINF:-1 tvg-id="文旅纪录" tvg-name="文旅纪录" tvg-logo="https://img.freetv.us.ci/%E6%96%87%E6%97%85%E7%BA%AA%E5%BD%95.png" group-title="纪录片",文旅纪录
+https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
+#EXTINF:-1 tvg-id="洛阳文旅" tvg-name="洛阳文旅" tvg-logo="https://img.freetv.us.ci/%E6%B4%9B%E9%98%B3%E6%96%87%E6%97%85.png" group-title="纪录片",洛阳文旅
+https://live.lytv.com.cn/live/LYTV3.m3u8
