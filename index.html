@@ -108,6 +108,13 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <div class="suburl"><input id="urlTvbus" readonly><button onclick="copyUrl('urlTvbus',this)">复制</button></div>
 <div><span class="tag">台湾133台</span><span class="tag">日本38台</span><span class="tag">港澳</span><span class="tag">体育</span></div>
 </div>
+<div class="card" id="yingshiCard">
+<h3>🎬 <span data-t="影视直播间">影视直播间</span></h3>
+<p><span id="yingshiCount">虎牙+斗鱼放映房</span>，24 小时轮播电影、电视剧、动漫。通用 m3u 订阅，每 3 小时自动更新验活，个别房间可能临时下播，换一间即可。</p>
+<div class="suburl"><input id="urlYingshi" readonly><button onclick="copyUrl('urlYingshi',this)">复制</button></div>
+<div><span class="tag">虎牙影视</span><span class="tag">斗鱼影视</span><span class="tag">电影</span><span class="tag">电视剧</span><span class="tag">动漫</span></div>
+<p class="updated" id="yingshiUpdated"></p>
+</div>
 </div>
 
 <h2 data-t="三步开始看">三步开始看</h2>
@@ -154,20 +161,24 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <li data-t="电视 / 盒子 / 手机全平台配置，远程协助安装">电视 / 盒子 / 手机全平台配置，远程协助安装</li>
 <li data-t="长期维护：源失效自动修复更新">长期维护：源失效自动修复更新</li>
 </ul>
-<p style="margin-top:8px"><span data-t="联系方式">联系方式</span>：<a href="mailto:wangjiayun110@gmail.com" id="contactLink">wangjiayun110@gmail.com</a></p>
 </div>
 </div>
 
 <footer>
 <p>本站总访问量 <span id="busuanzi_value_site_pv">—</span> 次 · 访客数 <span id="busuanzi_value_site_uv">—</span> 人</p>
-<p data-t="本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。如涉及版权问题，请联系处理。">本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。如涉及版权问题，请联系处理。</p>
-<p><span data-t="版权联系">版权联系</span>：<a href="mailto:wangjiayun110@gmail.com" id="mailAddr">wangjiayun110@gmail.com</a> · FreeTV · <span data-t="每日自动更新">每日自动更新</span></p>
+<p data-t="本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。">本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。</p>
+<p>FreeTV · <span data-t="每日自动更新">每日自动更新</span></p>
 </footer>
 </div>
 <script>
 const base = location.origin + location.pathname.replace(/[^/]*$/, '');
 document.getElementById('urlLive').value = base + 'live.m3u';
 document.getElementById('urlTvbus').value = base + 'tvbus.m3u';
+document.getElementById('urlYingshi').value = base + 'yingshi.m3u';
+fetch('yingshi.json').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(d=>{
+  document.getElementById('yingshiCount').textContent = '虎牙+斗鱼放映房共 ' + d.total + ' 间';
+  document.getElementById('yingshiUpdated').textContent = '最近更新：' + d.updated + '（北京时间）· 每 3 小时自动刷新';
+}).catch(()=>{ document.getElementById('yingshiCard').style.display = 'none'; });
 function copyUrl(id, btn){
   const el = document.getElementById(id);
   el.select(); el.setSelectionRange(0, 99999);
@@ -200,7 +211,7 @@ fetch('channels.json').then(r=>r.json()).then(d=>{
   });
 }).catch(()=>{ document.getElementById('channels').innerHTML = '<p class="updated">频道列表加载失败，请直接使用上方订阅地址。</p>'; });
 // 简繁切换（界面文案）
-const T2S = {'免费直播源':'免費直播源','港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片 · 每日自动检测更新':'港台直播源 m3u 免費訂閱 · 央視衛視 / 港澳台 / 新聞 / 電影 / 紀錄片 · 每日自動檢測更新','精选频道':'精選頻道','今日检测可播':'今日檢測可播','完全免费':'完全免費','看港台台卡顿？试试高速线路':'看港台台卡頓？試試高速線路','（广告位）':'（廣告位）','订阅地址':'訂閱地址','直链版（推荐）':'直鏈版（推薦）','通用 m3u 订阅，观众直连上游播放。支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，带台标与节目单（EPG）。':'通用 m3u 訂閱，觀眾直連上游播放。支援 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，帶台標與節目單（EPG）。','P2P 版（酷9 专用）':'P2P 版（酷9 專用）','642 台 tvbus P2P 源，含台湾、日本全台。须用酷9播放器导入 P2P 协议后观看，观众之间互相传流。':'642 台 tvbus P2P 源，含台灣、日本全台。須用酷9播放器匯入 P2P 協議後觀看，觀眾之間互相傳流。','三步开始看':'三步開始看','复制订阅地址':'複製訂閱地址','点上方「复制」按钮，拿到 live.m3u 地址。':'點上方「複製」按鈕，拿到 live.m3u 地址。','导入播放器':'匯入播放器','打开 TiviMate / VLC / PotPlayer，在「添加播放列表 / 网络流」里粘贴地址。电视端推荐 TiviMate 或酷9。':'打開 TiviMate / VLC / PotPlayer，在「添加播放列表 / 網絡流」裡貼上地址。電視端推薦 TiviMate 或酷9。','选台观看':'選台觀看','按分组选台即可。个别台在你的网络下打不开属正常现象，换同组其他台或等次日更新。':'按分組選台即可。個別台在你的網絡下打不開屬正常現象，換同組其他台或等次日更新。','酷9 导入 P2P 版说明':'酷9 匯入 P2P 版說明','频道列表':'頻道列表','加载中…':'載入中…','支持与服务':'支援與服務','随缘打赏':'隨緣打賞','本站免费维护，你的支持是持续更新的动力。':'本站免費維護，你的支持是持續更新的動力。','收款码待更新':'收款碼待更新','电视直播搭建服务':'電視直播搭建服務','想要专属稳定的电视直播系统？我们提供一对一搭建：':'想要專屬穩定的電視直播系統？我們提供一對一搭建：','联系方式':'聯繫方式','本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。如涉及版权问题，请联系处理。':'本站所有直播源均收集自互聯網公開資源，僅供技術學習與交流測試，請在 24 小時內刪除。如涉及版權問題，請聯繫處理。','版权联系':'版權聯繫','每日自动更新':'每日自動更新'};
+const T2S = {'免费直播源':'免費直播源','港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片 · 每日自动检测更新':'港台直播源 m3u 免費訂閱 · 央視衛視 / 港澳台 / 新聞 / 電影 / 紀錄片 · 每日自動檢測更新','精选频道':'精選頻道','今日检测可播':'今日檢測可播','完全免费':'完全免費','看港台台卡顿？试试高速线路':'看港台台卡頓？試試高速線路','（广告位）':'（廣告位）','订阅地址':'訂閱地址','直链版（推荐）':'直鏈版（推薦）','通用 m3u 订阅，观众直连上游播放。支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，带台标与节目单（EPG）。':'通用 m3u 訂閱，觀眾直連上游播放。支援 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器，帶台標與節目單（EPG）。','P2P 版（酷9 专用）':'P2P 版（酷9 專用）','642 台 tvbus P2P 源，含台湾、日本全台。须用酷9播放器导入 P2P 协议后观看，观众之间互相传流。':'642 台 tvbus P2P 源，含台灣、日本全台。須用酷9播放器匯入 P2P 協議後觀看，觀眾之間互相傳流。','三步开始看':'三步開始看','复制订阅地址':'複製訂閱地址','点上方「复制」按钮，拿到 live.m3u 地址。':'點上方「複製」按鈕，拿到 live.m3u 地址。','导入播放器':'匯入播放器','打开 TiviMate / VLC / PotPlayer，在「添加播放列表 / 网络流」里粘贴地址。电视端推荐 TiviMate 或酷9。':'打開 TiviMate / VLC / PotPlayer，在「添加播放列表 / 網絡流」裡貼上地址。電視端推薦 TiviMate 或酷9。','选台观看':'選台觀看','按分组选台即可。个别台在你的网络下打不开属正常现象，换同组其他台或等次日更新。':'按分組選台即可。個別台在你的網絡下打不開屬正常現象，換同組其他台或等次日更新。','酷9 导入 P2P 版说明':'酷9 匯入 P2P 版說明','频道列表':'頻道列表','加载中…':'載入中…','支持与服务':'支援與服務','随缘打赏':'隨緣打賞','本站免费维护，你的支持是持续更新的动力。':'本站免費維護，你的支持是持續更新的動力。','收款码待更新':'收款碼待更新','电视直播搭建服务':'電視直播搭建服務','想要专属稳定的电视直播系统？我们提供一对一搭建：':'想要專屬穩定的電視直播系統？我們提供一對一搭建：','联系方式':'聯繫方式','本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试，请在 24 小时内删除。':'本站所有直播源均收集自互聯網公開資源，僅供技術學習與交流測試，請在 24 小時內刪除。如涉及版權問題，請聯繫處理。','版权联系':'版權聯繫','每日自动更新':'每日自動更新'};
 let trad = false;
 document.getElementById('langBtn').addEventListener('click', function(){
   trad = !trad;
