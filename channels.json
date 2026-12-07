@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07 23:28",
+ "updated": "2026-12-08 07:36",
  "total": 127,
- "alive": 126,
+ "alive": 125,
  "channels": [
   {
    "group": "央视卫视",
@@ -36,7 +36,7 @@
    "name": "RHK 31",
    "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
    "logo": "https://img.freetv.us.ci/RHK31.png",
-   "alive": false
+   "alive": true
   },
   {
    "group": "纪录片",
@@ -818,7 +818,7 @@
    "url": "http://112.85.93.3:7788/624878396",
    "logo": "https://img.freetv.us.ci/CCTV-6%E7%94%B5%E5%BD%B1.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -850,7 +850,7 @@
    "url": "http://112.85.93.3:7788/667987558",
    "logo": "https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
