@@ -32,6 +32,11 @@
 - 电视台标下载（频道台标 PNG）：https://freetv.us.ci/logos.html
 - 直播源格式转换（M3U/TXT/JSON 互转）：https://freetv.us.ci/convert.html
 
+## 电报频道与交流群
+
+- 电报频道（台单更新通知）：https://t.me/freetv_us_ci
+- 电报交流群（频道故障反馈与播放器使用交流）：https://t.me/freetv_chat
+
 ## 关键事实
 
 - 直连版订阅支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
