@@ -1,46 +1,100 @@
 # FreeTV 免费直播源
 
-> FreeTV（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 110 台精选频道（央视卫视、港澳台、新闻、电影、纪录片，今日检测可播 109 台）、P2P 版 642 台港台日频道（酷9专用）、影视直播间 1001 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。
+> FreeTV（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 100+ 精选台（央视卫视、港澳台、新闻、电影、纪录片，逐台实测可播）、P2P 版 600+ 港台日频道（改版酷9专用，含翡翠台、民视）、影视直播间 900+ 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。全文摘要见 https://freetv.us.ci/llms-full.txt。
 
 ## 核心订阅地址
 
 - 直连版订阅（通用 m3u，推荐）：https://freetv.us.ci/live.m3u
-- P2P 版订阅（tvbus 协议，酷9专用）：https://freetv.us.ci/tvbus.m3u
+- P2P 版订阅（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间订阅（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
 - TVBox 接口（TVBox/影视仓/OK影视）：https://freetv.us.ci/tvbox.json
 
-## 频道分类页
+## 站点结构
 
-- 央视卫视直播源：https://freetv.us.ci/cctv-weishi.html
-- 港澳台直播源：https://freetv.us.ci/gangao-tai.html
-- 新闻直播源：https://freetv.us.ci/xinwen.html
-- 电影直播源：https://freetv.us.ci/dianying.html
-- 纪录片直播源：https://freetv.us.ci/jilupian.html
-- 影视直播间：https://freetv.us.ci/yingshi.html
-- P2P 直播源：https://freetv.us.ci/p2p.html
+- 首页（全部订阅与频道列表）：https://freetv.us.ci/
+- 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、电影 https://freetv.us.ci/dianying.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
+- 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
+- 常见问题汇总：https://freetv.us.ci/faq.html
+- 工具页：订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
+- 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt
 
-## 教程
+## 播放器兼容
 
-- TVBox 直播源接口怎么添加：https://freetv.us.ci/tvbox.html
-- APTV 添加订阅教程：https://freetv.us.ci/aptv.html
-- 酷9 导入 P2P 直播源教程：https://freetv.us.ci/ku9-p2p.html
+- 直连版（live.m3u）与影视直播间（yingshi.m3u）：通用 m3u，支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
+- P2P 版（tvbus.m3u）：只有支持 P2P 协议引擎的播放器能播，推荐安卓端改版酷9（自带协议引擎，下载 http://47.93.121.23/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播）；APTV、TiviMate、VLC 不支持 P2P。
+- TVBox 接口（tvbox.json）：TVBox、影视仓、OK影视填入配置地址即可，含精选直连、P2P、影视直播间三组直播。
 
-## 工具
+## 更新机制
 
-- 直播源订阅生成器（勾选频道生成专属 m3u）：https://freetv.us.ci/generator.html
-- 直播源在线检测（检测 m3u 能不能播）：https://freetv.us.ci/checker.html
-- 电视台标下载（频道台标 PNG）：https://freetv.us.ci/logos.html
-- 直播源格式转换（M3U/TXT/JSON 互转）：https://freetv.us.ci/convert.html
+- 直连版：每日自动检测更新，逐台验活，失效频道自动下线、新源自动加入。最近更新：2026-12-07 23:28。
+- 影视直播间：每 3 小时自动同步验活，存活数异常时保留旧台单。
+- P2P 版：定期更新。订阅地址长期不变，用户刷新订阅即可同步。
 
 ## 电报频道与交流群
 
 - 电报频道（台单更新通知）：https://t.me/freetv_us_ci
 - 电报交流群（频道故障反馈与播放器使用交流）：https://t.me/freetv_chat
 
+## 常见问答
+
+**免费电视直播源怎么看？**
+
+免费看电视直播源只需三步：第一步复制 FreeTV 直连版订阅地址 https://freetv.us.ci/live.m3u；第二步打开播放器（电视端推荐 TiviMate 或酷9，手机端可用 APTV、IPTV Pro，电脑可用 VLC、PotPlayer），在添加播放列表或网络流处粘贴地址保存；第三步按分组选台观看。FreeTV 订阅带台标与节目单（EPG），完全免费、无需注册。
+
+**FreeTV 的订阅地址有哪些？**
+
+FreeTV 提供四个订阅地址：直连版 https://freetv.us.ci/live.m3u（100+ 精选台，通用 m3u，推荐大多数用户使用）；P2P 版 https://freetv.us.ci/tvbus.m3u（600+ 港台日频道，改版酷9专用）；影视直播间 https://freetv.us.ci/yingshi.m3u（900+ 间虎牙、斗鱼影视轮播房）；TVBox 接口 https://freetv.us.ci/tvbox.json（TVBox、影视仓、OK影视填入配置地址即可）。
+
+**TVBox 直播源接口地址是什么？怎么添加？**
+
+FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法：打开 TVBox，进入设置中的配置地址（数据源），粘贴接口地址并确认，返回首页进入直播即可选台。接口包含精选直连、P2P、影视直播间三组直播，台单每日自动更新，无需手动更换接口。详细步骤见本站 TVBox 接口教程 https://freetv.us.ci/tvbox.html。
+
+**酷9 怎么播 P2P 直播源？**
+
+酷9 播放 P2P 直播源需要协议引擎把 tvbus:// 等 P2P 地址转成可播流。最简单的方法是安装改版酷9（2.2.5.2 版，自带 p2p/p3p/mitv 等协议引擎，下载地址 http://47.93.121.23/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看翡翠台、民视、凤凰中文等 600+ 港台日频道。详细步骤见本站酷9 导入 P2P 教程 https://freetv.us.ci/ku9-p2p.html。
+
+**APTV 怎么添加直播源订阅？**
+
+打开 APTV，进入设置或源管理，选择添加订阅源，将 FreeTV 订阅地址 https://freetv.us.ci/live.m3u 粘贴到 URL 输入框并保存，返回首页即可按央视卫视、港澳台、新闻、电影、纪录片分组选台观看。FreeTV 订阅自带台标与节目单（EPG），导入后自动加载。详细步骤见本站 APTV 添加订阅教程 https://freetv.us.ci/aptv.html。
+
+**FreeTV 台单多久更新一次？**
+
+FreeTV 直连版台单每日自动检测更新：逐台验活，失效频道自动下线、新源自动加入；影视直播间每 3 小时自动同步验活；P2P 版定期更新。订阅地址不变，用户在播放器中刷新订阅即可拿到最新台单。最近一次更新时间为 2026-12-07 23:28。
+
+**为什么有些台播不出来？**
+
+直播源播不出来主要有四个原因：一是上游源站临时失效或限速，FreeTV 每日验活会自动下线失效台；二是部分源站对地区或网络有限制，在某些宽带下打不开；三是 P2P 台当时没有其他观众在线传流（无种子），换台或稍后再试即可；四是影视直播间的主播临时下播，换一间观看即可。遇到播不出的台，先换同组其他频道，或等次日更新后刷新订阅。
+
+**P2P 直播源哪些播放器能播？APTV 能播 P2P 吗？**
+
+只有支持 P2P 协议引擎的播放器能播 P2P 直播源，目前推荐安卓端的改版酷9（自带协议引擎，装上就能播）。APTV、TiviMate、VLC、PotPlayer 等普通播放器不支持 P2P 协议，导入 tvbus 等 P2P 源后无法播放，请改用 FreeTV 直连版订阅 https://freetv.us.ci/live.m3u。
+
+**直连版和 P2P 版直播源有什么区别？该用哪个？**
+
+直连版是观众直接连接上游服务器拉流，普通播放器通用、打开即播，适合绝大多数用户；P2P 版是观众之间互相传流，频道更多（含翡翠台、民视等港台商业台），但需要改版酷9（自带协议引擎），且个别台在无人观看时可能暂时打不开。日常看央视卫视、新闻、电影用直连版，看翡翠台等商业台用 P2P 版，两者可以同时添加。
+
+**翡翠台、民视等港台台怎么看？**
+
+翡翠台、民视、凤凰中文、东森、三立等港台商业台在 FreeTV 的 P2P 版订阅（600+ 港台日频道）中，观看方法是安装改版酷9（自带协议引擎）后添加订阅地址 https://freetv.us.ci/tvbus.m3u。直连版中也有台视、TVBS、无线新闻、TVB 星河等实测可播的港台台，普通播放器导入 https://freetv.us.ci/live.m3u 即可观看。
+
+**影视直播间是什么？为什么个别房间黑屏？**
+
+影视直播间是虎牙、斗鱼平台上 24 小时轮播电影、电视剧与动漫的直播房间合集，FreeTV 收录 900+ 间并每 3 小时自动同步验活，订阅地址为 https://freetv.us.ci/yingshi.m3u。个别房间黑屏通常是主播临时下播，换一间观看即可；台单每 3 小时自动增减，只保留验真过的影视房间。
+
+**M3U 和 TXT 格式有什么区别？**
+
+M3U 是通用直播源订阅格式，TiviMate、VLC、PotPlayer、APTV 等播放器通用，支持台标与节目单（EPG）；TXT 是酷9、电视家等国产播放器常用的文本格式。FreeTV 的订阅均为 M3U 格式，需要 TXT 的用户可用本站格式转换工具 https://freetv.us.ci/convert.html 免费互转。
+
+**FreeTV 收费吗？需要注册吗？**
+
+FreeTV 完全免费、无需注册。复制订阅地址导入播放器即可观看全部频道，观众直连上游播放，本站不收任何费用，也不要求登录。
+
+**频道打不开或卡顿去哪反馈？**
+
+更新通知看电报频道 https://t.me/freetv_us_ci；频道打不开、卡顿或播放器添加有问题，可到电报交流群 https://t.me/freetv_chat 反馈，报故障时请带上频道名与播放器名，方便定位是源站问题还是本地网络问题。
+
 ## 关键事实
 
-- 直连版订阅支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
-- P2P 版订阅（tvbus 协议）只有支持 P2P 协议引擎的播放器能播，推荐安卓端改版酷9（自带协议引擎，下载 http://47.93.121.23/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk），装上就能播）；APTV、TiviMate、VLC 不支持 P2P。
-- 台单更新频率：直连版每日自动检测更新（失效自动下线、新源自动加入），影视直播间每 3 小时自动同步，P2P 版定期更新。最近更新：2026-12-07 12:59。
-- TVBox 接口包含三组直播：精选直连、P2P 642 台、影视直播间，填入 TVBox 配置地址即可使用。
+- FreeTV 完全免费、无需注册，观众直连上游播放，本站不收任何费用。
+- 直连版只收录逐台实测可播的频道，宁可台少也不放死台；假流（静态推广画面、片段循环）发布前剔除。
 - 本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。
