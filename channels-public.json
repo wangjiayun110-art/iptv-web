@@ -658,5 +658,121 @@
   "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
   "group": "央视卫视",
   "logo": "黑龙江卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-1 综合",
+  "url": "http://116.237.170.51:7788/608807420",
+  "logo": "CCTV-1综合.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-2 财经",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+  "logo": "CCTV-2财经.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-3 综艺",
+  "url": "http://112.85.93.3:7788/624878271",
+  "logo": "CCTV-3综艺.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-4 中文国际",
+  "url": "http://116.237.170.51:7788/608807416",
+  "logo": "CCTV-4中文国际.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-5 体育",
+  "url": "http://116.237.170.51:7788/641886683",
+  "logo": "CCTV-5体育.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-6 电影",
+  "url": "http://112.85.93.3:7788/624878396",
+  "logo": "CCTV-6电影.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-7 国防军事",
+  "url": "http://175.24.134.198:1234/673168121",
+  "logo": "CCTV-7国防军事.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-8 电视剧",
+  "url": "http://112.85.93.3:7788/624878356",
+  "logo": "CCTV-8电视剧.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-10 科教",
+  "url": "http://112.85.93.3:7788/624878405",
+  "logo": "CCTV-10科教.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-11 戏曲",
+  "url": "http://112.85.93.3:7788/667987558",
+  "logo": "CCTV-11戏曲.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-13 新闻",
+  "url": "http://175.24.134.198:1234/608807423",
+  "logo": "CCTV-13新闻.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-14 少儿",
+  "url": "http://175.24.134.198:1234/624878440",
+  "logo": "CCTV-14少儿.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-15 音乐",
+  "url": "http://xch819.cn:7788/673168223",
+  "logo": "CCTV-15音乐.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-16 奥林匹克",
+  "url": "http://183.129.255.66:8480/hls/17/index.m3u8",
+  "logo": "CCTV-16奥林匹克.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-17 农业农村",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
+  "logo": "CCTV-17农业农村.png",
+  "backup": "http://183.129.255.66:8480/hls/18/index.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "山东卫视",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8",
+  "logo": "山东卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "山东教育",
+  "url": "http://175.24.134.198:1234/609154353",
+  "logo": "山东教育.png",
+  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8"
  }
 ]
