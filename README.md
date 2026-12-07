@@ -5,7 +5,7 @@
 ## 订阅地址
 
 - **直链版（推荐）**：https://freetv.us.ci/live.m3u
-  - 140+ 频道：央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片，带台标与 EPG 节目单
+  - 100+ 精选频道：央视卫视 / 港澳台 / 新闻 / 电影 / 纪录片，带台标与 EPG 节目单
   - 支持 TiviMate、VLC、PotPlayer、IPTV Pro 等播放器
 - **P2P 版（酷9 专用）**：https://freetv.us.ci/tvbus.m3u
   - 642 台 tvbus P2P 源（含台湾、日本全台），须用酷9播放器导入 P2P 协议观看
@@ -14,7 +14,7 @@
 
 ## 自动更新
 
-GitHub Actions 每日 06:00（北京时间）运行 `gen-public-m3u.py`：逐台检测存活后重生成 `live.m3u` 与 `channels.json`。策展台单在 `channels-public.json`。
+每日 07:00（北京时间）自动运行 `gen-public-m3u.py`：逐台检测存活后重生成 `live.m3u` 与 `channels.json`。策展台单在 `channels-public.json`。
 
 ## 免责声明
 
