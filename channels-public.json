@@ -1,1 +1,638 @@
-[{"group": "央视卫视", "name": "CCTV-9 纪录", "url": "http://74.91.26.218:82/live/cctv9hd.m3u8", "logo": "CCTV-9纪录"}, {"group": "央视卫视", "name": "CCTV-12 社会与法", "url": "http://74.91.26.218:82/live/cctv12hd.m3u8", "logo": "CCTV-12社会与法"}, {"group": "新闻", "name": "BBC World News", "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8", "logo": "BBCWorldNews"}, {"group": "新闻", "name": "France 24", "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8", "logo": "France24"}, {"group": "港澳台", "name": "RHK 31", "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8", "logo": "RHK31"}, {"group": "纪录片", "name": "Discovery Asia", "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8", "logo": "DiscoveryAsia"}, {"group": "央视卫视", "name": "浙江钱江都市", "url": "https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8", "logo": "浙江钱江都市"}, {"group": "央视卫视", "name": "浙江国际", "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8", "logo": "浙江国际"}, {"group": "央视卫视", "name": "浙江民生休闲", "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8", "logo": "浙江民生休闲"}, {"group": "央视卫视", "name": "浙江影视", "url": "https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?", "logo": "浙江影视"}, {"group": "央视卫视", "name": "浙江钱江", "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8", "logo": "浙江钱江"}, {"group": "央视卫视", "name": "之江纪录", "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8?", "logo": "之江纪录"}, {"group": "央视卫视", "name": "延边卫视", "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#", "logo": "延边卫视"}, {"group": "港澳台", "name": "好消息", "url": "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8", "logo": "好消息2"}, {"group": "新闻", "name": "Newsmax", "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8", "logo": "Newsmax"}, {"group": "新闻", "name": "Euronews", "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8", "logo": "Euronews"}, {"group": "新闻", "name": "Rai News 24", "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8", "logo": "RaiNews24"}, {"group": "新闻", "name": "日テレNEWS", "url": "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8", "logo": "NipponTVNews"}, {"group": "新闻", "name": "半岛阿拉伯语", "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8", "logo": "AlJazeeraArabic"}, {"group": "电影", "name": "24 Hour Free Movies", "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8", "logo": "24HourFreeMovies"}, {"group": "电影", "name": "Asianet", "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8", "logo": "Asianet"}, {"group": "电影", "name": "Asianet Movies", "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8", "logo": "AsianetMovies"}, {"group": "电影", "name": "Bhojpuri Cinema", "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8", "logo": "BhojpuriCinema"}, {"group": "电影", "name": "Action Hollywood Movies", "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8", "logo": "ActionHollywood"}, {"group": "电影", "name": "MovieBox", "url": "https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8", "logo": "MovieBox"}, {"group": "纪录片", "name": "文旅纪录", "url": "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8", "logo": "文旅纪录"}, {"group": "纪录片", "name": "南宁文旅", "url": "https://hls.nntv.cn/nnlive/WLSH_24.m3u8", "logo": "南宁文旅"}, {"group": "纪录片", "name": "CGTN Documentary", "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8", "logo": "CGTNDocumentary"}, {"group": "纪录片", "name": "CGTN 纪录", "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8", "logo": "CGTN纪录"}, {"group": "纪录片", "name": "History Hit", "url": "https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8", "logo": "HistoryHit"}, {"group": "纪录片", "name": "Asharq Discovery", "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8", "logo": "AsharqDiscovery"}, {"group": "纪录片", "name": "BBC Earth", "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8", "logo": "BBCEarthHD"}, {"name": "TVBS-Asia", "group": "港澳台", "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8", "logo": "TVBS-Asia"}, {"name": "CNBC", "url": "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8", "group": "新闻", "logo": "CNBC"}, {"name": "半岛电视台", "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8", "group": "新闻", "logo": ""}, {"name": "Sky News", "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c38d369f-a87e-4b1a-aaa2-22434542ee4a/0.m3u8", "group": "新闻", "logo": "Skynews"}, {"name": "台视HD", "url": "http://91.226.96.110:5555/TTV/index.m3u8", "group": "港澳台", "logo": ""}, {"name": "台视新闻", "url": "http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8", "group": "港澳台", "logo": ""}, {"name": "无线新闻台", "url": "http://cc.123.rr.kg/163189/wxxw", "group": "港澳台", "logo": ""}, {"name": "TVB娱乐新闻台", "url": "http://cc.123.rr.kg/163189/ylxw", "group": "港澳台", "logo": ""}, {"name": "TVB星河", "url": "http://cc.123.rr.kg/163189/tvbxh", "group": "港澳台", "logo": ""}, {"name": "NewsWorld", "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "Pet Club TV", "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "翡翠台", "url": "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0", "group": "港澳台", "logo": ""}, {"name": "HOY TV", "url": "https://fast.hidns.vip/163189/hoy", "group": "港澳台", "logo": ""}, {"name": "HOY资讯", "url": "https://fast.hidns.vip/163189/hoy78", "group": "港澳台", "logo": ""}, {"name": "RTHK32", "url": "https://fast.hidns.vip/163189/rthk32", "group": "港澳台", "logo": ""}, {"name": "红牛运动", "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8", "group": "纪录片", "logo": ""}, {"name": "CGN TV中文台", "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8", "group": "港澳台", "logo": ""}, {"name": "CNA", "url": "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd", "group": "港澳台", "logo": ""}, {"name": "三立新闻", "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "中天新闻", "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "东森新闻", "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "中视新闻", "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "华视新闻", "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "民视新闻", "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "TVBS新闻", "url": "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "新唐人", "url": "https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8", "group": "港澳台", "logo": ""}, {"name": "人间卫视", "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8", "group": "港澳台", "logo": ""}, {"name": "唯心电视", "url": "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "Hope", "url": "http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8", "group": "港澳台", "logo": ""}, {"name": "韩国tvN", "url": "https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN", "group": "电影", "logo": ""}, {"name": "🇰🇷韩国AriangTV", "url": "http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8", "group": "新闻", "logo": ""}, {"name": "RT News", "url": "https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8", "group": "新闻", "logo": ""}, {"name": "TRT World", "url": "https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8", "group": "新闻", "logo": ""}, {"name": "Global News", "url": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8", "group": "新闻", "logo": ""}, {"name": "Newsmax 2", "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/1.m3u8", "group": "新闻", "logo": ""}, {"name": "TBS Seoul", "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8", "group": "新闻", "logo": ""}, {"name": "WION", "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8", "group": "新闻", "logo": ""}, {"name": "Trace Sport Stars", "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist720p.m3u8", "group": "纪录片", "logo": ""}, {"name": "Wild Earth", "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8", "group": "纪录片", "logo": ""}, {"name": "MovieSphere", "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8", "group": "电影", "logo": ""}, {"name": "🇪🇸西班牙DW Español Ⓢ", "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8", "group": "新闻", "logo": ""}, {"name": "🇲🇽墨西哥Alcarria TV", "url": "http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8", "group": "新闻", "logo": ""}, {"name": "🇫🇮芬兰Alfa Ⓢ", "url": "https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940", "group": "新闻", "logo": ""}, {"name": "🇨🇷哥斯达黎加Canal 8", "url": "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8", "group": "新闻", "logo": ""}, {"name": "🇹🇭泰国Thai PBS", "url": "http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8", "group": "新闻", "logo": ""}, {"name": "🇰🇷韩国GS Shop", "url": "https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8", "group": "电影", "logo": ""}, {"name": "🇺🇸美国Fox weather", "url": "https://247wlive.foxweather.com/stream/index_1280x720.m3u8", "group": "新闻", "logo": ""}, {"name": "🇮🇳印度9Bharatvarsh", "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_720p/chunks.m3u8", "group": "新闻", "logo": ""}, {"name": "美国·彭博财经", "url": "https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8", "group": "新闻", "logo": ""}, {"name": "加拿大·Global新闻", "url": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8", "group": "新闻", "logo": ""}, {"name": "韩·EBS1", "url": "http://ebsonairios.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8", "group": "电影", "logo": ""}, {"name": "韩·EBS2", "url": "http://ebsonairios.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8", "group": "电影", "logo": ""}, {"name": "韩·EBSe", "url": "http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8", "group": "电影", "logo": ""}, {"name": "韩·EBSi", "url": "http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8", "group": "电影", "logo": ""}, {"name": "韩·KBS LIVE", "url": "http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8", "group": "电影", "logo": ""}, {"name": "韩·KoreaTV", "url": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8", "group": "新闻", "logo": ""}, {"name": "韩·TBS", "url": "https://cdntv.tbs.seoul.kr/tbs/_definst_/tbs_tv_web_720.smil/playlist.m3u8", "group": "新闻", "logo": ""}, {"name": "韩国Gsmyshop", "url": "https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8", "group": "新闻", "logo": ""}, {"name": "韩国EBS+1", "url": "http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/PLAYLIST.m3u8", "group": "电影", "logo": ""}, {"name": "韩国EBD-Kids", "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8", "group": "新闻", "logo": ""}, {"name": "联合国UNTV", "url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8", "group": "新闻", "logo": ""}, {"name": "C31 TV", "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8", "group": "电影", "logo": ""}, {"name": "Trace Sports", "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8", "group": "纪录片", "logo": ""}, {"name": "CGTN", "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8", "group": "新闻", "logo": ""}, {"name": "韩国阿里郎", "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8", "group": "新闻", "logo": ""}, {"name": "EBS Kids", "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshij", "group": "电影", "logo": ""}, {"name": "湖南卫视4K", "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8", "group": "央视卫视", "logo": ""}, {"name": "浙江卫视4K", "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8", "group": "央视卫视", "logo": ""}, {"name": "南国都市4K", "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de", "group": "央视卫视", "logo": ""}, {"name": "CH8", "url": "http://cdn6.123.rr.kg/163189/ch8", "group": "港澳台", "logo": ""}, {"name": "CHU", "url": "http://cdn6.123.rr.kg/163189/chu", "group": "港澳台", "logo": ""}, {"name": "TVB星河2", "url": "http://cdn6.123.rr.kg/163189/tvbxh", "group": "港澳台", "logo": ""}, {"name": "翡翠剧集台", "url": "http://cdn6.123.rr.kg/163189/tvbd", "group": "港澳台", "logo": ""}, {"name": "TVB1", "url": "http://cdn6.123.rr.kg/163189/tvb1", "group": "港澳台", "logo": ""}, {"name": "TVBJ1", "url": "http://cdn6.123.rr.kg/163189/j1", "group": "港澳台", "logo": ""}, {"name": "无线新闻台2", "url": "http://cdn6.123.rr.kg/163189/wxxwt", "group": "港澳台", "logo": ""}, {"name": "TVB亚洲武侠", "url": "http://cdn6.123.rr.kg/163189/yzwx", "group": "港澳台", "logo": ""}, {"name": "凤凰中文", "url": "http://cdn6.123.rr.kg/163189/fhzw", "group": "港澳台", "logo": ""}, {"name": "凤凰资讯", "url": "http://cdn6.123.rr.kg/163189/fhzx", "group": "港澳台", "logo": ""}, {"name": "HOY资讯台", "url": "http://cdn.123.rr.kg/163189/hoy78", "group": "港澳台", "logo": ""}]
+[
+ {
+  "group": "央视卫视",
+  "name": "CCTV-9 纪录",
+  "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+  "logo": "CCTV-9纪录"
+ },
+ {
+  "group": "央视卫视",
+  "name": "CCTV-12 社会与法",
+  "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+  "logo": "CCTV-12社会与法"
+ },
+ {
+  "group": "新闻",
+  "name": "BBC World News",
+  "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
+  "logo": "BBCWorldNews"
+ },
+ {
+  "group": "新闻",
+  "name": "France 24",
+  "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+  "logo": "France24"
+ },
+ {
+  "group": "港澳台",
+  "name": "RHK 31",
+  "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
+  "logo": "RHK31"
+ },
+ {
+  "group": "纪录片",
+  "name": "Discovery Asia",
+  "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8",
+  "logo": "DiscoveryAsia"
+ },
+ {
+  "group": "央视卫视",
+  "name": "浙江钱江都市",
+  "url": "https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+  "logo": "浙江钱江都市"
+ },
+ {
+  "group": "港澳台",
+  "name": "好消息",
+  "url": "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8",
+  "logo": "好消息2"
+ },
+ {
+  "group": "新闻",
+  "name": "Newsmax",
+  "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
+  "logo": "Newsmax"
+ },
+ {
+  "group": "新闻",
+  "name": "Euronews",
+  "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8",
+  "logo": "Euronews"
+ },
+ {
+  "group": "新闻",
+  "name": "Rai News 24",
+  "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8",
+  "logo": "RaiNews24"
+ },
+ {
+  "group": "新闻",
+  "name": "日テレNEWS",
+  "url": "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8",
+  "logo": "NipponTVNews"
+ },
+ {
+  "group": "新闻",
+  "name": "半岛阿拉伯语",
+  "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+  "logo": "AlJazeeraArabic"
+ },
+ {
+  "group": "电影",
+  "name": "24 Hour Free Movies",
+  "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8",
+  "logo": "24HourFreeMovies"
+ },
+ {
+  "group": "电影",
+  "name": "Asianet",
+  "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8",
+  "logo": "Asianet"
+ },
+ {
+  "group": "电影",
+  "name": "Asianet Movies",
+  "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8",
+  "logo": "AsianetMovies"
+ },
+ {
+  "group": "电影",
+  "name": "Bhojpuri Cinema",
+  "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8",
+  "logo": "BhojpuriCinema"
+ },
+ {
+  "group": "电影",
+  "name": "Action Hollywood Movies",
+  "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8",
+  "logo": "ActionHollywood"
+ },
+ {
+  "group": "电影",
+  "name": "MovieBox",
+  "url": "https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8",
+  "logo": "MovieBox"
+ },
+ {
+  "group": "纪录片",
+  "name": "文旅纪录",
+  "url": "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8",
+  "logo": "文旅纪录"
+ },
+ {
+  "group": "纪录片",
+  "name": "南宁文旅",
+  "url": "https://hls.nntv.cn/nnlive/WLSH_24.m3u8",
+  "logo": "南宁文旅"
+ },
+ {
+  "group": "纪录片",
+  "name": "CGTN Documentary",
+  "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+  "logo": "CGTNDocumentary"
+ },
+ {
+  "group": "纪录片",
+  "name": "CGTN 纪录",
+  "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+  "logo": "CGTN纪录"
+ },
+ {
+  "group": "纪录片",
+  "name": "History Hit",
+  "url": "https://lds-timeline-rakuten.amagi.tv/1080p-cc/index.m3u8",
+  "logo": "HistoryHit"
+ },
+ {
+  "group": "纪录片",
+  "name": "Asharq Discovery",
+  "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+  "logo": "AsharqDiscovery"
+ },
+ {
+  "group": "纪录片",
+  "name": "BBC Earth",
+  "url": "https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8",
+  "logo": "BBCEarthHD"
+ },
+ {
+  "name": "TVBS-Asia",
+  "group": "港澳台",
+  "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
+  "logo": "TVBS-Asia"
+ },
+ {
+  "name": "CNBC",
+  "url": "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8",
+  "group": "新闻",
+  "logo": "CNBC"
+ },
+ {
+  "name": "半岛电视台",
+  "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/03.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "Sky News",
+  "url": "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c38d369f-a87e-4b1a-aaa2-22434542ee4a/0.m3u8",
+  "group": "新闻",
+  "logo": "Skynews"
+ },
+ {
+  "name": "台视HD",
+  "url": "http://91.226.96.110:5555/TTV/index.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "台视新闻",
+  "url": "http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "无线新闻台",
+  "url": "http://cc.123.rr.kg/163189/wxxw",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "TVB娱乐新闻台",
+  "url": "http://cc.123.rr.kg/163189/ylxw",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "TVB星河",
+  "url": "http://cc.123.rr.kg/163189/tvbxh",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "NewsWorld",
+  "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "Pet Club TV",
+  "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "翡翠台",
+  "url": "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "HOY TV",
+  "url": "https://fast.hidns.vip/163189/hoy",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "HOY资讯",
+  "url": "https://fast.hidns.vip/163189/hoy78",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "RTHK32",
+  "url": "https://fast.hidns.vip/163189/rthk32",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "红牛运动",
+  "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8",
+  "group": "纪录片",
+  "logo": ""
+ },
+ {
+  "name": "CGN TV中文台",
+  "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "CNA",
+  "url": "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "三立新闻",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "中天新闻",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "东森新闻",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "中视新闻",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "华视新闻",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "民视新闻",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "TVBS新闻",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "新唐人",
+  "url": "https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "人间卫视",
+  "url": "http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "唯心电视",
+  "url": "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "Hope",
+  "url": "http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "韩国tvN",
+  "url": "https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "🇰🇷韩国AriangTV",
+  "url": "http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "RT News",
+  "url": "https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "TRT World",
+  "url": "https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "Global News",
+  "url": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "Newsmax 2",
+  "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/1.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "TBS Seoul",
+  "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "WION",
+  "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "Trace Sport Stars",
+  "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist720p.m3u8",
+  "group": "纪录片",
+  "logo": ""
+ },
+ {
+  "name": "Wild Earth",
+  "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
+  "group": "纪录片",
+  "logo": ""
+ },
+ {
+  "name": "MovieSphere",
+  "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "🇪🇸西班牙DW Español Ⓢ",
+  "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "🇲🇽墨西哥Alcarria TV",
+  "url": "http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "🇫🇮芬兰Alfa Ⓢ",
+  "url": "https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "🇨🇷哥斯达黎加Canal 8",
+  "url": "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "🇹🇭泰国Thai PBS",
+  "url": "http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "🇰🇷韩国GS Shop",
+  "url": "https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "🇺🇸美国Fox weather",
+  "url": "https://247wlive.foxweather.com/stream/index_1280x720.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "🇮🇳印度9Bharatvarsh",
+  "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/pub-iotv9hinjzgtpe/live_720p/chunks.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "美国·彭博财经",
+  "url": "https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "加拿大·Global新闻",
+  "url": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "韩·EBS1",
+  "url": "http://ebsonairios.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "韩·EBS2",
+  "url": "http://ebsonairios.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "韩·EBSe",
+  "url": "http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "韩·EBSi",
+  "url": "http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "韩·KBS LIVE",
+  "url": "http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "韩·KoreaTV",
+  "url": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "韩·TBS",
+  "url": "https://cdntv.tbs.seoul.kr/tbs/_definst_/tbs_tv_web_720.smil/playlist.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "韩国Gsmyshop",
+  "url": "https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "韩国EBS+1",
+  "url": "http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/PLAYLIST.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "韩国EBD-Kids",
+  "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "联合国UNTV",
+  "url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "C31 TV",
+  "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "Trace Sports",
+  "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8",
+  "group": "纪录片",
+  "logo": ""
+ },
+ {
+  "name": "CGTN",
+  "url": "https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "韩国阿里郎",
+  "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+  "group": "新闻",
+  "logo": ""
+ },
+ {
+  "name": "EBS Kids",
+  "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshij",
+  "group": "电影",
+  "logo": ""
+ },
+ {
+  "name": "湖南卫视4K",
+  "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+  "group": "央视卫视",
+  "logo": ""
+ },
+ {
+  "name": "浙江卫视4K",
+  "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+  "group": "央视卫视",
+  "logo": ""
+ },
+ {
+  "name": "南国都市4K",
+  "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
+  "group": "央视卫视",
+  "logo": ""
+ },
+ {
+  "name": "CH8",
+  "url": "http://cdn6.123.rr.kg/163189/ch8",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "CHU",
+  "url": "http://cdn6.123.rr.kg/163189/chu",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "TVB星河2",
+  "url": "http://cdn6.123.rr.kg/163189/tvbxh",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "翡翠剧集台",
+  "url": "http://cdn6.123.rr.kg/163189/tvbd",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "TVB1",
+  "url": "http://cdn6.123.rr.kg/163189/tvb1",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "TVBJ1",
+  "url": "http://cdn6.123.rr.kg/163189/j1",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "无线新闻台2",
+  "url": "http://cdn6.123.rr.kg/163189/wxxwt",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "TVB亚洲武侠",
+  "url": "http://cdn6.123.rr.kg/163189/yzwx",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "凤凰中文",
+  "url": "http://cdn6.123.rr.kg/163189/fhzw",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "凤凰资讯",
+  "url": "http://cdn6.123.rr.kg/163189/fhzx",
+  "group": "港澳台",
+  "logo": ""
+ },
+ {
+  "name": "HOY资讯台",
+  "url": "http://cdn.123.rr.kg/163189/hoy78",
+  "group": "港澳台",
+  "logo": ""
+ }
+]
