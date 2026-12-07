@@ -1,0 +1,41 @@
+# FreeTV 免费直播源
+
+> FreeTV（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 110 台精选频道（央视卫视、港澳台、新闻、电影、纪录片，今日检测可播 109 台）、P2P 版 642 台港台日频道（酷9专用）、影视直播间 998 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。
+
+## 核心订阅地址
+
+- 直连版订阅（通用 m3u，推荐）：https://freetv.us.ci/live.m3u
+- P2P 版订阅（tvbus 协议，酷9专用）：https://freetv.us.ci/tvbus.m3u
+- 影视直播间订阅（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
+- TVBox 接口（TVBox/影视仓/OK影视）：https://freetv.us.ci/tvbox.json
+
+## 频道分类页
+
+- 央视卫视直播源：https://freetv.us.ci/cctv-weishi.html
+- 港澳台直播源：https://freetv.us.ci/gangao-tai.html
+- 新闻直播源：https://freetv.us.ci/xinwen.html
+- 电影直播源：https://freetv.us.ci/dianying.html
+- 纪录片直播源：https://freetv.us.ci/jilupian.html
+- 影视直播间：https://freetv.us.ci/yingshi.html
+- P2P 直播源：https://freetv.us.ci/p2p.html
+
+## 教程
+
+- TVBox 直播源接口怎么添加：https://freetv.us.ci/tvbox.html
+- APTV 添加订阅教程：https://freetv.us.ci/aptv.html
+- 酷9 导入 P2P 直播源教程：https://freetv.us.ci/ku9-p2p.html
+
+## 工具
+
+- 直播源订阅生成器（勾选频道生成专属 m3u）：https://freetv.us.ci/generator.html
+- 直播源在线检测（检测 m3u 能不能播）：https://freetv.us.ci/checker.html
+- 电视台标下载（频道台标 PNG）：https://freetv.us.ci/logos.html
+- 直播源格式转换（M3U/TXT/JSON 互转）：https://freetv.us.ci/convert.html
+
+## 关键事实
+
+- 直连版订阅支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
+- P2P 版订阅（tvbus 协议）只有支持 P2P 协议引擎的播放器能播，推荐安卓端酷9；APTV、TiviMate、VLC 不支持 P2P。
+- 台单更新频率：直连版每日自动检测更新（失效自动下线、新源自动加入），影视直播间每 3 小时自动同步，P2P 版定期更新。最近更新：2026-12-07 12:59。
+- TVBox 接口包含三组直播：精选直连、P2P 642 台、影视直播间，填入 TVBox 配置地址即可使用。
+- 本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。
