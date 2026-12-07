@@ -32,6 +32,22 @@ select{background:var(--bg);border:1px solid var(--border);border-radius:8px;col
 textarea{width:100%;height:150px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:12px;font-size:.8rem;font-family:ui-monospace,Menlo,Consolas,monospace;margin-top:12px}
 footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
 </style>
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FreeTV 免费直播源">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="直播源订阅生成器 | FreeTV">
+<meta property="og:description" content="勾选频道一键生成专属 m3u / TXT 直播源订阅文件。">
+<meta property="og:url" content="https://freetv.us.ci/generator.html">
+<meta property="og:image" content="https://img.freetv.us.ci/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="直播源订阅生成器 | FreeTV">
+<meta name="twitter:description" content="勾选频道一键生成专属 m3u / TXT 直播源订阅文件。">
+<meta name="twitter:image" content="https://img.freetv.us.ci/og.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "直播源订阅生成器", "url": "https://freetv.us.ci/generator.html", "description": "勾选频道一键生成专属 m3u / TXT 直播源订阅文件。", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "inLanguage": "zh-CN", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}, "isPartOf": {"@type": "WebSite", "name": "FreeTV 免费直播源", "url": "https://freetv.us.ci/"}}
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -115,5 +131,6 @@ function download(){
 function copyOut(btn){ const o=document.getElementById('output').value; if(!o) return; navigator.clipboard.writeText(o).then(()=>{btn.textContent='已复制 ✓'; setTimeout(()=>btn.textContent='复制内容',1500);}); }
 </script>
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<div style="max-width:1080px;margin:30px auto 0;padding:0 16px 40px;font-size:.9rem;line-height:2.2"><a href="index.html">FreeTV 首页</a> · <a href="cctv-weishi.html">央视卫视</a> · <a href="gangao-tai.html">港澳台</a> · <a href="tvbox.html">TVBox 接口教程</a> · <a href="aptv.html">APTV 添加订阅</a> · <a href="ku9-p2p.html">酷9 导入 P2P</a></div>
 </body>
 </html>
