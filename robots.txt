@@ -1,6 +1,7 @@
 # FreeTV 免费直播源 - robots.txt
 # 站点地图：https://freetv.us.ci/sitemap.xml
 # AI 引用清单：https://freetv.us.ci/llms.txt
+# AI 全文摘要：https://freetv.us.ci/llms-full.txt
 
 User-agent: *
 Allow: /
@@ -46,6 +47,21 @@ User-agent: DuckAssistBot
 Allow: /
 
 User-agent: cohere-ai
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: Timpibot
 Allow: /
 
 Sitemap: https://freetv.us.ci/sitemap.xml
