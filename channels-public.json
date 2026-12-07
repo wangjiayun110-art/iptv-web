@@ -553,7 +553,7 @@
  },
  {
   "name": "浙江卫视4K",
-  "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+  "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
   "group": "央视卫视",
   "logo": "浙江卫视.png"
  },
@@ -628,5 +628,35 @@
   "url": "http://cdn.123.rr.kg/163189/hoy78",
   "group": "港澳台",
   "logo": "HOY资讯.png"
+ },
+ {
+  "name": "三沙卫视",
+  "url": "https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8",
+  "group": "央视卫视",
+  "logo": "三沙卫视.png"
+ },
+ {
+  "name": "甘肃卫视",
+  "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
+  "group": "央视卫视",
+  "logo": "甘肃卫视.png"
+ },
+ {
+  "name": "延边卫视",
+  "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
+  "group": "央视卫视",
+  "logo": "延边卫视.svg"
+ },
+ {
+  "name": "内蒙古卫视",
+  "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+  "group": "央视卫视",
+  "logo": "内蒙古卫视.png"
+ },
+ {
+  "name": "黑龙江卫视",
+  "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
+  "group": "央视卫视",
+  "logo": "黑龙江卫视.png"
  }
 ]
