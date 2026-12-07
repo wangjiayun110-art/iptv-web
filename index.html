@@ -108,6 +108,12 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <div class="suburl"><input id="urlTvbus" readonly><button onclick="copyUrl('urlTvbus',this)">复制</button></div>
 <div><span class="tag">台湾133台</span><span class="tag">日本38台</span><span class="tag">港澳</span><span class="tag">体育</span></div>
 </div>
+<div class="card">
+<h3>📺 <span data-t="TVBox 接口">TVBox 接口</span></h3>
+<p data-t="TVBox / 影视仓 / OK影视 专用接口，填入配置地址即可看全部直播分组。">TVBox / 影视仓 / OK影视 专用接口，填入配置地址即可看全部直播分组。<a href="tvbox.html">查看添加教程</a></p>
+<div class="suburl"><input id="urlTvbox" readonly><button onclick="copyUrl('urlTvbox',this)">复制</button></div>
+<div><span class="tag">TVBox</span><span class="tag">影视仓</span><span class="tag">OK影视</span></div>
+</div>
 <div class="card" id="yingshiCard">
 <h3>🎬 <span data-t="影视直播间">影视直播间</span></h3>
 <p><span id="yingshiCount">虎牙+斗鱼放映房</span>，24 小时轮播电影、电视剧、动漫。通用 m3u 订阅，每 3 小时自动更新验活，个别房间可能临时下播，换一间即可。</p>
@@ -174,6 +180,7 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 const base = location.origin + location.pathname.replace(/[^/]*$/, '');
 document.getElementById('urlLive').value = base + 'live.m3u';
 document.getElementById('urlTvbus').value = base + 'tvbus.m3u';
+document.getElementById('urlTvbox').value = base + 'tvbox.json';
 document.getElementById('urlYingshi').value = base + 'yingshi.m3u';
 fetch('yingshi.json').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(d=>{
   document.getElementById('yingshiCount').textContent = '虎牙+斗鱼放映房共 ' + d.total + ' 间';
