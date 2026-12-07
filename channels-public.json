@@ -42,12 +42,6 @@
   "logo": "浙江钱江都市.svg"
  },
  {
-  "group": "港澳台",
-  "name": "好消息",
-  "url": "http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8",
-  "logo": "好消息2.png"
- },
- {
   "group": "新闻",
   "name": "Newsmax",
   "url": "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
