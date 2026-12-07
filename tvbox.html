@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TVBox 直播源接口怎么添加 - FreeTV 免费 TVBox 接口地址</title>
+<meta name="description" content="TVBox/影视仓/OK影视直播源接口添加教程：复制 FreeTV 接口地址填入配置即可看 105 台精选直连直播（央视卫视、港澳台、新闻、电影、纪录片），每日自动验活更新。">
+<link rel="canonical" href="https://freetv.us.ci/tvbox.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="TVBox 直播源接口 - FreeTV 免费接口地址">
+<meta property="og:url" content="https://freetv.us.ci/tvbox.html">
+<meta property="og:site_name" content="FreeTV 免费直播源">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"TVBox 直播源接口怎么添加？","acceptedAnswer":{"@type":"Answer","text":"打开 TVBox，进入设置-配置地址，粘贴接口地址 https://freetv.us.ci/tvbox.json 后确认，返回首页进入直播即可选台观看。"}},
+{"@type":"Question","name":"TVBox 接口里的直播源多久更新？","acceptedAnswer":{"@type":"Answer","text":"FreeTV 直播源每日自动检测，失效频道自动下线、新源自动加入，TVBox 每次打开都会拉取最新台单，无需手动更新接口。"}},
+{"@type":"Question","name":"TVBox 添加接口后直播打不开怎么办？","acceptedAnswer":{"@type":"Answer","text":"先在设置里清除缓存并重启应用；个别频道在部分网络下打不开属正常，可换同组其他频道；P2P 分组需要协议引擎，普通 TVBox 请使用精选直连分组。"}}
+]}
+</script>
+<style>
+:root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 60px}
+header{padding:44px 0 10px;text-align:center}
+header h1{font-size:2.2rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);margin-top:6px}
+h2{margin:34px 0 14px;font-size:1.35rem;border-left:4px solid var(--accent);padding-left:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);font-size:.92rem}
+.suburl{display:flex;gap:8px;margin-top:12px}
+.suburl input{flex:1;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:9px 10px;font-size:.82rem;min-width:0}
+button{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f;border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
+.step b.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#04121f;align-items:center;justify-content:center;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.92rem}
+ul{padding-left:20px;color:var(--muted);font-size:.92rem}
+.note{background:rgba(56,189,248,.06);border:1px dashed var(--border);border-radius:12px;padding:16px;color:var(--muted);font-size:.92rem}
+footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>TVBox 直播源接口</h1>
+<p>复制接口地址填进 TVBox，即可看 105 台精选直连直播 · 每日自动验活更新</p>
+</header>
+
+<h2>接口地址（点复制）</h2>
+<div class="card">
+<h3>FreeTV TVBox 接口</h3>
+<p>适用于 TVBox、影视仓、OK影视、猫影视等支持自定义配置的播放器。接口内含 3 个直播分组：精选直连 105 台、P2P 642 台（需协议引擎）、影视直播间。</p>
+<div class="suburl"><input id="apiUrl" readonly value="https://freetv.us.ci/tvbox.json"><button onclick="copyUrl()">复制接口</button></div>
+</div>
+
+<h2>添加步骤</h2>
+<div class="steps">
+<div class="step"><b class="num">1</b><p>打开 TVBox（或影视仓/OK影视），进入「设置」</p></div>
+<div class="step"><b class="num">2</b><p>找到「配置地址 / 接口地址」，粘贴上面的接口地址，点确定</p></div>
+<div class="step"><b class="num">3</b><p>等配置加载完成，返回首页进入「直播」</p></div>
+<div class="step"><b class="num">4</b><p>选「FreeTV 精选直连」分组，按央视卫视/港澳台/新闻/电影/纪录片选台</p></div>
+</div>
+
+<h2>接口里有什么</h2>
+<div class="cards">
+<div class="card"><h3>精选直连 105 台</h3><p>央视卫视 6、港澳台 37、新闻 33、电影 17、纪录片 12。全部直连源，每日自动检测，死台自动下线。</p></div>
+<div class="card"><h3>P2P 642 台</h3><p>台湾、日本全台等。需要播放器支持 P2P 协议引擎（如酷9），普通 TVBox 请用直连分组。</p></div>
+<div class="card"><h3>影视直播间</h3><p>虎牙+斗鱼影视类直播间约 990 间，每 3 小时自动更新验活，主播下播属正常。</p></div>
+</div>
+
+<h2>常见问题</h2>
+<div class="cards">
+<div class="card"><h3>添加后直播打不开？</h3><p>先在设置里清除缓存并重启应用；个别频道在部分网络下打不开属正常，换同组其他频道试试。</p></div>
+<div class="card"><h3>接口多久更新一次？</h3><p>台单每日自动更新，TVBox 每次打开都会拉最新版，接口地址不用换。</p></div>
+<div class="card"><h3>只想要直播源文件？</h3><p>也可以直接用本站 <a href="https://freetv.us.ci/live.m3u">live.m3u 订阅</a>，TiviMate、VLC、酷9 都能加。</p></div>
+<div class="card"><h3>电视太旧装不了 TVBox？</h3><p>安卓 5.0 以上基本都可以；装不了的话用酷9 或 APTV 加 live.m3u 订阅，效果一样。</p></div>
+</div>
+
+<div class="note" style="margin-top:24px">
+本站直播源收集自互联网公开资源，仅供学习交流测试。接口地址可自由转发分享，台单每日更新以本站为准：<a href="https://freetv.us.ci/">freetv.us.ci</a>
+</div>
+
+<footer>FreeTV 免费直播源 · <a href="https://freetv.us.ci/">返回首页</a></footer>
+</div>
+<script>
+function copyUrl(){var i=document.getElementById('apiUrl');i.select();i.setSelectionRange(0,9999);try{navigator.clipboard.writeText(i.value);}catch(e){document.execCommand('copy');}var b=event.target;b.textContent='已复制';setTimeout(function(){b.textContent='复制接口';},1500);}
+</script>
+</body>
+</html>
