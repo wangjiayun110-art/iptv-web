@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-08 08:49 (Asia/Shanghai) · 共 134 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-09 07:02 (Asia/Shanghai) · 共 129 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://116.237.170.51:7788/608807420
@@ -69,8 +69,6 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 https://live.gstv.com.cn/live/oxfhvoy.m3u8
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png" group-title="央视卫视",风云音乐
 http://120.198.84.146:9901/tsfile/live/1081_1.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://img.freetv.us.ci/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",黑龙江卫视
-https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 #EXTINF:-1 tvg-id="CGN TV中文台" tvg-name="CGN TV中文台" tvg-logo="https://img.freetv.us.ci/CGNTV.png" group-title="港澳台",CGN TV中文台
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 #EXTINF:-1 tvg-id="CH8" tvg-name="CH8" tvg-logo="https://img.freetv.us.ci/CH8.png" group-title="港澳台",CH8
@@ -91,8 +89,6 @@ http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="Pet Club TV" tvg-name="Pet Club TV" tvg-logo="https://img.freetv.us.ci/PetClub.png" group-title="港澳台",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RHK 31" tvg-name="RHK 31" tvg-logo="https://img.freetv.us.ci/RHK31.png" group-title="港澳台",RHK 31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" tvg-logo="https://img.freetv.us.ci/RHK32.png" group-title="港澳台",RTHK32
 https://fast.hidns.vip/163189/rthk32
 #EXTINF:-1 tvg-id="TVB1" tvg-name="TVB1" tvg-logo="https://img.freetv.us.ci/TVB1.png" group-title="港澳台",TVB1
@@ -221,8 +217,6 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-id="Bhojpuri Cinema" tvg-name="Bhojpuri Cinema" tvg-logo="https://img.freetv.us.ci/BhojpuriCinema.svg" group-title="电影",Bhojpuri Cinema
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="C31 TV" tvg-name="C31 TV" tvg-logo="https://img.freetv.us.ci/C31TV.png" group-title="电影",C31 TV
-https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
 #EXTINF:-1 tvg-id="EBS Kids" tvg-name="EBS Kids" tvg-logo="https://img.freetv.us.ci/EBSKids.png" group-title="电影",EBS Kids
 http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8?zshij
 #EXTINF:-1 tvg-id="MovieBox" tvg-name="MovieBox" tvg-logo="https://img.freetv.us.ci/MovieBox.svg" group-title="电影",MovieBox
@@ -263,9 +257,5 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist720p.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="Wild Earth" tvg-name="Wild Earth" tvg-logo="https://img.freetv.us.ci/WildEarth.png" group-title="纪录片",Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-#EXTINF:-1 tvg-id="南宁文旅" tvg-name="南宁文旅" tvg-logo="https://img.freetv.us.ci/%E5%8D%97%E5%AE%81%E6%96%87%E6%97%85.svg" group-title="纪录片",南宁文旅
-https://hls.nntv.cn/nnlive/WLSH_24.m3u8
-#EXTINF:-1 tvg-id="文旅纪录" tvg-name="文旅纪录" tvg-logo="https://img.freetv.us.ci/%E6%96%87%E6%97%85%E7%BA%AA%E5%BD%95.svg" group-title="纪录片",文旅纪录
-https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
 #EXTINF:-1 tvg-id="红牛运动" tvg-name="红牛运动" tvg-logo="https://img.freetv.us.ci/%E7%BA%A2%E7%89%9B%E8%BF%90%E5%8A%A8.png" group-title="纪录片",红牛运动
 http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8

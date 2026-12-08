@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08 08:49",
+ "updated": "2026-12-09 07:02",
  "total": 134,
- "alive": 134,
+ "alive": 129,
  "channels": [
   {
    "group": "央视卫视",
@@ -36,7 +36,7 @@
    "name": "RHK 31",
    "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
    "logo": "https://img.freetv.us.ci/RHK31.png",
-   "alive": true
+   "alive": false
   },
   {
    "group": "纪录片",
@@ -134,14 +134,14 @@
    "name": "文旅纪录",
    "url": "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8",
    "logo": "https://img.freetv.us.ci/%E6%96%87%E6%97%85%E7%BA%AA%E5%BD%95.svg",
-   "alive": true
+   "alive": false
   },
   {
    "group": "纪录片",
    "name": "南宁文旅",
    "url": "https://hls.nntv.cn/nnlive/WLSH_24.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%8D%97%E5%AE%81%E6%96%87%E6%97%85.svg",
-   "alive": true
+   "alive": false
   },
   {
    "group": "纪录片",
@@ -610,7 +610,7 @@
    "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
    "group": "电影",
    "logo": "https://img.freetv.us.ci/C31TV.png",
-   "alive": true
+   "alive": false
   },
   {
    "name": "Trace Sports",
@@ -771,7 +771,7 @@
    "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
    "group": "央视卫视",
    "logo": "https://img.freetv.us.ci/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
