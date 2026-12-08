@@ -333,7 +333,7 @@ p2p_body = """
 <p>P2P 版订阅地址如下。观看前提：安卓电视或盒子安装改版酷9（自带协议引擎，装上就能播 P2P，无需再单独导入协议包），详细步骤见<a href="ku9-p2p.html">酷9 导入 P2P 教程</a>。</p>
 <div class="suburl"><input id="urlTvbus" readonly value="https://freetv.us.ci/tvbus.m3u"><button onclick="copyUrl('urlTvbus',this)">复制</button></div>
 <ol class="steps">
-<li><b>安装改版酷9</b>：下载<a href="http://47.93.121.23/ku9-2.2.5.2.apk" download>改版酷9 2.2.5.2（约54MB）</a>（<small>主链下不动时用<a href="https://img.freetv.us.ci/ku9-2.2.5.2.apk" download>备用链接</a></small>）装到安卓电视或盒子上，自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P，无需再单独导入协议包。已装官方版的用户仍可<a href="https://img.freetv.us.ci/protocol_engine.zip" download>下载协议引擎包 protocol_engine.zip（11.6MB）</a>在酷9设置中导入。</li>
+<li><b>安装改版酷9</b>：下载<a href="http://161.33.167.171/ku9-2.2.5.2.apk" download>改版酷9 2.2.5.2（约54MB）</a>（<small>主链下不动时用<a href="https://img.freetv.us.ci/ku9-2.2.5.2.apk" download>备用链接</a></small>）装到安卓电视或盒子上，自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P，无需再单独导入协议包。已装官方版的用户仍可<a href="https://img.freetv.us.ci/protocol_engine.zip" download>下载协议引擎包 protocol_engine.zip（11.6MB）</a>在酷9设置中导入。</li>
 <li><b>添加订阅</b>：在酷9的直播源管理中添加上方 tvbus.m3u 地址。</li>
 <li><b>选台观看</b>：P2P 台需要有其他观众在线传流，个别台暂时无种子会打不开，换台或稍后再试；建议开启酷9的「播放失败自动切换下一线路」。</li>
 </ol>
@@ -390,7 +390,7 @@ aptv_faqs = [
     ("APTV 怎么添加直播源订阅？",
      "打开 APTV，进入设置或源管理，选择添加订阅源，将 FreeTV 订阅地址 https://freetv.us.ci/live.m3u 粘贴到 URL 输入框并保存，返回首页即可按分组选台观看。"),
     ("APTV 能播 P2P 直播源吗？",
-     "不能。APTV 不支持 P2P 协议引擎，tvbus 等 P2P 源在 APTV 中无法播放。APTV 请使用直连版订阅 live.m3u；P2P 台（翡翠台、民视等）请用安卓改版酷9 2.2.5.2（自带协议引擎，装上就能播，下载 http://47.93.121.23/ku9-2.2.5.2.apk）观看。"),
+     "不能。APTV 不支持 P2P 协议引擎，tvbus 等 P2P 源在 APTV 中无法播放。APTV 请使用直连版订阅 live.m3u；P2P 台（翡翠台、民视等）请用安卓改版酷9 2.2.5.2（自带协议引擎，装上就能播，下载 http://161.33.167.171/ku9-2.2.5.2.apk）观看。"),
     ("APTV 添加订阅后没有节目单怎么办？",
      "FreeTV 订阅自带节目单（EPG）地址，导入后 APTV 会自动加载；若未显示，在 APTV 设置中刷新 EPG 或重新保存订阅源即可。"),
 ] + COMMON_FAQ_TAIL
@@ -402,7 +402,7 @@ page("aptv.html",
      extra_ld=[howto_ld("APTV 添加直播源订阅", "在 APTV 中添加 FreeTV 免费直播源订阅的四步教程。", aptv_steps)])
 
 ku9_steps = [
-    ("安装改版酷9", "在安卓电视或电视盒子上安装改版酷9（2.2.5.2 版，SOP+tvbus 通用壳，下载地址 http://47.93.121.23/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，自带 p2p/p3p/mitv 等协议引擎，支持 tvbus、sop 等 P2P 协议）。"),
+    ("安装改版酷9", "在安卓电视或电视盒子上安装改版酷9（2.2.5.2 版，SOP+tvbus 通用壳，下载地址 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，自带 p2p/p3p/mitv 等协议引擎，支持 tvbus、sop 等 P2P 协议）。"),
     ("改版自带引擎，无需导入", "改版酷9已内置协议引擎，装上就能解析 tvbus:// 等 P2P 地址，无需再单独导入协议包。已装官方版酷9的用户仍可下载协议引擎包 protocol_engine.zip（https://img.freetv.us.ci/protocol_engine.zip）在设置中导入。"),
     ("添加 P2P 订阅", "在酷9直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，等待频道列表加载（共 642 台）。"),
     ("选台观看", "按分组选台观看。P2P 台靠观众互传，个别台无种子时打不开属正常，建议开启酷9的播放失败自动切换下一线路。"),
@@ -415,7 +415,7 @@ ku9_body = """
 <div class="card">
 <div class="suburl"><input id="urlTvbus" readonly value="https://freetv.us.ci/tvbus.m3u"><button onclick="copyUrl('urlTvbus',this)">复制</button></div>
 <ol class="steps">
-<li><b>安装改版酷9</b>：在安卓电视或盒子上安装改版酷9（2.2.5.2 版，SOP+tvbus 通用壳，自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P）。<br><a class="dlbtn" href="http://47.93.121.23/ku9-2.2.5.2.apk" download>下载改版酷9 2.2.5.2（约54MB）</a> <small>主链下不动时用<a href="https://img.freetv.us.ci/ku9-2.2.5.2.apk" download>备用链接</a></small></li>
+<li><b>安装改版酷9</b>：在安卓电视或盒子上安装改版酷9（2.2.5.2 版，SOP+tvbus 通用壳，自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P）。<br><a class="dlbtn" href="http://161.33.167.171/ku9-2.2.5.2.apk" download>下载改版酷9 2.2.5.2（约54MB）</a> <small>主链下不动时用<a href="https://img.freetv.us.ci/ku9-2.2.5.2.apk" download>备用链接</a></small></li>
 <li><b>无需导入协议引擎</b>：改版酷9已内置协议引擎，装上就能播 P2P，不用再单独传协议包。已装官方版酷9的用户仍可<a href="https://img.freetv.us.ci/protocol_engine.zip" download>下载协议引擎包 protocol_engine.zip（11.6MB）</a>，传到电视或盒子后在酷9设置中导入。</li>
 <li><b>添加订阅</b>：在酷9直播源管理中添加上方 tvbus.m3u 地址；也可通过酷9网页导入（电视浏览器打开 http://电视IP:9978）粘贴地址。</li>
 <li><b>选台观看</b>：按分组选台。同一频道常有两条线路，种子分布随时间变化，建议开启「播放失败自动切换下一线路」。</li>
@@ -429,7 +429,7 @@ ku9_body = """
 """
 ku9_faqs = [
     ("酷9 怎么导入 P2P 直播源？",
-     "先下载改版酷9（下载地址 http://47.93.121.23/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk），自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P，无需再单独导入协议包），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看 642 个港台日 P2P 频道。"),
+     "先下载改版酷9（下载地址 http://161.33.167.171/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk），自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P，无需再单独导入协议包），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看 642 个港台日 P2P 频道。"),
     ("酷9 添加 P2P 源后打不开怎么办？",
      "先确认用的是改版酷9（自带协议引擎；官方版未导入协议包时 P2P 台全部无法播放）；其次 P2P 台靠观众互传，个别台当时无种子会打不开，换台或稍后再试；建议开启酷9的播放失败自动切换下一线路。"),
     ("P2P 直播源哪些播放器能播？",
@@ -451,7 +451,7 @@ SITE_FAQS = [
     ("TVBox 直播源接口地址是什么？怎么添加？",
      "FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法：打开 TVBox，进入设置中的配置地址（数据源），粘贴接口地址并确认，返回首页进入直播即可选台。接口包含精选直连、P2P、影视直播间三组直播，台单每日自动更新，无需手动更换接口。详细步骤见本站 TVBox 接口教程 https://freetv.us.ci/tvbox.html。"),
     ("酷9 怎么播 P2P 直播源？",
-     "酷9 播放 P2P 直播源需要协议引擎把 tvbus:// 等 P2P 地址转成可播流。最简单的方法是安装改版酷9（2.2.5.2 版，自带 p2p/p3p/mitv 等协议引擎，下载地址 http://47.93.121.23/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看翡翠台、民视、凤凰中文等 600+ 港台日频道。详细步骤见本站酷9 导入 P2P 教程 https://freetv.us.ci/ku9-p2p.html。"),
+     "酷9 播放 P2P 直播源需要协议引擎把 tvbus:// 等 P2P 地址转成可播流。最简单的方法是安装改版酷9（2.2.5.2 版，自带 p2p/p3p/mitv 等协议引擎，下载地址 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看翡翠台、民视、凤凰中文等 600+ 港台日频道。详细步骤见本站酷9 导入 P2P 教程 https://freetv.us.ci/ku9-p2p.html。"),
     ("APTV 怎么添加直播源订阅？",
      "打开 APTV，进入设置或源管理，选择添加订阅源，将 FreeTV 订阅地址 https://freetv.us.ci/live.m3u 粘贴到 URL 输入框并保存，返回首页即可按央视卫视、港澳台、新闻、电影、纪录片分组选台观看。FreeTV 订阅自带台标与节目单（EPG），导入后自动加载。详细步骤见本站 APTV 添加订阅教程 https://freetv.us.ci/aptv.html。"),
     ("FreeTV 台单多久更新一次？",
@@ -521,7 +521,7 @@ llms = f"""# FreeTV 免费直播源
 ## 播放器兼容
 
 - 直连版（live.m3u）与影视直播间（yingshi.m3u）：通用 m3u，支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
-- P2P 版（tvbus.m3u）：只有支持 P2P 协议引擎的播放器能播，推荐安卓端改版酷9（自带协议引擎，下载 http://47.93.121.23/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播）；APTV、TiviMate、VLC 不支持 P2P。
+- P2P 版（tvbus.m3u）：只有支持 P2P 协议引擎的播放器能播，推荐安卓端改版酷9（自带协议引擎，下载 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播）；APTV、TiviMate、VLC 不支持 P2P。
 - TVBox 接口（tvbox.json）：TVBox、影视仓、OK影视填入配置地址即可，含精选直连、P2P、影视直播间三组直播。
 
 ## 更新机制
@@ -565,7 +565,7 @@ FreeTV（https://freetv.us.ci/）是免费电视直播源订阅站。免费电�
 - P2P 版（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
 - TVBox 接口：https://freetv.us.ci/tvbox.json
-- 改版酷9下载（自带协议引擎）：http://47.93.121.23/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk）
+- 改版酷9下载（自带协议引擎）：http://161.33.167.171/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk）
 """]
 for fname, group, h1, title, desc, kw, intro, definition in CATS:
     lst, n, alive_n = cat_list_md(group)
@@ -602,7 +602,7 @@ P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流�
 
 ## 教程：酷9 导入 P2P 直播源（https://freetv.us.ci/ku9-p2p.html）
 
-1. 安装改版酷9：在安卓电视或电视盒子上安装改版酷9（2.2.5.2 版，自带 p2p/p3p/mitv 等协议引擎，下载地址 http://47.93.121.23/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk）。
+1. 安装改版酷9：在安卓电视或电视盒子上安装改版酷9（2.2.5.2 版，自带 p2p/p3p/mitv 等协议引擎，下载地址 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk）。
 2. 改版自带引擎，无需导入：改版酷9已内置协议引擎，装上就能解析 tvbus:// 等 P2P 地址，无需再单独导入协议包。
 3. 添加 P2P 订阅：在酷9直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，等待频道列表加载。
 4. 选台观看：按分组选台观看。P2P 台靠观众互传，个别台无种子时打不开属正常，建议开启酷9的播放失败自动切换下一线路。
