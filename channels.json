@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08 07:36",
+ "updated": "2026-12-08 08:37",
  "total": 127,
- "alive": 125,
+ "alive": 107,
  "channels": [
   {
    "group": "央视卫视",
@@ -29,7 +29,7 @@
    "name": "France 24",
    "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
    "logo": "https://img.freetv.us.ci/France24.svg",
-   "alive": true
+   "alive": false
   },
   {
    "group": "港澳台",
@@ -281,7 +281,7 @@
    "url": "https://fast.hidns.vip/163189/rthk32",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/RHK32.png",
-   "alive": true
+   "alive": false
   },
   {
    "name": "红牛运动",
@@ -309,49 +309,49 @@
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/iNews%E4%BA%92%E5%8A%A8%E6%96%B0%E9%97%BB%E5%8F%B0.svg",
-   "alive": true
+   "alive": false
   },
   {
    "name": "中天新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",
-   "alive": true
+   "alive": false
   },
   {
    "name": "东森新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB.png",
-   "alive": true
+   "alive": false
   },
   {
    "name": "中视新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",
-   "alive": true
+   "alive": false
   },
   {
    "name": "华视新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E5%8D%8E%E8%A7%86.png",
-   "alive": true
+   "alive": false
   },
   {
    "name": "民视新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",
-   "alive": true
+   "alive": false
   },
   {
    "name": "TVBS新闻",
    "url": "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/TVBSNews%E6%96%B0%E9%97%BB%E5%8F%B0.svg",
-   "alive": true
+   "alive": false
   },
   {
    "name": "新唐人",
@@ -771,7 +771,7 @@
    "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
    "group": "央视卫视",
    "logo": "https://img.freetv.us.ci/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -794,7 +794,7 @@
    "url": "http://112.85.93.3:7788/624878271",
    "logo": "https://img.freetv.us.ci/CCTV-3%E7%BB%BC%E8%89%BA.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -826,7 +826,7 @@
    "url": "http://175.24.134.198:1234/673168121",
    "logo": "https://img.freetv.us.ci/CCTV-7%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -834,7 +834,7 @@
    "url": "http://112.85.93.3:7788/624878356",
    "logo": "https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -842,7 +842,7 @@
    "url": "http://112.85.93.3:7788/624878405",
    "logo": "https://img.freetv.us.ci/CCTV-10%E7%A7%91%E6%95%99.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -858,7 +858,7 @@
    "url": "http://175.24.134.198:1234/608807423",
    "logo": "https://img.freetv.us.ci/CCTV-13%E6%96%B0%E9%97%BB.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -866,7 +866,7 @@
    "url": "http://175.24.134.198:1234/624878440",
    "logo": "https://img.freetv.us.ci/CCTV-14%E5%B0%91%E5%84%BF.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -874,7 +874,7 @@
    "url": "http://xch819.cn:7788/673168223",
    "logo": "https://img.freetv.us.ci/CCTV-15%E9%9F%B3%E4%B9%90.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-   "alive": true
+   "alive": false
   },
   {
    "group": "央视卫视",
@@ -904,7 +904,7 @@
    "url": "http://175.24.134.198:1234/609154353",
    "logo": "https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
-   "alive": true
+   "alive": false
   }
  ]
 }
