@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08 08:45",
+ "updated": "2026-12-08 08:49",
  "total": 134,
- "alive": 129,
+ "alive": 134,
  "channels": [
   {
    "group": "央视卫视",
@@ -818,7 +818,7 @@
    "url": "http://112.85.93.3:7788/624878396",
    "logo": "https://img.freetv.us.ci/CCTV-6%E7%94%B5%E5%BD%B1.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
-   "alive": false
+   "alive": true
   },
   {
    "group": "央视卫视",
@@ -850,7 +850,7 @@
    "url": "http://112.85.93.3:7788/667987558",
    "logo": "https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-   "alive": false
+   "alive": true
   },
   {
    "group": "央视卫视",
@@ -918,14 +918,14 @@
    "name": "江苏卫视",
    "url": "http://175.24.134.198:1234/623899368",
    "logo": "https://img.freetv.us.ci/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",
-   "alive": false
+   "alive": true
   },
   {
    "group": "央视卫视",
    "name": "湖北卫视",
    "url": "http://112.85.93.3:7788/947472496",
    "logo": "https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
-   "alive": false
+   "alive": true
   },
   {
    "group": "央视卫视",
@@ -946,7 +946,7 @@
    "name": "河北卫视",
    "url": "http://175.24.134.198:1234/962042070",
    "logo": "https://img.freetv.us.ci/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",
-   "alive": false
+   "alive": true
   },
   {
    "group": "央视卫视",
