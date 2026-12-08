@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08 08:41",
- "total": 127,
- "alive": 125,
+ "updated": "2026-12-08 08:45",
+ "total": 134,
+ "alive": 129,
  "channels": [
   {
    "group": "央视卫视",
@@ -904,6 +904,55 @@
    "url": "http://175.24.134.198:1234/609154353",
    "logo": "https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "东方卫视",
+   "url": "http://116.237.170.51:7788/651632648",
+   "logo": "https://img.freetv.us.ci/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "江苏卫视",
+   "url": "http://175.24.134.198:1234/623899368",
+   "logo": "https://img.freetv.us.ci/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",
+   "alive": false
+  },
+  {
+   "group": "央视卫视",
+   "name": "湖北卫视",
+   "url": "http://112.85.93.3:7788/947472496",
+   "logo": "https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
+   "alive": false
+  },
+  {
+   "group": "央视卫视",
+   "name": "海南卫视",
+   "url": "http://116.237.170.51:7788/947472502",
+   "logo": "https://img.freetv.us.ci/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "河南卫视",
+   "url": "http://xch819.cn:7788/790187291",
+   "logo": "https://img.freetv.us.ci/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "河北卫视",
+   "url": "http://175.24.134.198:1234/962042070",
+   "logo": "https://img.freetv.us.ci/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",
+   "alive": false
+  },
+  {
+   "group": "央视卫视",
+   "name": "风云音乐",
+   "url": "http://120.198.84.146:9901/tsfile/live/1081_1.m3u8",
+   "logo": "https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png",
    "alive": true
   }
  ]
