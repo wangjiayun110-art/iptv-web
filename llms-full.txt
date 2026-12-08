@@ -173,7 +173,7 @@ FreeTV（https://freetv.us.ci/）是免费电视直播源订阅站。免费电�
 
 ## P2P 直播源（https://freetv.us.ci/p2p.html）
 
-P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流的电视直播源，频道覆盖港台日全台，需要支持协议引擎的播放器（如改版酷9）才能播放。FreeTV 的 P2P 直播源共 1036 个频道（tvbus 协议），含翡翠台、民视、凤凰中文、东森、三立等港台全台与日本频道，订阅地址为 https://freetv.us.ci/tvbus.m3u，使用改版酷9（自带协议引擎，装上就能播）观看。TiviMate、VLC、APTV 等普通播放器不支持 P2P 协议。
+P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流的电视直播源，频道覆盖港台日全台，需要支持协议引擎的播放器（如改版酷9）才能播放。FreeTV 的 P2P 直播源共 642 个频道（tvbus 协议），含翡翠台、民视、凤凰中文、东森、三立等港台全台与日本频道，订阅地址为 https://freetv.us.ci/tvbus.m3u，使用改版酷9（自带协议引擎，装上就能播）观看。TiviMate、VLC、APTV 等普通播放器不支持 P2P 协议。
 
 ## 教程：TVBox 添加直播源接口（https://freetv.us.ci/tvbox.html）
 
