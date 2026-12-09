@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-08 08:37",
- "total": 127,
- "alive": 107,
+ "total": 131,
+ "alive": 111,
  "channels": [
   {
    "group": "央视卫视",
@@ -905,6 +905,34 @@
    "logo": "https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png",
    "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
    "alive": false
+  },
+  {
+   "group": "央视卫视",
+   "name": "重温经典",
+   "url": "http://8.138.7.223/tv/cwjd.php",
+   "logo": "重温经典.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "山西卫视",
+   "url": "http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8",
+   "logo": "山西卫视.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "新疆卫视",
+   "url": "http://58.56.162.102:4466/newlive/live/hls/44/live.m3u8",
+   "logo": "新疆卫视.png",
+   "alive": true
+  },
+  {
+   "group": "央视卫视",
+   "name": "深圳卫视",
+   "url": "http://58.56.162.102:4466/newlive/live/hls/24/live.m3u8",
+   "logo": "深圳卫视.png",
+   "alive": true
   }
  ]
 }

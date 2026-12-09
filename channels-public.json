@@ -774,5 +774,29 @@
   "url": "http://175.24.134.198:1234/609154353",
   "logo": "山东教育.png",
   "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8"
+ },
+ {
+  "group": "央视卫视",
+  "name": "重温经典",
+  "url": "http://8.138.7.223/tv/cwjd.php",
+  "logo": "重温经典.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "山西卫视",
+  "url": "http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8",
+  "logo": "山西卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "新疆卫视",
+  "url": "http://58.56.162.102:4466/newlive/live/hls/44/live.m3u8",
+  "logo": "新疆卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "深圳卫视",
+  "url": "http://58.56.162.102:4466/newlive/live/hls/24/live.m3u8",
+  "logo": "深圳卫视.png"
  }
 ]
