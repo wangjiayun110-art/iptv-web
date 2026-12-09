@@ -2,13 +2,13 @@
  {
   "group": "央视卫视",
   "name": "CCTV-9 纪录",
-  "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
   "logo": "CCTV-9纪录.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-12 社会与法",
-  "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
   "logo": "CCTV-12社会与法.png"
  },
  {
@@ -675,7 +675,7 @@
  {
   "group": "央视卫视",
   "name": "CCTV-3 综艺",
-  "url": "http://112.85.93.3:7788/624878271",
+  "url": "http://116.237.170.51:7788/624878271",
   "logo": "CCTV-3综艺.png",
   "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
  },
@@ -696,7 +696,7 @@
  {
   "group": "央视卫视",
   "name": "CCTV-6 电影",
-  "url": "http://112.85.93.3:7788/624878396",
+  "url": "http://116.237.170.51:7788/624878396",
   "logo": "CCTV-6电影.png",
   "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
  },
@@ -710,21 +710,21 @@
  {
   "group": "央视卫视",
   "name": "CCTV-8 电视剧",
-  "url": "http://112.85.93.3:7788/624878356",
+  "url": "http://116.237.170.51:7788/624878356",
   "logo": "CCTV-8电视剧.png",
   "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-10 科教",
-  "url": "http://112.85.93.3:7788/624878405",
+  "url": "http://116.237.170.51:7788/624878405",
   "logo": "CCTV-10科教.png",
   "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-11 戏曲",
-  "url": "http://112.85.93.3:7788/667987558",
+  "url": "http://116.237.170.51:7788/667987558",
   "logo": "CCTV-11戏曲.png",
   "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
  },
@@ -774,47 +774,5 @@
   "url": "http://175.24.134.198:1234/609154353",
   "logo": "山东教育.png",
   "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8"
- },
- {
-  "group": "央视卫视",
-  "name": "东方卫视",
-  "url": "http://116.237.170.51:7788/651632648",
-  "logo": "东方卫视.png"
- },
- {
-  "group": "央视卫视",
-  "name": "江苏卫视",
-  "url": "http://175.24.134.198:1234/623899368",
-  "logo": "江苏卫视.png"
- },
- {
-  "group": "央视卫视",
-  "name": "湖北卫视",
-  "url": "http://112.85.93.3:7788/947472496",
-  "logo": "湖北卫视.png"
- },
- {
-  "group": "央视卫视",
-  "name": "海南卫视",
-  "url": "http://116.237.170.51:7788/947472502",
-  "logo": "海南卫视.png"
- },
- {
-  "group": "央视卫视",
-  "name": "河南卫视",
-  "url": "http://xch819.cn:7788/790187291",
-  "logo": "河南卫视.png"
- },
- {
-  "group": "央视卫视",
-  "name": "河北卫视",
-  "url": "http://175.24.134.198:1234/962042070",
-  "logo": "河北卫视.png"
- },
- {
-  "group": "央视卫视",
-  "name": "风云音乐",
-  "url": "http://120.198.84.146:9901/tsfile/live/1081_1.m3u8",
-  "logo": "风云音乐.png"
  }
 ]
