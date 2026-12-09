@@ -92,7 +92,7 @@ fetch('channels.json').then(r=>r.json()).then(d=>{
   CH=d.channels.filter(c=>c.url);
   render();
 }).catch(()=>{ document.getElementById('selStat').textContent='频道加载失败，请刷新重试'; });
-function logoName(c){ const m=(c.logo||'').match(/logo\/(.+)\.png/); return m?decodeURIComponent(m[1]):''; }
+function logoName(c){ const m=(c.logo||'').match(/([^\/]+)\.(png|svg)(\?|$)/); return m?decodeURIComponent(m[1]):''; }
 function render(){
   const order=['央视卫视','港澳台','新闻','电影','纪录片'];
   const byG={}; CH.forEach((c,i)=>{ (byG[c.group]=byG[c.group]||[]).push(i); });
@@ -117,10 +117,10 @@ function gen(){
   const fmt=document.getElementById('fmt').value;
   let out='';
   if(fmt==='m3u'){
-    out='#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"\n'+list.map(c=>{const ln=logoName(c);return `#EXTINF:-1 tvg-id="${c.name}" tvg-name="${c.name}"${ln?` tvg-logo="${LOGO}${encodeURIComponent(ln)}.png"`:''} group-title="${c.group}",${c.name}\n${c.url}`}).join('\n')+'\n';
+    out='#EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"\n'+list.flatMap(c=>{const ln=logoName(c);const urls=[c.url,...(c.sources||[])];return urls.map(u=>`#EXTINF:-1 tvg-id="${c.name}" tvg-name="${c.name}"${ln?` tvg-logo="${LOGO}${encodeURIComponent(ln)}.png"`:''} group-title="${c.group}",${c.name}\n${u}`)}).join('\n')+'\n';
   }else{
     const byG={}; list.forEach(c=>{(byG[c.group]=byG[c.group]||[]).push(c)});
-    out=Object.keys(byG).map(g=>`${g},#genre#\n`+byG[g].map(c=>`${c.name},${c.url}`).join('\n')).join('\n\n')+'\n';
+    out=Object.keys(byG).map(g=>`${g},#genre#\n`+byG[g].flatMap(c=>[c.url,...(c.sources||[])].map(u=>`${c.name},${u}`)).join('\n')).join('\n\n')+'\n';
   }
   document.getElementById('output').value=out;
 }

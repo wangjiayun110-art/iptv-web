@@ -201,25 +201,21 @@
   "name": "TVB星河",
   "url": "http://cc.123.rr.kg/163189/tvbxh",
   "group": "港澳台",
-  "logo": "TVB星河.png"
- },
- {
-  "name": "NewsWorld",
-  "url": "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8",
-  "group": "港澳台",
-  "logo": "NewsWorld.png"
- },
- {
-  "name": "Pet Club TV",
-  "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
-  "group": "港澳台",
-  "logo": "PetClub.png"
+  "logo": "TVB星河.png",
+  "sources": [
+   "https://cdn3.indevs.in/stream/live/tvbxh/",
+   "http://8.134.101.151/gdmzyd.php?id=1005_1"
+  ]
  },
  {
   "name": "翡翠台",
   "url": "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
   "group": "港澳台",
-  "logo": "翡翠台.png"
+  "logo": "翡翠台.png",
+  "sources": [
+   "https://cdn3.indevs.in/stream/tvb/fct/",
+   "http://r.jdshipin.com/62WM7"
+  ]
  },
  {
   "name": "HOY TV",
@@ -246,12 +242,6 @@
   "logo": "红牛运动.png"
  },
  {
-  "name": "CGN TV中文台",
-  "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
-  "group": "港澳台",
-  "logo": "CGNTV.png"
- },
- {
   "name": "CNA",
   "url": "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd",
   "group": "港澳台",
@@ -267,7 +257,10 @@
   "name": "中天新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
   "group": "港澳台",
-  "logo": "中天新闻.png"
+  "logo": "中天新闻.png",
+  "sources": [
+   "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+  ]
  },
  {
   "name": "东森新闻",
@@ -291,19 +284,16 @@
   "name": "民视新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
   "group": "港澳台",
-  "logo": "民视新闻台.png"
+  "logo": "民视新闻台.png",
+  "sources": [
+   "http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8"
+  ]
  },
  {
   "name": "TVBS新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8",
   "group": "港澳台",
   "logo": "TVBSNews新闻台.svg"
- },
- {
-  "name": "新唐人",
-  "url": "https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8",
-  "group": "港澳台",
-  "logo": "新唐人.png"
  },
  {
   "name": "人间卫视",
@@ -315,13 +305,10 @@
   "name": "唯心电视",
   "url": "http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8",
   "group": "港澳台",
-  "logo": "唯心电视.png"
- },
- {
-  "name": "Hope",
-  "url": "http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
-  "group": "港澳台",
-  "logo": "HopeTV.png"
+  "logo": "唯心电视.png",
+  "sources": [
+   "https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8"
+  ]
  },
  {
   "name": "韩国tvN",
@@ -576,16 +563,13 @@
   "logo": "CHU.png"
  },
  {
-  "name": "TVB星河2",
-  "url": "http://cdn6.123.rr.kg/163189/tvbxh",
-  "group": "港澳台",
-  "logo": "TVB星河.png"
- },
- {
   "name": "翡翠剧集台",
   "url": "http://cdn6.123.rr.kg/163189/tvbd",
   "group": "港澳台",
-  "logo": "翡翠剧集.png"
+  "logo": "翡翠剧集.png",
+  "sources": [
+   "https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8"
+  ]
  },
  {
   "name": "TVB1",
@@ -597,7 +581,10 @@
   "name": "TVBJ1",
   "url": "http://cdn6.123.rr.kg/163189/j1",
   "group": "港澳台",
-  "logo": "TVBJ1.png"
+  "logo": "TVBJ1.png",
+  "sources": [
+   "https://cdn3.indevs.in/stream/tvb/tvbp/"
+  ]
  },
  {
   "name": "无线新闻台2",
@@ -615,13 +602,19 @@
   "name": "凤凰中文",
   "url": "http://cdn6.123.rr.kg/163189/fhzw",
   "group": "港澳台",
-  "logo": "凤凰中文.png"
+  "logo": "凤凰中文.png",
+  "sources": [
+   "http://120.198.84.146:9901/tsfile/live/1053_1.m3u8"
+  ]
  },
  {
   "name": "凤凰资讯",
   "url": "http://cdn6.123.rr.kg/163189/fhzx",
   "group": "港澳台",
-  "logo": "凤凰资讯.png"
+  "logo": "凤凰资讯.png",
+  "sources": [
+   "http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0"
+  ]
  },
  {
   "name": "HOY资讯台",
@@ -663,8 +656,7 @@
   "group": "央视卫视",
   "name": "CCTV-1 综合",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
-  "logo": "CCTV-1综合.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8"
+  "logo": "CCTV-1综合.png"
  },
  {
   "group": "央视卫视",
@@ -676,78 +668,67 @@
   "group": "央视卫视",
   "name": "CCTV-3 综艺",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
-  "logo": "CCTV-3综艺.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
+  "logo": "CCTV-3综艺.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-4 中文国际",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
-  "logo": "CCTV-4中文国际.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
+  "logo": "CCTV-4中文国际.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-5 体育",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8",
-  "logo": "CCTV-5体育.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8"
+  "logo": "CCTV-5体育.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-6 电影",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
-  "logo": "CCTV-6电影.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
+  "logo": "CCTV-6电影.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-7 国防军事",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8",
-  "logo": "CCTV-7国防军事.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8"
+  "logo": "CCTV-7国防军事.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-8 电视剧",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-  "logo": "CCTV-8电视剧.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8"
+  "logo": "CCTV-8电视剧.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-10 科教",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
-  "logo": "CCTV-10科教.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8"
+  "logo": "CCTV-10科教.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-11 戏曲",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-  "logo": "CCTV-11戏曲.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
+  "logo": "CCTV-11戏曲.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-13 新闻",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
-  "logo": "CCTV-13新闻.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8"
+  "logo": "CCTV-13新闻.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-14 少儿",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
-  "logo": "CCTV-14少儿.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8"
+  "logo": "CCTV-14少儿.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-15 音乐",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-  "logo": "CCTV-15音乐.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8"
+  "logo": "CCTV-15音乐.png"
  },
  {
   "group": "央视卫视",
@@ -760,7 +741,9 @@
   "name": "CCTV-17 农业农村",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
   "logo": "CCTV-17农业农村.png",
-  "backup": "http://183.129.255.66:8480/hls/18/index.m3u8"
+  "sources": [
+   "http://183.129.255.66:8480/hls/18/index.m3u8"
+  ]
  },
  {
   "group": "央视卫视",
@@ -773,7 +756,9 @@
   "name": "山东教育",
   "url": "http://175.24.134.198:1234/609154353",
   "logo": "山东教育.png",
-  "backup": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8"
+  "sources": [
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8"
+  ]
  },
  {
   "group": "央视卫视",
@@ -876,5 +861,65 @@
   "name": "非凡新闻",
   "url": "http://167.88.62.43:64018/0.ts",
   "logo": "非凡新闻.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "明珠台",
+  "url": "https://cdn3.indevs.in/stream/tvb/mzt/",
+  "logo": "明珠台.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "TVB千禧经典",
+  "url": "https://cdn3.indevs.in/stream/live/tvbc/",
+  "logo": "TVB千禧经典.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "TVB华丽翡翠",
+  "url": "https://cdn3.indevs.in/stream/live/hlt/",
+  "logo": "TVB华丽翡翠.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "天映电影",
+  "url": "https://cdn3.indevs.in/stream/live/typd/",
+  "logo": "天映电影.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "天映经典",
+  "url": "https://cdn3.indevs.in/stream/live/ccm/",
+  "logo": "天映经典.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "ASTRO AEC",
+  "url": "https://cdn3.indevs.in/stream/live/aec/",
+  "logo": "ASTROAEC.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "ASTRO AOD",
+  "url": "https://cdn3.indevs.in/stream/live/aod/",
+  "logo": "ASTROAOD.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "ASTRO IQIYI",
+  "url": "https://cdn3.indevs.in/stream/live/iqiyi/",
+  "logo": "ASTROIQIYI.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "ASTRO欢喜",
+  "url": "https://cdn3.indevs.in/stream/live/hxt/",
+  "logo": "ASTRO欢喜.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "东方卫视4K",
+  "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+  "logo": "东方卫视.png"
  }
 ]
