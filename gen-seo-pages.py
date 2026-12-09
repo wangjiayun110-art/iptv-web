@@ -281,6 +281,12 @@ for fname, group, h1, title, desc, kw, intro, definition in CATS:
             f"全部包含在直连版订阅 <code>https://freetv.us.ci/live.m3u</code> 中，免费使用、每日自动更新。</p>"
             f"<p>{esc(intro)}当前可播频道包括：{esc(names)}。</p>")
     body = f"<h2>{esc(group)}频道列表（{n} 台）</h2>{grid}{HOWTO_SUB}"
+    if fname == "gangao-tai.html":
+        body += ('<h2>港台台卡顿怎么办：试试流量包线路</h2><div class="card">'
+                 '<p>港台台卡顿多半是本地网络到上游的线路问题，换一条高速线路通常就顺了。'
+                 '下面这家可先 1 元试用，导入手机或电视测一下晚高峰（20:00–22:00）再决定买不买，<b>别一上来年付</b>：</p>'
+                 '<p>· <a href="https://43.129.207.58:8000/register?aff=x7ZxZWKJ" rel="nofollow sponsored" target="_blank">魔戒机场</a>：只卖流量包、永不过期不清零，¥1 起购，适合偶尔看港台台的人。</p>'
+                 '<p><small>通过本站链接购买我会获得佣金，不影响你的价格。线路好坏因地区和运营商而异，试用不顺就换一家，别将就。</small></p></div>')
     faqs = [
         (f"{h1}有哪些频道？",
          f"FreeTV 的{h1}共 {n} 个频道，今日检测可播 {alive_n} 个，包括：{names}。完整列表见本页频道列表，台单每日自动检测，失效频道自动下线。"),
