@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-08 08:37",
- "total": 139,
- "alive": 119,
+ "total": 144,
+ "alive": 124,
  "channels": [
   {
    "group": "央视卫视",
@@ -988,6 +988,41 @@
    "name": "辽宁卫视",
    "url": "http://175.24.134.198:1234/630291707",
    "logo": "辽宁卫视.png",
+   "alive": true
+  },
+  {
+   "group": "港澳台",
+   "name": "寰宇新闻",
+   "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv",
+   "logo": "https://img.freetv.us.ci/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png",
+   "alive": true
+  },
+  {
+   "group": "港澳台",
+   "name": "中视经典",
+   "url": "http://167.88.62.43:64008/0.ts",
+   "logo": "https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png",
+   "alive": true
+  },
+  {
+   "group": "港澳台",
+   "name": "中视菁采",
+   "url": "http://167.88.62.43:64009/0.ts",
+   "logo": "https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87.png",
+   "alive": true
+  },
+  {
+   "group": "港澳台",
+   "name": "美食星球",
+   "url": "http://167.88.62.43:64017/0.ts",
+   "logo": "https://img.freetv.us.ci/%E7%BE%8E%E9%A3%9F%E6%98%9F%E7%90%83.png",
+   "alive": true
+  },
+  {
+   "group": "港澳台",
+   "name": "非凡新闻",
+   "url": "http://167.88.62.43:64018/0.ts",
+   "logo": "https://img.freetv.us.ci/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png",
    "alive": true
   }
  ]
