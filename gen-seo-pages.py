@@ -287,6 +287,7 @@ for fname, group, h1, title, desc, kw, intro, definition in CATS:
                  '下面这家可先 1 元试用，导入手机或电视测一下晚高峰（20:00–22:00）再决定买不买，<b>别一上来年付</b>：</p>'
                  '<p>· <a href="https://43.129.207.58:8000/register?aff=x7ZxZWKJ" rel="nofollow sponsored" target="_blank">魔戒机场</a>：只卖流量包、永不过期不清零，¥1 起购，适合偶尔看港台台的人。</p>'
                  '<p>· <a href="https://b.azure.com/register?aff=5F5R98X6" rel="nofollow sponsored" target="_blank">八戒机场</a>：专线线路，¥12.9/月起，性价比高，同样可先 1 元试用。</p>'
+                 '<p>· <a href="https://aff01.zygbx.com/#/register?code=vJqkMPm3" rel="nofollow sponsored" target="_blank">大哥云</a>：2020 年老牌，¥19.8/月起，有国内直连备用入口，没梯子也能打开官网注册。</p>'
                  '<p><small>通过本站链接购买我会获得佣金，不影响你的价格。线路好坏因地区和运营商而异，试用不顺就换一家，别将就。</small></p></div>')
     faqs = [
         (f"{h1}有哪些频道？",
