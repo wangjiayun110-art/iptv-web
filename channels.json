@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10 05:56",
+ "updated": "2026-12-10 07:03",
  "total": 148,
- "alive": 140,
+ "alive": 139,
  "channels": [
   {
    "group": "央视卫视",
@@ -236,12 +236,10 @@
    "name": "南宁文旅",
    "url": "https://hls.nntv.cn/nnlive/WLSH_24.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%8D%97%E5%AE%81%E6%96%87%E6%97%85.svg",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://hls.nntv.cn/nnlive/WLSH_24.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "纪录片",
