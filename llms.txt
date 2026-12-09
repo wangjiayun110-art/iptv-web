@@ -13,7 +13,7 @@
 
 - 首页（全部订阅与频道列表）：https://freetv.us.ci/
 - 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、电影 https://freetv.us.ci/dianying.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
-- 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
+- 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、电脑看直播 https://freetv.us.ci/pc.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
 - 常见问题汇总：https://freetv.us.ci/faq.html
 - 工具页：订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
 - 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt

@@ -176,7 +176,7 @@ FreeTV（https://freetv.us.ci/）是免费电视直播源订阅站。免费电�
 
 ## 影视直播间（https://freetv.us.ci/yingshi.html）
 
-影视直播间是指虎牙、斗鱼平台上 24 小时轮播电影、电视剧与动漫的直播房间合集，以 m3u 订阅形式导入播放器即可观看。FreeTV 影视直播间共 984 间（虎牙影视 741 间、斗鱼影视 243 间），订阅地址为 https://freetv.us.ci/yingshi.m3u，每 3 小时自动同步验活。个别房间黑屏通常是主播临时下播，换一间观看即可。
+影视直播间是指虎牙、斗鱼平台上 24 小时轮播电影、电视剧与动漫的直播房间合集，以 m3u 订阅形式导入播放器即可观看。FreeTV 影视直播间共 989 间（虎牙影视 748 间、斗鱼影视 241 间），订阅地址为 https://freetv.us.ci/yingshi.m3u，每 3 小时自动同步验活。个别房间黑屏通常是主播临时下播，换一间观看即可。
 
 ## P2P 直播源（https://freetv.us.ci/p2p.html）
 
@@ -195,6 +195,13 @@ P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流�
 2. 打开 APTV 添加源：在 iPhone、iPad 或 Apple TV 打开 APTV，进入设置或源管理，选择添加订阅源（Add Source / Playlist）。
 3. 粘贴地址并保存：将订阅地址粘贴到 URL 输入框，名称可填 FreeTV，保存后等待频道列表加载完成。
 4. 选台观看：返回首页按分组选台观看；台单更新后在 APTV 中刷新源即可。注意 APTV 不支持 P2P 协议，P2P 台请用安卓酷9观看。
+
+## 教程：电脑用 VLC / PotPlayer 看电视直播（https://freetv.us.ci/pc.html）
+
+1. 复制订阅地址：复制 FreeTV 直连版订阅地址 https://freetv.us.ci/live.m3u（影视直播间可用 https://freetv.us.ci/yingshi.m3u）。
+2. 打开播放器网络流：VLC 选择「媒体 → 打开网络串流」；PotPlayer 选择「打开 → 打开链接」；Mac 可用 VLC 或 IINA 的打开 URL。
+3. 粘贴地址并播放：将订阅地址粘贴到 URL 输入框并播放，等待频道列表加载完成。
+4. 选台观看：在播放列表中按分组双击台名观看；台单更新后重新打开订阅即可同步。注意电脑播放器没有 P2P 协议引擎，P2P 台请用安卓酷9观看。
 
 ## 教程：酷9 导入 P2P 直播源（https://freetv.us.ci/ku9-p2p.html）
 

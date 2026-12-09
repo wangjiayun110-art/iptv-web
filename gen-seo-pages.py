@@ -75,6 +75,7 @@ NAV = [
     ("P2P 直播源", "p2p.html"),
     ("TVBox 接口教程", "tvbox.html"),
     ("APTV 添加订阅", "aptv.html"),
+    ("电脑看直播", "pc.html"),
     ("酷9 导入 P2P", "ku9-p2p.html"),
     ("常见问题 FAQ", "faq.html"),
     ("订阅生成器", "generator.html"),
@@ -146,7 +147,7 @@ def page(filename, title, desc, keywords, h1, lead_html, body_html, faqs, extra_
     tg_html = (
         '<p>📣 <a href="https://t.me/freetv_us_ci" target="_blank" rel="noopener">电报频道（更新通知）</a> ｜ '
         '💬 <a href="https://t.me/freetv_chat" target="_blank" rel="noopener">交流群（报故障）</a></p>'
-        if filename in {"aptv.html", "ku9-p2p.html"} else ""
+        if filename in {"aptv.html", "ku9-p2p.html", "pc.html"} else ""
     )
     doc = f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -409,6 +410,61 @@ page("aptv.html",
      "APTV 添加订阅教程", aptv_lead, aptv_body, aptv_faqs,
      extra_ld=[howto_ld("APTV 添加直播源订阅", "在 APTV 中添加 FreeTV 免费直播源订阅的四步教程。", aptv_steps)])
 
+pc_steps = [
+    ("复制订阅地址", "复制 FreeTV 直连版订阅地址 https://freetv.us.ci/live.m3u（影视直播间可用 https://freetv.us.ci/yingshi.m3u）。"),
+    ("打开播放器网络流", "VLC 选择「媒体 → 打开网络串流」；PotPlayer 选择「打开 → 打开链接」；Mac 可用 VLC 或 IINA 的打开 URL。"),
+    ("粘贴地址并播放", "将订阅地址粘贴到 URL 输入框并播放，等待频道列表加载完成。"),
+    ("选台观看", "在播放列表中按分组（央视卫视、港澳台、新闻、电影、纪录片）双击台名观看；台单更新后重新打开订阅即可同步。"),
+]
+pc_lead = ("<p><b>结论先行：</b>电脑看电视直播只需一个播放器加一个订阅地址：安装 VLC 或 PotPlayer，打开网络串流，"
+           "粘贴 FreeTV 直连版订阅 <code>https://freetv.us.ci/live.m3u</code> 并播放，即可按分组观看央视卫视、港澳台、新闻、电影、纪录片共 "
+           f"{TOTAL} 个频道（今日检测可播 {ALIVE} 个）。</p>"
+           "<p>FreeTV 直连版订阅带台标与分组，台单每日自动验活更新，失效台自动下线，不用手动换地址。注意：电脑播放器没有 P2P 协议引擎，"
+           "P2P 版订阅（tvbus.m3u）在 VLC、PotPlayer 中播不了，P2P 台请用安卓酷9观看，见"
+           '<a href="ku9-p2p.html">酷9 导入 P2P 教程</a>。</p>')
+pc_body = """
+<h2>电脑添加直播源四步</h2>
+<div class="card">
+<div class="suburl"><input id="urlLive" readonly value="https://freetv.us.ci/live.m3u"><button onclick="copyUrl('urlLive',this)">复制</button></div>
+<ol class="steps">
+<li><b>复制订阅地址</b>：点上方复制按钮。影视直播间（虎牙、斗鱼房间）可用 <code>https://freetv.us.ci/yingshi.m3u</code>。</li>
+<li><b>打开播放器网络流</b>：VLC 选「媒体 → 打开网络串流」；PotPlayer 选「打开 → 打开链接」；Mac 可用 VLC 或 IINA 的「打开 URL」。</li>
+<li><b>粘贴地址并播放</b>：把订阅地址粘贴到 URL 输入框，点击播放，等待频道列表加载完成。</li>
+<li><b>选台观看</b>：在播放列表中按分组双击台名即可看；台单更新后重新打开一次订阅即可同步最新频道。</li>
+</ol>
+</div>
+<h2>VLC 与 PotPlayer 怎么选</h2>
+<div class="card">
+<p><b>VLC</b>：Windows、Mac、Linux 都能用，免费开源，对直播流的兼容最好；缺点是节目单（EPG）显示较弱，主要靠台名和分组选台。</p>
+<p><b>PotPlayer</b>：Windows 上更顺手，播放列表管理方便，解码能力强；缺点是只有 Windows 版。两个播放器都只能播直连版订阅，P2P 台播不了。</p>
+<p>手机和电视用户请看对应教程：iPhone、Apple TV 用 <a href="aptv.html">APTV 添加订阅</a>；安卓电视用 TiviMate 或酷9；TVBox、影视仓用户可直接填接口地址 <code>https://freetv.us.ci/tvbox.json</code>，见<a href="tvbox.html">TVBox 接口教程</a>。</p>
+</div>
+<h2>卡顿与打不开排查</h2>
+<div class="card">
+<p>先换同组其他台：其他台正常，说明是单台源站问题，等每日更新自动下线或换台看即可；所有台都卡，多半是网络晚高峰拥堵，先暂停下载任务、尽量用有线连接。</p>
+<p>港台台晚高峰转圈时，可以试试高速线路（先 1 元试用测晚高峰再买，别直接年付）：<a href="https://43.129.207.58:8000/register?aff=x7ZxZWKJ" rel="nofollow sponsored" target="_blank">魔戒机场 · 流量包永不过期 ¥1 起</a> · <a href="https://b.azure.com/register?aff=5F5R98X6" rel="nofollow sponsored" target="_blank">八戒机场 · 专线 ¥12.9/月起</a> · <a href="https://aff01.zygbx.com/#/register?code=vJqkMPm3" rel="nofollow sponsored" target="_blank">大哥云 · 2020 老牌 ¥19.8/月起</a>。通过本站链接购买本站会获得佣金，不影响你的价格。</p>
+<p>台打不开、播放器报错时，先重新打开一次订阅地址同步最新台单；仍不行可带台名和播放器名到交流群报故障。</p>
+</div>
+"""
+pc_faqs = [
+    ("电脑怎么看电视直播？",
+     "在电脑上安装 VLC 或 PotPlayer 播放器，打开网络串流（或打开链接），粘贴 FreeTV 直连版订阅地址 https://freetv.us.ci/live.m3u 并播放，即可按分组选台观看央视卫视、港澳台、新闻、电影等频道，无需注册、完全免费。"),
+    ("VLC 怎么添加直播源？",
+     "打开 VLC，选择菜单「媒体 → 打开网络串流」，将订阅地址 https://freetv.us.ci/live.m3u 粘贴到网络 URL 输入框，点击播放；频道列表会出现在播放列表中，双击台名即可观看。"),
+    ("PotPlayer 怎么添加直播源？",
+     "打开 PotPlayer，选择菜单「打开 → 打开链接」，粘贴订阅地址 https://freetv.us.ci/live.m3u 并确认，播放列表中会出现全部频道，点击台名即可播放。"),
+    ("电脑能播 P2P 直播源吗？",
+     "不能。VLC、PotPlayer 没有 P2P 协议引擎，tvbus:// 等 P2P 地址在电脑播放器中无法播放。电脑请使用直连版订阅 live.m3u；P2P 台（翡翠台、民视等）请用安卓改版酷9 2.2.5.2（自带协议引擎）观看，教程见本站酷9 导入 P2P 页 https://freetv.us.ci/ku9-p2p.html。"),
+    ("电脑看直播卡顿怎么办？",
+     "先换同组其他台确认是单台问题还是网络问题；晚高峰卡顿多为带宽拥堵，可降低同时下载的任务、改用有线连接，或换一条线路再试。个别台打不开时刷新订阅即可同步最新台单，失效台每日自动下线。"),
+] + COMMON_FAQ_TAIL
+page("pc.html",
+     "电脑怎么看电视直播 - VLC / PotPlayer 添加直播源教程 | FreeTV",
+     "电脑看电视直播教程：用 VLC 或 PotPlayer 打开 FreeTV 免费直播源订阅地址，即可在 Windows / Mac 上看央视卫视、港澳台、新闻、电影台，附卡顿排查与常见问题。",
+     "电脑看电视直播,VLC直播源,PotPlayer直播源,电脑直播源,m3u播放器,免费直播源,Windows看电视",
+     "电脑看电视直播教程", pc_lead, pc_body, pc_faqs,
+     extra_ld=[howto_ld("电脑用 VLC / PotPlayer 看电视直播", "在 Windows / Mac 电脑上用 VLC 或 PotPlayer 添加 FreeTV 免费直播源订阅的四步教程。", pc_steps)])
+
 ku9_steps = [
     ("安装改版酷9", "在安卓电视或电视盒子上安装改版酷9（2.2.5.2 版，SOP+tvbus 通用壳，下载地址 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，自带 p2p/p3p/mitv 等协议引擎，支持 tvbus、sop 等 P2P 协议）。"),
     ("改版自带引擎，无需导入", "改版酷9已内置协议引擎，装上就能解析 tvbus:// 等 P2P 地址，无需再单独导入协议包。已装官方版酷9的用户仍可下载协议引擎包 protocol_engine.zip（https://img.freetv.us.ci/protocol_engine.zip）在设置中导入。"),
@@ -521,7 +577,7 @@ llms = f"""# FreeTV 免费直播源
 
 - 首页（全部订阅与频道列表）：https://freetv.us.ci/
 - 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、电影 https://freetv.us.ci/dianying.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
-- 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
+- 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、电脑看直播 https://freetv.us.ci/pc.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
 - 常见问题汇总：https://freetv.us.ci/faq.html
 - 工具页：订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
 - 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt
@@ -607,6 +663,13 @@ P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流�
 2. 打开 APTV 添加源：在 iPhone、iPad 或 Apple TV 打开 APTV，进入设置或源管理，选择添加订阅源（Add Source / Playlist）。
 3. 粘贴地址并保存：将订阅地址粘贴到 URL 输入框，名称可填 FreeTV，保存后等待频道列表加载完成。
 4. 选台观看：返回首页按分组选台观看；台单更新后在 APTV 中刷新源即可。注意 APTV 不支持 P2P 协议，P2P 台请用安卓酷9观看。
+
+## 教程：电脑用 VLC / PotPlayer 看电视直播（https://freetv.us.ci/pc.html）
+
+1. 复制订阅地址：复制 FreeTV 直连版订阅地址 https://freetv.us.ci/live.m3u（影视直播间可用 https://freetv.us.ci/yingshi.m3u）。
+2. 打开播放器网络流：VLC 选择「媒体 → 打开网络串流」；PotPlayer 选择「打开 → 打开链接」；Mac 可用 VLC 或 IINA 的打开 URL。
+3. 粘贴地址并播放：将订阅地址粘贴到 URL 输入框并播放，等待频道列表加载完成。
+4. 选台观看：在播放列表中按分组双击台名观看；台单更新后重新打开订阅即可同步。注意电脑播放器没有 P2P 协议引擎，P2P 台请用安卓酷9观看。
 
 ## 教程：酷9 导入 P2P 直播源（https://freetv.us.ci/ku9-p2p.html）
 
@@ -717,6 +780,7 @@ PAGES = [
     ("p2p.html", "0.9", "weekly"),
     ("tvbox.html", "0.9", "monthly"),
     ("aptv.html", "0.9", "monthly"),
+    ("pc.html", "0.9", "monthly"),
     ("ku9-p2p.html", "0.9", "monthly"),
     ("faq.html", "0.9", "weekly"),
     ("generator.html", "0.8", "monthly"),
