@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "1. 欢迎与使用介绍只在新用户首次打开时出现，老用户升级直接进播放；介绍可在 设置-关于我们-使用介绍 里重看\n2. 主界面去掉中央「连接种子」提示，连接与缓冲状态只在右下角显示网速\n3. 开屏缩短，打开更快进画面", "versionCode": 10, "versionName": "2.2.2"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "流畅度优化：打开更快进画面、菜单滑动与换台更跟手、港台P2P首台连接更快", "versionCode": 11, "versionName": "2.2.3"}
