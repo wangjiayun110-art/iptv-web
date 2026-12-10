@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "v2.4.7：修复打开闪退真凶（播放器绑定断言）——播放器回主线程绑定、状态机仍在后台线程保遥控流畅；P2P引擎改懒加载（播港台才启动引擎）；新增启动阶段记录与崩溃自动上报，下次异常可直接定位", "versionCode": 21, "versionName": "2.4.7"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "v2.4.8：菜单改屏幕三分之一宽、字体减小；遥控上下轮回不再卡在最后一栏；影视分类恢复可达；电影/新闻等内容分类删外国台；设置按键方向修正（左键进子项）；调试模式解锁港台修复；电台分类移除；缓冲只显示网速数字", "versionCode": 22, "versionName": "2.4.8"}
