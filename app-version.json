@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "遥控更顺畅；菜单收至屏幕四分之一；卫视按字母排序；港台播放防冻屏；设置连按版本号5次开关调试模式（港澳台）", "versionCode": 14, "versionName": "2.4.0"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "稳定性加固：闪退自恢复、快速换台防串台、港台引擎异常自动切源；安装包从12.6MB瘦身到7MB", "versionCode": 15, "versionName": "2.4.1"}
