@@ -133,6 +133,8 @@ https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 #EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻
+https://iptv.yang-1989.xyz/tw/6ded2c.m3u8
 #EXTINF:-1 tvg-id="中视新闻" tvg-name="中视新闻" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="港澳台",中视新闻
 https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 #EXTINF:-1 tvg-id="中视经典" tvg-name="中视经典" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="港澳台",中视经典
@@ -153,6 +155,8 @@ http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid
 https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 #EXTINF:-1 tvg-id="台视HD" tvg-name="台视HD" tvg-logo="https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86.png" group-title="港澳台",台视HD
 http://91.226.96.110:5555/TTV/index.m3u8
+#EXTINF:-1 tvg-id="台视HD" tvg-name="台视HD" tvg-logo="https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86.png" group-title="港澳台",台视HD
+https://iptv.yang-1989.xyz/tw/b3678y.m3u8
 #EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" tvg-logo="https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="港澳台",台视新闻
 http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-id="唯心电视" tvg-name="唯心电视" tvg-logo="https://img.freetv.us.ci/%E5%94%AF%E5%BF%83%E7%94%B5%E8%A7%86.png" group-title="港澳台",唯心电视
@@ -167,6 +171,8 @@ https://cdn3.indevs.in/stream/live/ccm/
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="港澳台",明珠台
 https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="港澳台",明珠台
+https://iptv.yang-1989.xyz/hk/6t5htv.m3u8
 #EXTINF:-1 tvg-id="民视新闻" tvg-name="民视新闻" tvg-logo="https://img.freetv.us.ci/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="港澳台",民视新闻
 https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 #EXTINF:-1 tvg-id="民视新闻" tvg-name="民视新闻" tvg-logo="https://img.freetv.us.ci/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="港澳台",民视新闻
@@ -183,6 +189,8 @@ http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 https://cdn3.indevs.in/stream/tvb/fct/
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港澳台",翡翠台
 http://r.jdshipin.com/62WM7
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台" tvg-logo="https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png" group-title="港澳台",翡翠台
+https://iptv.yang-1989.xyz/hk/gchwt4.m3u8
 #EXTINF:-1 tvg-id="非凡新闻" tvg-name="非凡新闻" tvg-logo="https://img.freetv.us.ci/%E9%9D%9E%E5%87%A1%E6%96%B0%E9%97%BB.png" group-title="港澳台",非凡新闻
 http://167.88.62.43:64018/0.ts
 #EXTINF:-1 tvg-id="BBC World News" tvg-name="BBC World News" tvg-logo="https://img.freetv.us.ci/BBCWorldNews.svg" group-title="新闻",BBC World News

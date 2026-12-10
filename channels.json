@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 07:03",
+ "updated": "2026-12-10 09:11",
  "total": 148,
  "alive": 139,
  "channels": [
@@ -355,10 +355,15 @@
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E5%8F%B0%E8%A7%86.png",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
+   ],
+   "alive_sources": [
+    "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
+   ],
    "alive_urls": [
-    "http://91.226.96.110:5555/TTV/index.m3u8"
+    "http://91.226.96.110:5555/TTV/index.m3u8",
+    "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
    ]
   },
   {
@@ -420,17 +425,20 @@
    "logo": "https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png",
    "sources": [
     "https://cdn3.indevs.in/stream/tvb/fct/",
-    "http://r.jdshipin.com/62WM7"
+    "http://r.jdshipin.com/62WM7",
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
    ],
    "alive": true,
    "alive_sources": [
     "https://cdn3.indevs.in/stream/tvb/fct/",
-    "http://r.jdshipin.com/62WM7"
+    "http://r.jdshipin.com/62WM7",
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
    ],
    "alive_urls": [
     "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
     "https://cdn3.indevs.in/stream/tvb/fct/",
-    "http://r.jdshipin.com/62WM7"
+    "http://r.jdshipin.com/62WM7",
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
    ]
   },
   {
@@ -509,15 +517,18 @@
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",
    "sources": [
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
    ],
    "alive": true,
    "alive_sources": [
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
    ],
    "alive_urls": [
     "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
    ]
   },
   {
@@ -1708,10 +1719,15 @@
    "url": "https://cdn3.indevs.in/stream/tvb/mzt/",
    "logo": "https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
+   ],
+   "alive_sources": [
+    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
+   ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/tvb/mzt/"
+    "https://cdn3.indevs.in/stream/tvb/mzt/",
+    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
    ]
   },
   {
