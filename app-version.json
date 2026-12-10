@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "修复OK键调不出菜单；菜单比例重调；设置改右侧面板（视频左侧可见）；港台P2P缓冲加截止：有数据20秒内出画、无数据15秒自动切线", "versionCode": 17, "versionName": "2.4.3"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "v2.4.4：港台P2P按酷9模型重构（去缓冲门、tvbus转sop兜底、无种子快速切线）；遥控连按换台不卡（去抖+焦点兜底）；设置改酷9式右侧级联菜单+性能诊断页；新增渲染/解码/超时换源/断线重连/RTSP通道设置", "versionCode": 18, "versionName": "2.4.4"}
