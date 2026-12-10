@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "电视实测修复：启动不再卡加载、菜单照参考图重做（分类完整显示）、播放设置与手机助手新页面、配色更新；港台P2P先缓冲再播放、冻屏更快切线", "versionCode": 16, "versionName": "2.4.2"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "修复OK键调不出菜单；菜单比例重调；设置改右侧面板（视频左侧可见）；港台P2P缓冲加截止：有数据20秒内出画、无数据15秒自动切线", "versionCode": 17, "versionName": "2.4.3"}
