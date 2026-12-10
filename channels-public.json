@@ -190,13 +190,16 @@
  },
  {
   "name": "无线新闻台",
-  "url": "http://cc.123.rr.kg/163189/wxxw",
+  "url": "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
   "group": "港澳台",
-  "logo": "无线新闻.png"
+  "logo": "无线新闻.png",
+  "sources": [
+   "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8"
+  ]
  },
  {
   "name": "TVB娱乐新闻台",
-  "url": "http://cc.123.rr.kg/163189/ylxw",
+  "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
   "group": "港澳台",
   "logo": "TVBEntertainment.svg"
  },
@@ -218,7 +221,8 @@
   "sources": [
    "https://cdn3.indevs.in/stream/tvb/fct/",
    "http://r.jdshipin.com/62WM7",
-   "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
+   "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
+   "https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8"
   ]
  },
  {
@@ -1026,7 +1030,10 @@
  {
   "group": "港澳台",
   "name": "凤凰香港",
-  "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv",
-  "logo": "凤凰香港.png"
+  "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
+  "logo": "凤凰香港.png",
+  "sources": [
+   "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
+  ]
  }
 ]
