@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml" url-tvg="https://epg.112114.xyz/pp.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-11 02:16 (Asia/Shanghai) · 共 154 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-11 05:40 (Asia/Shanghai) · 共 158 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -63,14 +63,24 @@ http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
 http://175.24.134.198:1234/738910535
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://img.freetv.us.ci/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",安徽卫视
 http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8
+#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="央视卫视",山东体育休闲
+http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山东卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="央视卫视",山东少儿
+http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="央视卫视",山东教育
 http://175.24.134.198:1234/609154353
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="央视卫视",山东教育
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="央视卫视",山东教育
 http://8.137.121.66:20241/609154353
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="央视卫视",山东教育
+http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="央视卫视",山东教育
+http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" group-title="央视卫视",山东文旅
+http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",山东综艺
 http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山西卫视
@@ -129,6 +139,8 @@ http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 http://175.24.134.198:1234/947472506
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://img.freetv.us.ci/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",黑龙江卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+#EXTINF:-1 tvg-id="齐鲁频道" tvg-name="齐鲁频道" tvg-logo="https://img.freetv.us.ci/%E9%BD%90%E9%B2%81%E9%A2%91%E9%81%93.png" group-title="央视卫视",齐鲁频道
+http://222.134.245.16:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="ASTRO AEC" tvg-name="ASTRO AEC" tvg-logo="https://img.freetv.us.ci/ASTROAEC.png" group-title="港澳台",ASTRO AEC
 https://cdn3.indevs.in/stream/live/aec/
 #EXTINF:-1 tvg-id="ASTRO AOD" tvg-name="ASTRO AOD" tvg-logo="https://img.freetv.us.ci/ASTROAOD.png" group-title="港澳台",ASTRO AOD

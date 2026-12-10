@@ -713,7 +713,9 @@
   "logo": "山东教育.png",
   "sources": [
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
-   "http://8.137.121.66:20241/609154353"
+   "http://8.137.121.66:20241/609154353",
+   "http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8",
+   "http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -995,5 +997,29 @@
   "name": "烟台新闻综合",
   "url": "http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8",
   "logo": "烟台新闻综合.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "齐鲁频道",
+  "url": "http://222.134.245.16:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "齐鲁频道.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "山东体育休闲",
+  "url": "http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "山东体育休闲.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "山东文旅",
+  "url": "http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "山东文旅.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "山东少儿",
+  "url": "http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "山东少儿.png"
  }
 ]
