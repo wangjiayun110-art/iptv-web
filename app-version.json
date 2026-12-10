@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "设置改酷9式：选项单独一列、确认才生效不再误改；菜单按键去尾巴更流畅、菜单栏加宽；影视分虎牙/斗鱼两组；外国台删除（HBO保留在电影）", "versionCode": 23, "versionName": "2.4.9"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "修复平板港台不显示：调试模式开启后港澳台/港台P2P立即出现；设置连点版本号每下都有进度提示", "versionCode": 24, "versionName": "2.4.10"}
