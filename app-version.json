@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "修复平板港台不显示：调试模式开启后港澳台/港台P2P立即出现；设置连点版本号每下都有进度提示", "versionCode": 24, "versionName": "2.4.10"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "内核修复：港台P2P改sop优先+种子发现竞速修复+引擎优先级；剔除cdn6死线、寰宇新闻换HLS线、台湾新闻组补备线；外国台（韩国台等）全删只留HBO", "versionCode": 25, "versionName": "2.4.11"}

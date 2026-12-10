@@ -61,12 +61,6 @@
  },
  {
   "group": "新闻",
-  "name": "日テレNEWS",
-  "url": "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8",
-  "logo": "NipponTVNews.svg"
- },
- {
-  "group": "新闻",
   "name": "半岛阿拉伯语",
   "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
   "logo": "AlJazeeraArabic.svg"
@@ -205,11 +199,10 @@
  },
  {
   "name": "TVB星河",
-  "url": "http://cc.123.rr.kg/163189/tvbxh",
+  "url": "https://cdn3.indevs.in/stream/live/tvbxh/",
   "group": "港澳台",
   "logo": "TVB星河.png",
   "sources": [
-   "https://cdn3.indevs.in/stream/live/tvbxh/",
    "http://8.134.101.151/gdmzyd.php?id=1005_1"
   ]
  },
@@ -221,8 +214,9 @@
   "sources": [
    "https://cdn3.indevs.in/stream/tvb/fct/",
    "http://r.jdshipin.com/62WM7",
-   "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
-   "https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8"
+   "https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8",
+   "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
   ]
  },
  {
@@ -244,12 +238,6 @@
   "logo": "RHK32.png"
  },
  {
-  "name": "红牛运动",
-  "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8",
-  "group": "纪录片",
-  "logo": "红牛运动.png"
- },
- {
   "name": "CNA",
   "url": "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd",
   "group": "港澳台",
@@ -267,7 +255,7 @@
   "group": "港澳台",
   "logo": "中天新闻.png",
   "sources": [
-   "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+   "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
   ]
  },
@@ -287,7 +275,10 @@
   "name": "华视新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8",
   "group": "港澳台",
-  "logo": "华视.png"
+  "logo": "华视.png",
+  "sources": [
+   "http://38.64.72.148/hls/modn/list/4025/playlist.m3u8"
+  ]
  },
  {
   "name": "民视新闻",
@@ -302,7 +293,10 @@
   "name": "TVBS新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8",
   "group": "港澳台",
-  "logo": "TVBSNews新闻台.svg"
+  "logo": "TVBSNews新闻台.svg",
+  "sources": [
+   "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8"
+  ]
  },
  {
   "name": "人间卫视",
@@ -408,12 +402,6 @@
   "url": "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
   "group": "新闻",
   "logo": "Canal8.png"
- },
- {
-  "name": "🇹🇭泰国Thai PBS",
-  "url": "http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8",
-  "group": "新闻",
-  "logo": "ThaiPBS.png"
  },
  {
   "name": "🇰🇷韩国GS Shop",
@@ -560,76 +548,28 @@
   "logo": "南国都市.png"
  },
  {
-  "name": "CH8",
-  "url": "http://cdn6.123.rr.kg/163189/ch8",
-  "group": "港澳台",
-  "logo": "CH8.png"
- },
- {
-  "name": "CHU",
-  "url": "http://cdn6.123.rr.kg/163189/chu",
-  "group": "港澳台",
-  "logo": "CHU.png"
- },
- {
   "name": "翡翠剧集台",
-  "url": "http://cdn6.123.rr.kg/163189/tvbd",
+  "url": "https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8",
   "group": "港澳台",
-  "logo": "翡翠剧集.png",
-  "sources": [
-   "https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8"
-  ]
- },
- {
-  "name": "TVB1",
-  "url": "http://cdn6.123.rr.kg/163189/tvb1",
-  "group": "港澳台",
-  "logo": "TVB1.png"
+  "logo": "翡翠剧集.png"
  },
  {
   "name": "TVBJ1",
-  "url": "http://cdn6.123.rr.kg/163189/j1",
+  "url": "https://cdn3.indevs.in/stream/tvb/tvbp/",
   "group": "港澳台",
-  "logo": "TVBJ1.png",
-  "sources": [
-   "https://cdn3.indevs.in/stream/tvb/tvbp/"
-  ]
- },
- {
-  "name": "无线新闻台2",
-  "url": "http://cdn6.123.rr.kg/163189/wxxwt",
-  "group": "港澳台",
-  "logo": "无线新闻.png"
- },
- {
-  "name": "TVB亚洲武侠",
-  "url": "http://cdn6.123.rr.kg/163189/yzwx",
-  "group": "港澳台",
-  "logo": "TVB亚洲武侠.png"
+  "logo": "TVBJ1.png"
  },
  {
   "name": "凤凰中文",
-  "url": "http://cdn6.123.rr.kg/163189/fhzw",
+  "url": "http://120.198.84.146:9901/tsfile/live/1053_1.m3u8",
   "group": "港澳台",
-  "logo": "凤凰中文.png",
-  "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1053_1.m3u8"
-  ]
+  "logo": "凤凰中文.png"
  },
  {
   "name": "凤凰资讯",
-  "url": "http://cdn6.123.rr.kg/163189/fhzx",
+  "url": "http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0",
   "group": "港澳台",
-  "logo": "凤凰资讯.png",
-  "sources": [
-   "http://183.239.248.218:8181/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0"
-  ]
- },
- {
-  "name": "HOY资讯台",
-  "url": "http://cdn.123.rr.kg/163189/hoy78",
-  "group": "港澳台",
-  "logo": "HOY资讯.png"
+  "logo": "凤凰资讯.png"
  },
  {
   "name": "三沙卫视",
@@ -794,7 +734,10 @@
   "group": "央视卫视",
   "name": "深圳卫视",
   "url": "http://58.56.162.102:4466/newlive/live/hls/24/live.m3u8",
-  "logo": "深圳卫视.png"
+  "logo": "深圳卫视.png",
+  "sources": [
+   "https://iptv.raind.fun/relay/ysp-szws.m3u8"
+  ]
  },
  {
   "group": "央视卫视",
@@ -847,7 +790,7 @@
  {
   "group": "港澳台",
   "name": "寰宇新闻",
-  "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv",
+  "url": "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8",
   "logo": "寰宇新闻.png"
  },
  {
@@ -880,6 +823,7 @@
   "url": "https://cdn3.indevs.in/stream/tvb/mzt/",
   "logo": "明珠台.png",
   "sources": [
+   "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
   ]
  },
@@ -1025,15 +969,15 @@
   "group": "央视卫视",
   "name": "湖南卫视",
   "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-  "logo": "湖南卫视.png"
+  "logo": "湖南卫视.png",
+  "sources": [
+   "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0"
+  ]
  },
  {
   "group": "港澳台",
   "name": "凤凰香港",
   "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
-  "logo": "凤凰香港.png",
-  "sources": [
-   "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
-  ]
+  "logo": "凤凰香港.png"
  }
 ]
