@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "v2.4.6：修复 v2.4.5 打开就闪退——播放器构建与启动全路径防崩（构建失败降级不闪退）、列表竞态修复、P2P 引擎与种子代理防崩、性能诊断新增最近崩溃记录", "versionCode": 20, "versionName": "2.4.6"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "v2.4.7：修复打开闪退真凶（播放器绑定断言）——播放器回主线程绑定、状态机仍在后台线程保遥控流畅；P2P引擎改懒加载（播港台才启动引擎）；新增启动阶段记录与崩溃自动上报，下次异常可直接定位", "versionCode": 21, "versionName": "2.4.7"}
