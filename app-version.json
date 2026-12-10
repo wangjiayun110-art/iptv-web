@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "v2.4.4：港台P2P按酷9模型重构（去缓冲门、tvbus转sop兜底、无种子快速切线）；遥控连按换台不卡（去抖+焦点兜底）；设置改酷9式右侧级联菜单+性能诊断页；新增渲染/解码/超时换源/断线重连/RTSP通道设置", "versionCode": 18, "versionName": "2.4.4"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "v2.4.5：遥控流畅专项（播放移至专用线程+主线程卡顿看门狗，诊断页可见）；港台P2P种子发现改用酷9同款本地代理（剥role+五主机竞速）；P2P与直链严格分离（港台P2P/国内P2P独立分类，线路标注直链/P2P）；国外台精简（种子池415→357台）；界面按海信原生菜单重做（两级菜单+两级设置，大字纯文字分类、描边台号、节目单竖排标签）", "versionCode": 19, "versionName": "2.4.5"}
