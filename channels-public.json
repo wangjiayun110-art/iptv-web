@@ -597,9 +597,12 @@
  },
  {
   "name": "黑龙江卫视",
-  "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
   "group": "央视卫视",
-  "logo": "黑龙江卫视.png"
+  "logo": "黑龙江卫视.png",
+  "sources": [
+   "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
+  ]
  },
  {
   "group": "央视卫视",
@@ -709,7 +712,8 @@
   "url": "http://175.24.134.198:1234/609154353",
   "logo": "山东教育.png",
   "sources": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8"
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
+   "http://8.137.121.66:20241/609154353"
   ]
  },
  {
@@ -979,5 +983,17 @@
   "name": "凤凰香港",
   "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
   "logo": "凤凰香港.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "山东综艺",
+  "url": "http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "山东综艺.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "烟台新闻综合",
+  "url": "http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8",
+  "logo": "烟台新闻综合.png"
  }
 ]
