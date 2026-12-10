@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "P2P修复第二轮：种子发现接通（引擎代理键原生实证）；形态轮换不再被误杀，冷台等待更久。本软件完全免费，收费的都是盗版", "versionCode": 29, "versionName": "2.4.15"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "P2P修复第三轮：种子代理接通加固（每次启动重下发+mesh地址直连+直连兜底）；日志自动上报改定时上传。本软件完全免费，收费的都是盗版", "versionCode": 30, "versionName": "2.4.16"}
