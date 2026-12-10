@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "影视分开：虎牙与斗鱼拆成两个分类（影视·虎牙/影视·斗鱼），不再混排；卫视按热门程度排序；本软件完全免费，收费的都是盗版", "versionCode": 27, "versionName": "2.4.13"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "P2P修复：引擎重复回调误杀已出画的流（黑屏根因）；切台旧画面清除；网速真实显示；影视虎牙斗鱼分开分类。本软件完全免费，收费的都是盗版", "versionCode": 28, "versionName": "2.4.14"}
