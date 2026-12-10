@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "稳定性加固：闪退自恢复、快速换台防串台、港台引擎异常自动切源；安装包瘦身至7MB；新增防骗声明：本软件完全免费，收费的都是盗版", "versionCode": 15, "versionName": "2.4.1"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "电视实测修复：启动不再卡加载、菜单照参考图重做（分类完整显示）、播放设置与手机助手新页面、配色更新；港台P2P先缓冲再播放、冻屏更快切线", "versionCode": 16, "versionName": "2.4.2"}
