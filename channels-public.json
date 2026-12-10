@@ -739,7 +739,10 @@
   "group": "央视卫视",
   "name": "CCTV-16 奥林匹克",
   "url": "http://183.129.255.66:8480/hls/17/index.m3u8",
-  "logo": "CCTV-16奥林匹克.png"
+  "logo": "CCTV-16奥林匹克.png",
+  "sources": [
+   "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+  ]
  },
  {
   "group": "央视卫视",
@@ -929,5 +932,101 @@
   "name": "东方卫视4K",
   "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
   "logo": "东方卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "东南卫视",
+  "url": "http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "东南卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "北京卫视",
+  "url": "http://116.237.170.51:7788/630287636",
+  "logo": "北京卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "安徽卫视",
+  "url": "http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8",
+  "logo": "安徽卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "江苏卫视",
+  "url": "http://113.98.11.46:3000/623899368",
+  "logo": "江苏卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "河南卫视",
+  "url": "http://175.24.134.198:1234/790187291",
+  "logo": "河南卫视.png",
+  "sources": [
+   "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0"
+  ]
+ },
+ {
+  "group": "央视卫视",
+  "name": "海南卫视",
+  "url": "http://175.24.134.198:1234/947472502",
+  "logo": "海南卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "湖北卫视",
+  "url": "http://116.237.170.51:7788/947472496",
+  "logo": "湖北卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "重庆卫视",
+  "url": "http://175.24.134.198:1234/738910914",
+  "logo": "重庆卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "陕西卫视",
+  "url": "http://175.24.134.198:1234/738910838",
+  "logo": "陕西卫视.png",
+  "sources": [
+   "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0"
+  ]
+ },
+ {
+  "group": "央视卫视",
+  "name": "青海卫视",
+  "url": "http://175.24.134.198:1234/947472506",
+  "logo": "青海卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "天津卫视",
+  "url": "http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "天津卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "四川卫视",
+  "url": "http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "四川卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "贵州卫视",
+  "url": "http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0",
+  "logo": "贵州卫视.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "湖南卫视",
+  "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+  "logo": "湖南卫视.png"
+ },
+ {
+  "group": "港澳台",
+  "name": "凤凰香港",
+  "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv",
+  "logo": "凤凰香港.png"
  }
 ]
