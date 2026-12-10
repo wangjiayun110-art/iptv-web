@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10 10:31",
+ "updated": "2026-12-10 21:23",
  "total": 163,
- "alive": 154,
+ "alive": 157,
  "channels": [
   {
    "group": "央视卫视",
@@ -56,10 +56,12 @@
    "name": "RHK 31",
    "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
    "logo": "https://img.freetv.us.ci/RHK31.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8"
+   ]
   },
   {
    "group": "纪录片",
@@ -358,12 +360,9 @@
     "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://91.226.96.110:5555/TTV/index.m3u8",
-    "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
+    "http://91.226.96.110:5555/TTV/index.m3u8"
    ]
   },
   {
@@ -380,23 +379,32 @@
   },
   {
    "name": "无线新闻台",
-   "url": "http://cc.123.rr.kg/163189/wxxw",
+   "url": "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png",
-   "alive": false,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": []
+   "sources": [
+    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8"
+   ],
+   "alive": true,
+   "alive_sources": [
+    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8"
+   ],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
+    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8"
+   ]
   },
   {
    "name": "TVB娱乐新闻台",
-   "url": "http://cc.123.rr.kg/163189/ylxw",
+   "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/TVBEntertainment.svg",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8"
+   ]
   },
   {
    "name": "TVB星河",
@@ -426,19 +434,22 @@
    "sources": [
     "https://cdn3.indevs.in/stream/tvb/fct/",
     "http://r.jdshipin.com/62WM7",
-    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
+    "https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8"
    ],
    "alive": true,
    "alive_sources": [
     "https://cdn3.indevs.in/stream/tvb/fct/",
     "http://r.jdshipin.com/62WM7",
-    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
+    "https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8"
    ],
    "alive_urls": [
     "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
     "https://cdn3.indevs.in/stream/tvb/fct/",
     "http://r.jdshipin.com/62WM7",
-    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
+    "https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8"
    ]
   },
   {
@@ -522,13 +533,11 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
-    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
    ],
    "alive_urls": [
     "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
-    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
    ]
   },
   {
@@ -1727,12 +1736,9 @@
     "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/tvb/mzt/",
-    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
+    "https://cdn3.indevs.in/stream/tvb/mzt/"
    ]
   },
   {
@@ -2024,12 +2030,17 @@
   {
    "group": "港澳台",
    "name": "凤凰香港",
-   "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv",
+   "url": "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png",
+   "sources": [
+    "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
+   ],
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "alive_sources": [
+    "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
+   ],
    "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8",
     "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
    ]
   }
