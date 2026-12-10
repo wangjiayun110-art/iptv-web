@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "内核修复：港台P2P改sop优先+种子发现竞速修复+引擎优先级；剔除cdn6死线、寰宇新闻换HLS线、台湾新闻组补备线；外国台（韩国台等）全删只留HBO", "versionCode": 25, "versionName": "2.4.11"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "卫视按热门程度排序（湖南、浙江、东方在前），与网站台单顺序一致；本软件完全免费，收费的都是盗版", "versionCode": 26, "versionName": "2.4.12"}
