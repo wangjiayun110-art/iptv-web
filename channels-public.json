@@ -177,7 +177,10 @@
   "name": "台视HD",
   "url": "http://91.226.96.110:5555/TTV/index.m3u8",
   "group": "港澳台",
-  "logo": "台视.png"
+  "logo": "台视.png",
+  "sources": [
+   "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
+  ]
  },
  {
   "name": "台视新闻",
@@ -214,7 +217,8 @@
   "logo": "翡翠台.png",
   "sources": [
    "https://cdn3.indevs.in/stream/tvb/fct/",
-   "http://r.jdshipin.com/62WM7"
+   "http://r.jdshipin.com/62WM7",
+   "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
   ]
  },
  {
@@ -259,7 +263,8 @@
   "group": "港澳台",
   "logo": "中天新闻.png",
   "sources": [
-   "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+   "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+   "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
   ]
  },
  {
@@ -866,7 +871,10 @@
   "group": "港澳台",
   "name": "明珠台",
   "url": "https://cdn3.indevs.in/stream/tvb/mzt/",
-  "logo": "明珠台.png"
+  "logo": "明珠台.png",
+  "sources": [
+   "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
+  ]
  },
  {
   "group": "港澳台",
