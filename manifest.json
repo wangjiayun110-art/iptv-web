@@ -1,13 +1,29 @@
 {
-  "listVersion": 1796986878,
-  "generatedAt": 1796986878,
+  "listVersion": 1796987566,
+  "generatedAt": 1796987566,
   "files": {
-    "channels.enc.json": {
-      "sha256": "188caa58f2fa20f0993c717c3c065a0c7339f5a9185b01353c21ae1b9aefb47a",
+    "channels.vc41.enc.json": {
+      "sha256": "e06259c12965984e5f9fdce1cea1ebbb3476609b103879d3d4f2a4ff826a78e0",
       "bytes": 64785
     },
+    "channels.enc.json": {
+      "sha256": "5ec1832b3f6e1e8dfb329caedf1d9c99d335491b118fcdfd5ccec9a1eec03edc",
+      "bytes": 64785
+    },
+    "radio.vc41.enc.json": {
+      "sha256": "f5c2716d14ebf47a6f3177d23246925c3d3804c9717205e8b5475fa22a8f2a0a",
+      "bytes": 2137
+    },
+    "radio.enc.json": {
+      "sha256": "99de436c48d4a3bf302f3296b224f76b39656bbd77d9ce56e509f496862a9e92",
+      "bytes": 2137
+    },
+    "p2p.vc41.enc.json": {
+      "sha256": "2acb51f0540aca5670067e931a2dbd2bb73aecc7a72cd094ce41074116b2329e",
+      "bytes": 130793
+    },
     "p2p.enc.json": {
-      "sha256": "42353428a7140eaa144973c37c03e57ce657f1bdbb9afd39d0fd8baf09b4c6fc",
+      "sha256": "cc0f8fad9029a7e5d2fdea802136b319902720e4218eb78eba68e30095648cd8",
       "bytes": 130793
     },
     "p2p-config.json": {
