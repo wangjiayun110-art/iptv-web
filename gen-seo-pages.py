@@ -68,6 +68,7 @@ NAV = [
     ("首页 · 全部订阅", "index.html"),
     ("央视卫视", "cctv-weishi.html"),
     ("港澳台", "gangao-tai.html"),
+    ("电影台", "dianying.html"),
     ("新闻台", "xinwen.html"),
     ("纪录片", "jilupian.html"),
     ("影视直播间", "yingshi.html"),
@@ -183,15 +184,18 @@ def page(filename, title, desc, keywords, h1, lead_html, body_html, faqs, extra_
 <p class="crumb"><a href="index.html">FreeTV 首页</a> / {esc(h1)}</p>
 </header>
 <div class="lead">{lead_html}</div>
+<div class="ftv-ad" data-ad-slot="top"></div>
 {body_html}
 {faq_html(faqs) if show_faq else ""}
+<div class="ftv-ad" data-ad-slot="footer"></div>
 {nav_html(filename)}
 <footer>
 <p>FreeTV 免费直播源（freetv.us.ci）：直连版 {TOTAL} 台精选频道（今日检测可播 {ALIVE} 台）、P2P 版 644 台、影视直播间 {YS_TOTAL} 间。台单每日自动更新，最近更新：{esc(UPDATED)}。</p>
 {tg_html}
-<p>本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试。</p>
+<p>本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试。· <a href="advertise.html">广告位招租</a></p>
 </footer>
 </div>
+<script src="ads.js" defer></script>
 <script>
 function copyUrl(id,btn){{var i=document.getElementById(id);i.select();navigator.clipboard&&navigator.clipboard.writeText(i.value);btn.textContent='已复制';setTimeout(function(){{btn.textContent='复制'}},1500);}}
 </script>
@@ -264,6 +268,12 @@ CATS = [
      "纪录片直播源,CGTN纪录,CCTV-9直播源,文旅纪录,免费直播源,m3u订阅",
      "自然、历史、人文纪录片频道的直连直播源，适合喜欢 CGTN 纪录、CCTV-9 等纪录片的用户。",
      "纪录片直播源是指 CGTN 纪录、CCTV-9 纪录、文旅纪录等纪录片频道的网络直播流地址，导入播放器即可免费观看自然、历史与人文纪录片。"),
+    ("dianying.html", "电影", "电影直播源",
+     "电影直播源免费 m3u 订阅 - 天映电影 美亚电影 CHC家庭影院 东森电影 | FreeTV",
+     "电影直播源免费订阅：天映电影、天映经典、美亚电影台、CHC家庭影院、CHC动作电影、东森电影台、纬来电影台、PopC 等华语电影频道直连实测可播，每日自动验活更新。",
+     "电影直播源,天映电影,美亚电影台,CHC家庭影院,东森电影,华语电影频道,免费直播源,m3u订阅",
+     "华语电影频道的直连直播源，适合想免费看天映、美亚、CHC、东森电影等 24 小时电影台的用户。",
+     "电影直播源是指天映电影、美亚电影台、CHC家庭影院、东森电影台等华语电影频道的网络直播流地址，导入播放器即可免费观看 24 小时电影直播。"),
 ]
 
 for fname, group, h1, title, desc, kw, intro, definition in CATS:
@@ -292,15 +302,7 @@ for fname, group, h1, title, desc, kw, intro, definition in CATS:
     page(fname, title, desc, kw, h1, lead, body, faqs,
          extra_ld=[itemlist_ld(f"FreeTV {h1}频道列表", alive_names)])
 
-# 电影台下线说明页（2026-12-11 外国台全剔后电影分类为空，旧链接不 404）
-page("dianying.html",
-     "电影直播源已下线 - 影视轮播请看影视直播间 | FreeTV",
-     "FreeTV 原电影台分类已下线：24 小时影视轮播请使用影视直播间订阅（虎牙+斗鱼），正规电视频道请用直连版订阅。",
-     "电影直播源,影视直播间,免费直播源,m3u订阅",
-     "电影台已下线",
-     "<p>FreeTV 原「电影台」分类已下线，不再提供境外电影频道直播源。</p><p><b>想看 24 小时影视轮播</b>：请使用<a href=\"yingshi.html\">影视直播间</a>订阅（虎牙+斗鱼放映房，每 3 小时更新）。<b>想看正规电视频道</b>：请用直连版订阅 <code>https://freetv.us.ci/live.m3u</code>，含央视卫视、港澳台、新闻与纪录片。</p>",
-     "<h2>去哪看影视</h2><div class=\"card\"><p>影视直播间订阅地址：<code>https://freetv.us.ci/yingshi.m3u</code>，TiviMate、VLC、PotPlayer、APTV、酷9 均可导入，按「虎牙影视」「斗鱼影视」分组选间观看。</p></div>",
-     [("电影台为什么下线了？", "FreeTV 台单范围收敛为国内与港澳台、新加坡、马来西亚频道，原电影分类均为境外频道，已于 2026-12-11 全部下线。影视轮播需求由影视直播间承接。")] + COMMON_FAQ_TAIL)
+# 电影分类已于 2026-12-11 以华语电影台恢复（见 CATS dianying.html）
 
 # 影视直播间页
 ys_lead = ("<p>影视直播间是指虎牙、斗鱼平台上 24 小时轮播电影、电视剧与动漫的直播房间合集，以 m3u 订阅形式导入播放器即可观看。</p>"
@@ -776,6 +778,7 @@ PAGES = [
     ("", "1.0", "daily"),
     ("cctv-weishi.html", "0.9", "daily"),
     ("gangao-tai.html", "0.9", "daily"),
+    ("dianying.html", "0.9", "daily"),
     ("xinwen.html", "0.9", "daily"),
     ("jilupian.html", "0.9", "daily"),
     ("yingshi.html", "0.9", "daily"),
@@ -789,6 +792,7 @@ PAGES = [
     ("checker.html", "0.8", "monthly"),
     ("logos.html", "0.8", "monthly"),
     ("convert.html", "0.8", "monthly"),
+    ("advertise.html", "0.5", "monthly"),
 ]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for p, pri, freq in PAGES:
