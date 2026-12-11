@@ -186,6 +186,8 @@ https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 #EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻
 https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 #EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+#EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻
 http://38.64.72.148/hls/modn/list/4010/playlist.m3u8
 #EXTINF:-1 tvg-id="中天新闻" tvg-name="中天新闻" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png" group-title="港澳台",中天新闻
 https://iptv.yang-1989.xyz/tw/6ded2c.m3u8
@@ -223,8 +225,12 @@ https://cdn3.indevs.in/stream/live/typd/
 https://cdn3.indevs.in/stream/live/ccm/
 #EXTINF:-1 tvg-id="寰宇新闻" tvg-name="寰宇新闻" tvg-logo="https://img.freetv.us.ci/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png" group-title="港澳台",寰宇新闻
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
+#EXTINF:-1 tvg-id="寰宇新闻" tvg-name="寰宇新闻" tvg-logo="https://img.freetv.us.ci/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png" group-title="港澳台",寰宇新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="港澳台",无线新闻台
 https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+#EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="港澳台",无线新闻台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1 tvg-id="无线新闻台" tvg-name="无线新闻台" tvg-logo="https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png" group-title="港澳台",无线新闻台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台" tvg-logo="https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png" group-title="港澳台",明珠台

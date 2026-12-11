@@ -146,15 +146,18 @@
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E6%97%A0%E7%BA%BF%E6%96%B0%E9%97%BB.png",
    "sources": [
-    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8"
+    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ],
    "alive": true,
    "alive_sources": [
-    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8"
+    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ],
    "alive_urls": [
     "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
-    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8"
+    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ]
   },
   {
@@ -294,17 +297,20 @@
    "logo": "https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",
    "sources": [
     "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
-    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
    ],
    "alive": true,
    "alive_sources": [
     "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
-    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
    ],
    "alive_urls": [
     "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
     "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
-    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
    ]
   },
   {
@@ -957,10 +963,15 @@
    "url": "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB.png",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
+   ],
+   "alive_sources": [
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
+   ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8"
+    "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
    ]
   },
   {
