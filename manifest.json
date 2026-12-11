@@ -1,29 +1,41 @@
 {
-  "listVersion": 1796987566,
-  "generatedAt": 1796987566,
+  "listVersion": 1796989162,
+  "generatedAt": 1796989162,
   "files": {
+    "channels.vc42.enc.json": {
+      "sha256": "67ab64aa234e68098be9a05c521adf84c9d6fdb022c4e2ba0bdf12fa6567789f",
+      "bytes": 64785
+    },
     "channels.vc41.enc.json": {
-      "sha256": "e06259c12965984e5f9fdce1cea1ebbb3476609b103879d3d4f2a4ff826a78e0",
+      "sha256": "b7f237090ed090eb9d680bd8c6e3b1895bf61e8505ca11388bca7126dd9462be",
       "bytes": 64785
     },
     "channels.enc.json": {
-      "sha256": "5ec1832b3f6e1e8dfb329caedf1d9c99d335491b118fcdfd5ccec9a1eec03edc",
+      "sha256": "6ad9b6ab72ccf9941ffa72be2c5f492f35347264756027fe09f47740c9624ee5",
       "bytes": 64785
     },
+    "radio.vc42.enc.json": {
+      "sha256": "664e54625dd1d441b4cedc2625a80c0e942fe1f329dfcf6e3b38c23b3f10813f",
+      "bytes": 2137
+    },
     "radio.vc41.enc.json": {
-      "sha256": "f5c2716d14ebf47a6f3177d23246925c3d3804c9717205e8b5475fa22a8f2a0a",
+      "sha256": "8b774fde1d0e4e29ce906fcb6d0527b414f9b48b9c5f955815b17d4c41b859fe",
       "bytes": 2137
     },
     "radio.enc.json": {
-      "sha256": "99de436c48d4a3bf302f3296b224f76b39656bbd77d9ce56e509f496862a9e92",
+      "sha256": "fe9259c97fc3b30a482aa5536fcb49ed6514c56811ce8ca99dfb55d0ce99a9e9",
       "bytes": 2137
     },
+    "p2p.vc42.enc.json": {
+      "sha256": "420d2ba4e339d6293ceca6fe5eec0df4cd3155a560a1cc301cd6b4e4d3702331",
+      "bytes": 130793
+    },
     "p2p.vc41.enc.json": {
-      "sha256": "2acb51f0540aca5670067e931a2dbd2bb73aecc7a72cd094ce41074116b2329e",
+      "sha256": "2b510c46282a0ae6ce5fe0c85df6c03cbdbdd86cf7e08796e53360ea356f656e",
       "bytes": 130793
     },
     "p2p.enc.json": {
-      "sha256": "cc0f8fad9029a7e5d2fdea802136b319902720e4218eb78eba68e30095648cd8",
+      "sha256": "2b081e5ba70727bcaf7444c56810146a2b1178d06bdeec2652f8c76ace757aaf",
       "bytes": 130793
     },
     "p2p-config.json": {
