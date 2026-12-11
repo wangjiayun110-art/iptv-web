@@ -1,1 +1,1 @@
-{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "P2P修复第四轮：开机不再重复重启找种子、数据在流时不拆流换形态、种子阶段日志补全。本软件完全免费，收费的都是盗版", "versionCode": 31, "versionName": "2.4.17"}
+{"apkUrl": "https://freetv.us.ci/freetv-app.apk", "force": false, "notes": "复测：更新后打开港台P2P翡翠台停满120秒看是否出画，再连切TVB星河、民視各停120秒。本软件完全免费，收费的都是盗版", "versionCode": 32, "versionName": "2.4.18"}
