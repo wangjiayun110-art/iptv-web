@@ -536,16 +536,22 @@
   "logo": "TVB华丽翡翠.png"
  },
  {
-  "group": "港澳台",
+  "group": "电影",
   "name": "天映电影",
   "url": "https://cdn3.indevs.in/stream/live/typd/",
-  "logo": "天映电影.png"
+  "logo": "天映电影.png",
+  "sources": [
+   "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
+  ]
  },
  {
-  "group": "港澳台",
+  "group": "电影",
   "name": "天映经典",
   "url": "https://cdn3.indevs.in/stream/live/ccm/",
-  "logo": "天映经典.png"
+  "logo": "天映经典.png",
+  "sources": [
+   "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
+  ]
  },
  {
   "group": "港澳台",
@@ -708,5 +714,56 @@
   "name": "山东少儿",
   "url": "http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "山东少儿.png"
+ },
+ {
+  "group": "电影",
+  "name": "CHC家庭影院",
+  "url": "http://120.238.94.82:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "CHC家庭影院.png"
+ },
+ {
+  "group": "电影",
+  "name": "CHC动作电影",
+  "url": "http://120.238.94.82:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "CHC动作电影.png"
+ },
+ {
+  "group": "电影",
+  "name": "CHC影迷电影",
+  "url": "http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub",
+  "logo": "CHC影迷电影.png",
+  "sources": [
+   "http://mg.cttv.vip/migu.php?pid=952383261"
+  ]
+ },
+ {
+  "group": "电影",
+  "name": "纬来电影台",
+  "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
+  "logo": "纬来电影台.png"
+ },
+ {
+  "group": "电影",
+  "name": "靖天电影台",
+  "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
+  "logo": "靖天电影台.png"
+ },
+ {
+  "group": "电影",
+  "name": "CATCHPLAY电影台",
+  "url": "http://167.88.62.43:64003/0.ts",
+  "logo": "Catchplay电影台.svg"
+ },
+ {
+  "group": "电影",
+  "name": "陕西西部电影",
+  "url": "http://gxlive.snrtv.com/sx8-SD.m3u8",
+  "logo": "陕西西部电影.png"
+ },
+ {
+  "group": "电影",
+  "name": "哈尔滨影视频道",
+  "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+  "logo": "哈尔滨影视频道.png"
  }
 ]
