@@ -1,41 +1,53 @@
 {
-  "listVersion": 1796989162,
-  "generatedAt": 1796989162,
+  "listVersion": 1796990181,
+  "generatedAt": 1796990181,
   "files": {
+    "channels.vc43.enc.json": {
+      "sha256": "abad9d07b815bfcd1660dd2a67dcd1ff6df798ee0fce4e99fe17b9a4c8a72926",
+      "bytes": 64785
+    },
     "channels.vc42.enc.json": {
-      "sha256": "67ab64aa234e68098be9a05c521adf84c9d6fdb022c4e2ba0bdf12fa6567789f",
+      "sha256": "c7f835e13d3de26ef5d7d8e75603f52b6276e6eb59a1f25bda2fb3dc07d7768a",
       "bytes": 64785
     },
     "channels.vc41.enc.json": {
-      "sha256": "b7f237090ed090eb9d680bd8c6e3b1895bf61e8505ca11388bca7126dd9462be",
+      "sha256": "c8bcc418999eb1442ea54491d96fcce748e276dcb564d06d692908dd5c82b23f",
       "bytes": 64785
     },
     "channels.enc.json": {
-      "sha256": "6ad9b6ab72ccf9941ffa72be2c5f492f35347264756027fe09f47740c9624ee5",
+      "sha256": "f56ee746b7f3524362ca884231977ef391368daa35ad51bee6493c71ef037c6e",
       "bytes": 64785
     },
+    "radio.vc43.enc.json": {
+      "sha256": "e447c73a166502eccec4c1d6dd3031616db00b44c2699337b3dd3c1d5fe6a7b1",
+      "bytes": 2137
+    },
     "radio.vc42.enc.json": {
-      "sha256": "664e54625dd1d441b4cedc2625a80c0e942fe1f329dfcf6e3b38c23b3f10813f",
+      "sha256": "83b04b937fa09ed705d4049c95ee408697b0da6103411e5efe40e7f73bef4b79",
       "bytes": 2137
     },
     "radio.vc41.enc.json": {
-      "sha256": "8b774fde1d0e4e29ce906fcb6d0527b414f9b48b9c5f955815b17d4c41b859fe",
+      "sha256": "570b1974daebb3f4234ab2d0b67d460c50fd59a26027a83b448be7fac7ec09c3",
       "bytes": 2137
     },
     "radio.enc.json": {
-      "sha256": "fe9259c97fc3b30a482aa5536fcb49ed6514c56811ce8ca99dfb55d0ce99a9e9",
+      "sha256": "673da3a7882e64d0fd305f6693e1326264e78eddd14f35727fddc807135df053",
       "bytes": 2137
     },
+    "p2p.vc43.enc.json": {
+      "sha256": "9e023912eb4eec6e158c859f295319c4b1c6df0328231493258a31afc9e2a7d4",
+      "bytes": 130793
+    },
     "p2p.vc42.enc.json": {
-      "sha256": "420d2ba4e339d6293ceca6fe5eec0df4cd3155a560a1cc301cd6b4e4d3702331",
+      "sha256": "6e721f6aa638110c3cd518dca693a26d75a4e72abebf81112c4b521139c939cc",
       "bytes": 130793
     },
     "p2p.vc41.enc.json": {
-      "sha256": "2b510c46282a0ae6ce5fe0c85df6c03cbdbdd86cf7e08796e53360ea356f656e",
+      "sha256": "72e79b1268e94f83a258ceebb17c2c021c3bc2fd56f8fcc12ae1737db231479f",
       "bytes": 130793
     },
     "p2p.enc.json": {
-      "sha256": "2b081e5ba70727bcaf7444c56810146a2b1178d06bdeec2652f8c76ace757aaf",
+      "sha256": "23355e53cc6ff8d040318c38ecb1e9da86c4b2f9a7dc98297ab8632ecead0b63",
       "bytes": 130793
     },
     "p2p-config.json": {
