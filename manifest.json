@@ -1,0 +1,18 @@
+{
+  "listVersion": 1796980243,
+  "generatedAt": 1796980243,
+  "files": {
+    "channels.enc.json": {
+      "sha256": "319c77da03821e38c5f87a45a73a717e3c6a17d482f325cddf90727a0f891987",
+      "bytes": 64785
+    },
+    "p2p.enc.json": {
+      "sha256": "5da49b1a499fc614317cf8103bfee227a651d695eac48d414b1d07cd231d9982",
+      "bytes": 130793
+    },
+    "p2p-config.json": {
+      "sha256": "a1c2c15801acbb04c1dfd7f88ddedbe5bbbf50d48e5d0549cec71299db7d3ee9",
+      "bytes": 105
+    }
+  }
+}
