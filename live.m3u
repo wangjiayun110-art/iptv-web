@@ -261,8 +261,6 @@ https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Euronews" tvg-name="Euronews" tvg-logo="https://img.freetv.us.ci/Euronews.svg" group-title="新闻",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
-#EXTINF:-1 tvg-id="France 24" tvg-name="France 24" tvg-logo="https://img.freetv.us.ci/France24.svg" group-title="新闻",France 24
-https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="RHK 31" tvg-name="RHK 31" tvg-logo="https://img.freetv.us.ci/RHK31.png" group-title="港澳台",RHK 31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="Global News" tvg-name="Global News" tvg-logo="https://img.freetv.us.ci/GlobalNews.png" group-title="新闻",Global News

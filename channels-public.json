@@ -18,12 +18,6 @@
   "logo": "BBCWorldNews.svg"
  },
  {
-  "group": "新闻",
-  "name": "France 24",
-  "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
-  "logo": "France24.svg"
- },
- {
   "group": "港澳台",
   "name": "RHK 31",
   "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",

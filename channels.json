@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11 08:12",
- "total": 159,
- "alive": 159,
+ "updated": "2026-12-11 08:16",
+ "total": 158,
+ "alive": 158,
  "channels": [
   {
    "group": "央视卫视",
@@ -37,18 +37,6 @@
    "alive_sources": [],
    "alive_urls": [
     "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8"
-   ]
-  },
-  {
-   "group": "新闻",
-   "name": "France 24",
-   "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
-   "logo": "https://img.freetv.us.ci/France24.svg",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8"
    ]
   },
   {
