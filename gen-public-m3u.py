@@ -44,10 +44,48 @@ def check(url):
     except Exception:
         return False
 
+# ---- 范围守卫：只收 CN+HK+TW+SG+MY（2026-12-11 用户定案，与 daily-update-tokyo.py 同步）----
+import re as _re
+_SCOPE_FLAGS = {"🇨🇳", "🇭🇰", "🇹🇼", "🇸🇬", "🇲🇾", "🇲🇴"}
+_FLAG_RE = _re.compile(r"[\U0001F1E6-\U0001F1FF]{2}")
+_FOREIGN_COUNTRY = [
+    "韩国", "韩·", "日本", "日·", "日テレ", "印度", "泰国", "泰·", "美国", "美·",
+    "加拿大", "英国", "法国", "德国", "西班牙", "墨西哥", "芬兰", "哥斯达黎加",
+    "俄罗斯", "土耳其", "卡塔尔", "半岛", "联合国", "意大利", "蒙古", "沙特",
+    "南非", "越南", "菲律宾", "印尼", "澳大利亚", "巴西", "荷兰", "瑞典", "挪威",
+    "丹麦", "波兰", "乌克兰", "以色列", "埃及", "伊朗", "伊拉克", "巴基斯坦",
+    "孟加拉", "斯里兰卡", "尼泊尔", "缅甸", "柬埔寨", "老挝", "朝鲜", "阿里郎",
+]
+_FOREIGN_BRAND_RE = _re.compile(
+    r"(BBC|Newsmax|Euronews|Rai News|CNBC|Sky News|RT News|TRT|Global News|WION|"
+    r"Bharatvarsh|彭博|Alcarria|Canal 8|UNTV|Ariang|\bTBS\b|KoreaTV|Gsmyshop|GS Shop|"
+    r"EBD|EBS|KBS|tvN|Asianet|Bhojpuri|Action Hollywood|MovieBox|MovieSphere|C31|"
+    r"24 Hour Free Movies|Discovery|History Hit|Trace|Wild Earth|Asharq|France 24|"
+    r"Fox|CNN|Al Jazeera|NHK|Bloomberg|Reuters|Alfa)",
+    _re.IGNORECASE,
+)
+_SCOPE_ALLOW = ("CNA", "ASTRO", "CGTN", "CCTV", "内蒙古")
+
+
+def is_foreign_channel(name):
+    n = (name or "").strip()
+    if any(n.startswith(a) for a in _SCOPE_ALLOW):
+        return False
+    for f in _FLAG_RE.findall(n):
+        if f not in _SCOPE_FLAGS:
+            return True
+    if any(w in n for w in _FOREIGN_COUNTRY):
+        return True
+    if _FOREIGN_BRAND_RE.search(n):
+        return True
+    return False
+
+
 def main():
     chans = json.load(open(SRC, encoding='utf-8'))
     if isinstance(chans, dict):
         chans = chans.get('channels', [])
+    chans = [c for c in chans if not is_foreign_channel(c['name'])]
     urls_of = [channel_urls(c) for c in chans]
     flat = [(i, j, u) for i, us in enumerate(urls_of) for j, u in enumerate(us)]
     with ThreadPoolExecutor(max_workers=16) as ex:

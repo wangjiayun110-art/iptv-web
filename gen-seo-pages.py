@@ -69,7 +69,6 @@ NAV = [
     ("央视卫视", "cctv-weishi.html"),
     ("港澳台", "gangao-tai.html"),
     ("新闻台", "xinwen.html"),
-    ("电影台", "dianying.html"),
     ("纪录片", "jilupian.html"),
     ("影视直播间", "yingshi.html"),
     ("P2P 直播源", "p2p.html"),
@@ -254,23 +253,17 @@ CATS = [
      "香港、澳门、台湾电视频道的直连直播源，适合想免费看台视、TVBS、无线新闻、TVB 星河等港台节目的用户。",
      "港澳台直播源是指香港、澳门、台湾电视频道（如台视、TVBS、无线新闻、TVB 星河）的网络直播流地址，导入播放器即可免费观看港台节目。"),
     ("xinwen.html", "新闻", "新闻直播源",
-     "新闻直播源免费 m3u 订阅 - BBC 半岛 CNBC France24 国际新闻台 | FreeTV",
-     "新闻直播源免费订阅：BBC World News、半岛电视台、CNBC、France 24、Euronews、NHK 日テレNEWS、Newsmax 等国际新闻频道直连实测可播，每日自动验活更新。",
-     "新闻直播源,BBC直播源,半岛电视台直播,国际新闻直播,免费直播源,m3u订阅",
-     "国际与华语新闻频道的直连直播源，适合想免费看 BBC、半岛、CNBC 等 24 小时新闻的用户。",
-     "新闻直播源是指 BBC、半岛电视台、CNBC 等 24 小时新闻频道的网络直播流地址，导入播放器即可免费观看国际新闻直播。"),
-    ("dianying.html", "电影", "电影直播源",
-     "电影直播源免费 m3u 订阅 - 24小时电影台 MovieBox tvN | FreeTV",
-     "电影直播源免费订阅：24 Hour Free Movies、MovieBox、韩国 tvN、Asianet Movies、Action Hollywood Movies 等 24 小时电影频道直连实测可播，每日自动更新。",
-     "电影直播源,免费电影台,24小时电影直播,MovieBox,tvN直播源,m3u订阅",
-     "24 小时轮播电影频道的直连直播源，适合想打开电视就看电影、无需点播选片的用户。",
-     "电影直播源是指 24 小时轮播电影的电视频道直播流地址，打开播放器即可像看电视一样连续看电影，无需点播选片。"),
+     "新闻直播源免费 m3u 订阅 - CGTN 央视新闻 凤凰资讯 | FreeTV",
+     "新闻直播源免费订阅：CGTN、CCTV-13 新闻、凤凰资讯、无线新闻台等华语新闻频道直连实测可播，每日自动验活更新。",
+     "新闻直播源,CGTN直播源,央视新闻直播,凤凰资讯,免费直播源,m3u订阅",
+     "华语新闻频道的直连直播源，适合想免费看 CGTN、央视新闻、凤凰资讯等 24 小时新闻的用户。",
+     "新闻直播源是指 CGTN、CCTV-13 新闻、凤凰资讯等 24 小时新闻频道的网络直播流地址，导入播放器即可免费观看新闻直播。"),
     ("jilupian.html", "纪录片", "纪录片直播源",
-     "纪录片直播源免费 m3u 订阅 - Discovery BBC Earth CGTN纪录 | FreeTV",
-     "纪录片直播源免费订阅：Discovery Asia、BBC Earth、CGTN 纪录、History Hit、文旅纪录等纪录片频道直连实测可播，每日自动验活更新。",
-     "纪录片直播源,Discovery直播源,BBC Earth,CGTN纪录,免费直播源,m3u订阅",
-     "自然、历史、人文纪录片频道的直连直播源，适合喜欢 Discovery、BBC Earth 等纪录片的用户。",
-     "纪录片直播源是指 Discovery、BBC Earth、CGTN 纪录等纪录片频道的网络直播流地址，导入播放器即可免费观看自然、历史与人文纪录片。"),
+     "纪录片直播源免费 m3u 订阅 - CGTN纪录 CCTV-9 文旅纪录 | FreeTV",
+     "纪录片直播源免费订阅：CGTN 纪录、CCTV-9 纪录、文旅纪录等纪录片频道直连实测可播，每日自动验活更新。",
+     "纪录片直播源,CGTN纪录,CCTV-9直播源,文旅纪录,免费直播源,m3u订阅",
+     "自然、历史、人文纪录片频道的直连直播源，适合喜欢 CGTN 纪录、CCTV-9 等纪录片的用户。",
+     "纪录片直播源是指 CGTN 纪录、CCTV-9 纪录、文旅纪录等纪录片频道的网络直播流地址，导入播放器即可免费观看自然、历史与人文纪录片。"),
 ]
 
 for fname, group, h1, title, desc, kw, intro, definition in CATS:
@@ -287,7 +280,7 @@ for fname, group, h1, title, desc, kw, intro, definition in CATS:
                  '<p>港台台卡顿多半是本地网络到上游的线路问题，换一条高速线路通常就顺了。'
                  '下面这家可先 1 元试用，导入手机或电视测一下晚高峰（20:00–22:00）再决定买不买，<b>别一上来年付</b>：</p>'
                  '<p>· <a href="https://43.129.207.58:8000/register?aff=x7ZxZWKJ" rel="nofollow sponsored" target="_blank">魔戒机场</a>：只卖流量包、永不过期不清零，¥1 起购，适合偶尔看港台台的人。</p>'
-                 '<p>· <a href="https://b.azure.com/register?aff=5F5R98X6" rel="nofollow sponsored" target="_blank">八戒机场</a>：专线线路，¥12.9/月起，性价比高，同样可先 1 元试用。</p>'
+                 '<p>· <a href="https://bajie.la/register?aff=5F5R98X6" rel="nofollow sponsored" target="_blank">八戒机场</a>：专线线路，¥12.9/月起，性价比高，同样可先 1 元试用。</p>'
                  '<p>· <a href="https://aff01.zygbx.com/#/register?code=vJqkMPm3" rel="nofollow sponsored" target="_blank">大哥云</a>：2020 年老牌，¥19.8/月起，有国内直连备用入口，没梯子也能打开官网注册。</p>'
                  '<p><small>通过本站链接购买我会获得佣金，不影响你的价格。线路好坏因地区和运营商而异，试用不顺就换一家，别将就。</small></p></div>')
     faqs = [
@@ -298,6 +291,16 @@ for fname, group, h1, title, desc, kw, intro, definition in CATS:
     ] + COMMON_FAQ_TAIL
     page(fname, title, desc, kw, h1, lead, body, faqs,
          extra_ld=[itemlist_ld(f"FreeTV {h1}频道列表", alive_names)])
+
+# 电影台下线说明页（2026-12-11 外国台全剔后电影分类为空，旧链接不 404）
+page("dianying.html",
+     "电影直播源已下线 - 影视轮播请看影视直播间 | FreeTV",
+     "FreeTV 原电影台分类已下线：24 小时影视轮播请使用影视直播间订阅（虎牙+斗鱼），正规电视频道请用直连版订阅。",
+     "电影直播源,影视直播间,免费直播源,m3u订阅",
+     "电影台已下线",
+     "<p>FreeTV 原「电影台」分类已下线，不再提供境外电影频道直播源。</p><p><b>想看 24 小时影视轮播</b>：请使用<a href=\"yingshi.html\">影视直播间</a>订阅（虎牙+斗鱼放映房，每 3 小时更新）。<b>想看正规电视频道</b>：请用直连版订阅 <code>https://freetv.us.ci/live.m3u</code>，含央视卫视、港澳台、新闻与纪录片。</p>",
+     "<h2>去哪看影视</h2><div class=\"card\"><p>影视直播间订阅地址：<code>https://freetv.us.ci/yingshi.m3u</code>，TiviMate、VLC、PotPlayer、APTV、酷9 均可导入，按「虎牙影视」「斗鱼影视」分组选间观看。</p></div>",
+     [("电影台为什么下线了？", "FreeTV 台单范围收敛为国内与港澳台、新加坡、马来西亚频道，原电影分类均为境外频道，已于 2026-12-11 全部下线。影视轮播需求由影视直播间承接。")] + COMMON_FAQ_TAIL)
 
 # 影视直播间页
 ys_lead = ("<p>影视直播间是指虎牙、斗鱼平台上 24 小时轮播电影、电视剧与动漫的直播房间合集，以 m3u 订阅形式导入播放器即可观看。</p>"
@@ -314,7 +317,7 @@ ys_body = f"""
 <li><b>导入播放器</b>：在播放器添加播放列表处粘贴地址保存。</li>
 <li><b>选间观看</b>：按「虎牙影视」「斗鱼影视」分组选房间；某间黑屏多为临时下播，换一间即可。</li>
 </ol>
-<p>想看正规电视频道（央视卫视、港澳台、新闻、电影、纪录片），请用直连版订阅 <code>https://freetv.us.ci/live.m3u</code>，见<a href="index.html">FreeTV 首页</a>。</p>
+<p>想看正规电视频道（央视卫视、港澳台、新闻、纪录片），请用直连版订阅 <code>https://freetv.us.ci/live.m3u</code>，见<a href="index.html">FreeTV 首页</a>。</p>
 </div>
 """
 ys_faqs = [
@@ -442,7 +445,7 @@ pc_body = """
 <h2>卡顿与打不开排查</h2>
 <div class="card">
 <p>先换同组其他台：其他台正常，说明是单台源站问题，等每日更新自动下线或换台看即可；所有台都卡，多半是网络晚高峰拥堵，先暂停下载任务、尽量用有线连接。</p>
-<p>港台台晚高峰转圈时，可以试试高速线路（先 1 元试用测晚高峰再买，别直接年付）：<a href="https://43.129.207.58:8000/register?aff=x7ZxZWKJ" rel="nofollow sponsored" target="_blank">魔戒机场 · 流量包永不过期 ¥1 起</a> · <a href="https://b.azure.com/register?aff=5F5R98X6" rel="nofollow sponsored" target="_blank">八戒机场 · 专线 ¥12.9/月起</a> · <a href="https://aff01.zygbx.com/#/register?code=vJqkMPm3" rel="nofollow sponsored" target="_blank">大哥云 · 2020 老牌 ¥19.8/月起</a>。通过本站链接购买本站会获得佣金，不影响你的价格。</p>
+<p>港台台晚高峰转圈时，可以试试高速线路（先 1 元试用测晚高峰再买，别直接年付）：<a href="https://43.129.207.58:8000/register?aff=x7ZxZWKJ" rel="nofollow sponsored" target="_blank">魔戒机场 · 流量包永不过期 ¥1 起</a> · <a href="https://bajie.la/register?aff=5F5R98X6" rel="nofollow sponsored" target="_blank">八戒机场 · 专线 ¥12.9/月起</a> · <a href="https://aff01.zygbx.com/#/register?code=vJqkMPm3" rel="nofollow sponsored" target="_blank">大哥云 · 2020 老牌 ¥19.8/月起</a>。通过本站链接购买本站会获得佣金，不影响你的价格。</p>
 <p>台打不开、播放器报错时，先重新打开一次订阅地址同步最新台单；仍不行可带台名和播放器名到交流群报故障。</p>
 </div>
 """
@@ -576,7 +579,7 @@ llms = f"""# FreeTV 免费直播源
 ## 站点结构
 
 - 首页（全部订阅与频道列表）：https://freetv.us.ci/
-- 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、电影 https://freetv.us.ci/dianying.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
+- 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
 - 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、电脑看直播 https://freetv.us.ci/pc.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
 - 常见问题汇总：https://freetv.us.ci/faq.html
 - 工具页：订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
@@ -774,7 +777,6 @@ PAGES = [
     ("cctv-weishi.html", "0.9", "daily"),
     ("gangao-tai.html", "0.9", "daily"),
     ("xinwen.html", "0.9", "daily"),
-    ("dianying.html", "0.9", "daily"),
     ("jilupian.html", "0.9", "daily"),
     ("yingshi.html", "0.9", "daily"),
     ("p2p.html", "0.9", "weekly"),

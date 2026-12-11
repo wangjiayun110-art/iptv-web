@@ -12,7 +12,7 @@
 ## 站点结构
 
 - 首页（全部订阅与频道列表）：https://freetv.us.ci/
-- 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、电影 https://freetv.us.ci/dianying.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
+- 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
 - 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、电脑看直播 https://freetv.us.ci/pc.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
 - 常见问题汇总：https://freetv.us.ci/faq.html
 - 工具页：订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
@@ -26,7 +26,7 @@
 
 ## 更新机制
 
-- 直连版：每日自动检测更新，逐台验活，失效频道自动下线、新源自动加入。最近更新：2026-12-11 07:04。
+- 直连版：每日自动检测更新，逐台验活，失效频道自动下线、新源自动加入。最近更新：2026-12-11 08:16。
 - 影视直播间：每 3 小时自动同步验活，存活数异常时保留旧台单。
 - P2P 版：定期更新。订阅地址长期不变，用户刷新订阅即可同步。
 
@@ -59,7 +59,7 @@ FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法�
 
 **FreeTV 台单多久更新一次？**
 
-FreeTV 直连版台单每日自动检测更新：逐台验活，失效频道自动下线、新源自动加入；影视直播间每 3 小时自动同步验活；P2P 版定期更新。订阅地址不变，用户在播放器中刷新订阅即可拿到最新台单。最近一次更新时间为 2026-12-11 07:04。
+FreeTV 直连版台单每日自动检测更新：逐台验活，失效频道自动下线、新源自动加入；影视直播间每 3 小时自动同步验活；P2P 版定期更新。订阅地址不变，用户在播放器中刷新订阅即可拿到最新台单。最近一次更新时间为 2026-12-11 08:16。
 
 **为什么有些台播不出来？**
 
