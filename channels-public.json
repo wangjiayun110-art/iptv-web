@@ -95,15 +95,13 @@
  },
  {
   "name": "翡翠台",
-  "url": "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "url": "https://cdn3.indevs.in/stream/tvb/fct/",
   "group": "港澳台",
   "logo": "翡翠台.png",
   "sources": [
-   "https://cdn3.indevs.in/stream/tvb/fct/",
-   "http://r.jdshipin.com/62WM7",
-   "https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8",
-   "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8"
+   "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
+   "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -144,13 +142,12 @@
  },
  {
   "name": "中天新闻",
-  "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
+  "url": "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
   "group": "港澳台",
   "logo": "中天新闻.png",
   "sources": [
-   "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
-   "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8",
-   "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+   "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+   "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
   ]
  },
  {
@@ -259,10 +256,15 @@
   "logo": "凤凰资讯.png"
  },
  {
-  "name": "浙江卫视4K",
-  "url": "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+  "name": "浙江卫视",
+  "url": "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
   "group": "央视卫视",
-  "logo": "浙江卫视.png"
+  "logo": "浙江卫视.png",
+  "sources": [
+   "https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
+   "http://124.228.160.3:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8"
+  ]
  },
  {
   "group": "央视卫视",
