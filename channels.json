@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12 03:35",
+ "updated": "2026-12-12 03:42",
  "total": 115,
- "alive": 112,
+ "alive": 114,
  "channels": [
   {
    "group": "央视卫视",
@@ -152,7 +152,6 @@
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
     "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ]
@@ -963,7 +962,6 @@
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
    ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
    ]
   },
@@ -1066,12 +1064,9 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/typd/",
-    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
+    "https://cdn3.indevs.in/stream/live/typd/"
    ]
   },
   {
@@ -1358,10 +1353,12 @@
    "name": "烟台新闻综合",
    "url": "http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8",
    "logo": "https://img.freetv.us.ci/%E7%83%9F%E5%8F%B0%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
@@ -1488,10 +1485,12 @@
    "name": "陕西西部电影",
    "url": "http://gxlive.snrtv.com/sx8-SD.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://gxlive.snrtv.com/sx8-SD.m3u8"
+   ]
   },
   {
    "group": "电影",
