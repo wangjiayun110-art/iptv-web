@@ -96,7 +96,7 @@ input[type=file]{color:var(--muted);font-size:.85rem}
 </div>
 </div>
 
-<footer>FreeTV 免费直播源 · <a href="./">首页</a> · 本工具在浏览器本地运行，台单内容不会上传<br>本站总访问量 <span id="busuanzi_value_site_pv">—</span> 次 · 访客数 <span id="busuanzi_value_site_uv">—</span> 人</footer>
+<footer>FreeTV 免费直播源 · <a href="./">首页</a> · 本工具在浏览器本地运行，台单内容不会上传<br>本站总访问量 <span id="ftv-site-pv">—</span> 次 · 访客数 <span id="ftv-site-uv">—</span> 人</footer>
 </div>
 
 <script>
@@ -193,7 +193,7 @@ function copyOut(btn){
   navigator.clipboard.writeText(out).then(()=>{ btn.textContent='已复制 ✓'; setTimeout(()=>btn.textContent='复制结果',1500); });
 }
 </script>
-<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script src="stats.js" defer></script>
 <div style="max-width:1080px;margin:30px auto 0;padding:0 16px 40px;font-size:.9rem;line-height:2.2"><a href="index.html">FreeTV 首页</a> · <a href="cctv-weishi.html">央视卫视</a> · <a href="gangao-tai.html">港澳台</a> · <a href="tvbox.html">TVBox 接口教程</a> · <a href="aptv.html">APTV 添加订阅</a> · <a href="ku9-p2p.html">酷9 导入 P2P</a></div>
 </body>
 </html>

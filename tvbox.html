@@ -107,7 +107,8 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 </div>
 <p style="text-align:center;margin-top:18px">📣 <a href="https://t.me/freetv_us_ci" target="_blank" rel="noopener">电报频道（更新通知）</a> ｜ 💬 <a href="https://t.me/freetv_chat" target="_blank" rel="noopener">交流群（报故障）</a></p>
 
-<footer>FreeTV 免费直播源 · <a href="https://freetv.us.ci/">返回首页</a></footer>
+<footer>FreeTV 免费直播源 · <a href="https://freetv.us.ci/">返回首页</a><p id="ftv-stats-line">本站总访问量 <span id="ftv-site-pv">—</span> 次 · 访客数 <span id="ftv-site-uv">—</span> 人</p>
+</footer>
 </div>
 <script>
 function copyUrl(){var i=document.getElementById('apiUrl');i.select();i.setSelectionRange(0,9999);try{navigator.clipboard.writeText(i.value);}catch(e){document.execCommand('copy');}var b=event.target;b.textContent='已复制';setTimeout(function(){b.textContent='复制接口';},1500);}
@@ -116,5 +117,6 @@ function copyUrl(){var i=document.getElementById('apiUrl');i.select();i.setSelec
 <h2>相关页面</h2>
 <div class="card"><p style="line-height:2.2"><a href="index.html">FreeTV 首页</a> · <a href="cctv-weishi.html">央视卫视</a> · <a href="gangao-tai.html">港澳台</a> · <a href="xinwen.html">新闻台</a> · <a href="dianying.html">电影台</a> · <a href="jilupian.html">纪录片</a> · <a href="yingshi.html">影视直播间</a> · <a href="p2p.html">P2P 直播源</a> · <a href="aptv.html">APTV 添加订阅</a> · <a href="ku9-p2p.html">酷9 导入 P2P</a> · <a href="faq.html">常见问题 FAQ</a> · <a href="generator.html">订阅生成器</a> · <a href="checker.html">直播源检测</a></p></div>
 </div>
+<script src="stats.js" defer></script>
 </body>
 </html>
