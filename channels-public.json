@@ -812,5 +812,23 @@
   "name": "哈尔滨影视频道",
   "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
   "logo": "哈尔滨影视频道.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "金鹰卡通",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8",
+  "logo": "金鹰卡通.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "卡酷少儿",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8",
+  "logo": "卡酷少儿.png"
+ },
+ {
+  "group": "央视卫视",
+  "name": "嘉佳卡通",
+  "url": "http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "logo": "嘉佳卡通.png"
  }
 ]
