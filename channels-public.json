@@ -138,7 +138,10 @@
   "name": "三立新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8",
   "group": "港澳台",
-  "logo": "iNews互动新闻台.svg"
+  "logo": "iNews互动新闻台.svg",
+  "sources": [
+   "https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8"
+  ]
  },
  {
   "name": "中天新闻",
@@ -300,28 +303,19 @@
   "group": "央视卫视",
   "name": "CCTV-2 财经",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
-  "logo": "CCTV-2财经.png",
-  "sources": [
-   "http://8.137.121.66:20241/631780532"
-  ]
+  "logo": "CCTV-2财经.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-3 综艺",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
-  "logo": "CCTV-3综艺.png",
-  "sources": [
-   "http://8.137.121.66:20241/624878271"
-  ]
+  "logo": "CCTV-3综艺.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-4 中文国际",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
-  "logo": "CCTV-4中文国际.png",
-  "sources": [
-   "http://8.137.121.66:20241/631780421"
-  ]
+  "logo": "CCTV-4中文国际.png"
  },
  {
   "group": "央视卫视",
@@ -333,10 +327,7 @@
   "group": "央视卫视",
   "name": "CCTV-6 电影",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
-  "logo": "CCTV-6电影.png",
-  "sources": [
-   "http://8.137.121.66:20241/624878396"
-  ]
+  "logo": "CCTV-6电影.png"
  },
  {
   "group": "央视卫视",
@@ -348,46 +339,31 @@
   "group": "央视卫视",
   "name": "CCTV-8 电视剧",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-  "logo": "CCTV-8电视剧.png",
-  "sources": [
-   "http://8.137.121.66:20241/624878356"
-  ]
+  "logo": "CCTV-8电视剧.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-10 科教",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
-  "logo": "CCTV-10科教.png",
-  "sources": [
-   "http://8.137.121.66:20241/624878405"
-  ]
+  "logo": "CCTV-10科教.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-11 戏曲",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-  "logo": "CCTV-11戏曲.png",
-  "sources": [
-   "http://8.137.121.66:20241/667987558"
-  ]
+  "logo": "CCTV-11戏曲.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-13 新闻",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
-  "logo": "CCTV-13新闻.png",
-  "sources": [
-   "http://8.137.121.66:20241/608807423"
-  ]
+  "logo": "CCTV-13新闻.png"
  },
  {
   "group": "央视卫视",
   "name": "CCTV-14 少儿",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
-  "logo": "CCTV-14少儿.png",
-  "sources": [
-   "http://8.137.121.66:20241/624878440"
-  ]
+  "logo": "CCTV-14少儿.png"
  },
  {
   "group": "央视卫视",
@@ -410,8 +386,7 @@
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
   "logo": "CCTV-17农业农村.png",
   "sources": [
-   "http://183.129.255.66:8480/hls/18/index.m3u8",
-   "http://8.137.121.66:20241/673168256"
+   "http://183.129.255.66:8480/hls/18/index.m3u8"
   ]
  },
  {

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13 07:02",
- "total": 121,
- "alive": 120,
+ "updated": "2026-12-12 03:42",
+ "total": 115,
+ "alive": 114,
  "channels": [
   {
    "group": "央视卫视",
@@ -152,7 +152,6 @@
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
     "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ]
@@ -273,8 +272,12 @@
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/iNews%E4%BA%92%E5%8A%A8%E6%96%B0%E9%97%BB%E5%8F%B0.svg",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8"
+   ],
+   "alive_sources": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8"
+   ],
    "alive_urls": [
     "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8"
    ]
@@ -289,9 +292,12 @@
     "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+   ],
    "alive_urls": [
-    "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8"
+    "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
    ]
   },
   {
@@ -587,16 +593,11 @@
    "name": "CCTV-2 财经",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-2%E8%B4%A2%E7%BB%8F.png",
-   "sources": [
-    "http://8.137.121.66:20241/631780532"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/631780532"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
-    "http://8.137.121.66:20241/631780532"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8"
    ]
   },
   {
@@ -604,16 +605,11 @@
    "name": "CCTV-3 综艺",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-3%E7%BB%BC%E8%89%BA.png",
-   "sources": [
-    "http://8.137.121.66:20241/624878271"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/624878271"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
-    "http://8.137.121.66:20241/624878271"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
    ]
   },
   {
@@ -621,16 +617,11 @@
    "name": "CCTV-4 中文国际",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",
-   "sources": [
-    "http://8.137.121.66:20241/631780421"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/631780421"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
-    "http://8.137.121.66:20241/631780421"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
    ]
   },
   {
@@ -650,16 +641,11 @@
    "name": "CCTV-6 电影",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-6%E7%94%B5%E5%BD%B1.png",
-   "sources": [
-    "http://8.137.121.66:20241/624878396"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/624878396"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
-    "http://8.137.121.66:20241/624878396"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
    ]
   },
   {
@@ -679,16 +665,11 @@
    "name": "CCTV-8 电视剧",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",
-   "sources": [
-    "http://8.137.121.66:20241/624878356"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/624878356"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-    "http://8.137.121.66:20241/624878356"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8"
    ]
   },
   {
@@ -696,16 +677,11 @@
    "name": "CCTV-10 科教",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-10%E7%A7%91%E6%95%99.png",
-   "sources": [
-    "http://8.137.121.66:20241/624878405"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/624878405"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
-    "http://8.137.121.66:20241/624878405"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8"
    ]
   },
   {
@@ -713,16 +689,11 @@
    "name": "CCTV-11 戏曲",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png",
-   "sources": [
-    "http://8.137.121.66:20241/667987558"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/667987558"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-    "http://8.137.121.66:20241/667987558"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
    ]
   },
   {
@@ -730,16 +701,11 @@
    "name": "CCTV-13 新闻",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-13%E6%96%B0%E9%97%BB.png",
-   "sources": [
-    "http://8.137.121.66:20241/608807423"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/608807423"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
-    "http://8.137.121.66:20241/608807423"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8"
    ]
   },
   {
@@ -747,16 +713,11 @@
    "name": "CCTV-14 少儿",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-14%E5%B0%91%E5%84%BF.png",
-   "sources": [
-    "http://8.137.121.66:20241/624878440"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://8.137.121.66:20241/624878440"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
-    "http://8.137.121.66:20241/624878440"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8"
    ]
   },
   {
@@ -794,18 +755,15 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-17%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png",
    "sources": [
-    "http://183.129.255.66:8480/hls/18/index.m3u8",
-    "http://8.137.121.66:20241/673168256"
+    "http://183.129.255.66:8480/hls/18/index.m3u8"
    ],
    "alive": true,
    "alive_sources": [
-    "http://183.129.255.66:8480/hls/18/index.m3u8",
-    "http://8.137.121.66:20241/673168256"
+    "http://183.129.255.66:8480/hls/18/index.m3u8"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8",
-    "http://183.129.255.66:8480/hls/18/index.m3u8",
-    "http://8.137.121.66:20241/673168256"
+    "http://183.129.255.66:8480/hls/18/index.m3u8"
    ]
   },
   {
@@ -1004,9 +962,11 @@
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
+   ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv"
    ]
   },
   {
@@ -1108,12 +1068,9 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/typd/",
-    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
+    "https://cdn3.indevs.in/stream/live/typd/"
    ]
   },
   {
@@ -1125,9 +1082,12 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
+   ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/ccm/"
+    "https://cdn3.indevs.in/stream/live/ccm/",
+    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ]
   },
   {
@@ -1289,16 +1249,11 @@
    "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
    "group": "央视卫视",
    "logo": "https://img.freetv.us.ci/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",
-   "sources": [
-    "http://113.195.172.192:1808/hls/207/index.m3u8"
-   ],
    "alive": true,
-   "alive_sources": [
-    "http://113.195.172.192:1808/hls/207/index.m3u8"
-   ],
+   "sources": [],
+   "alive_sources": [],
    "alive_urls": [
-    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-    "http://113.195.172.192:1808/hls/207/index.m3u8"
+    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
    ]
   },
   {
@@ -1371,83 +1326,6 @@
    "alive_sources": [],
    "alive_urls": [
     "http://116.237.170.51:7788/608917627"
-   ]
-  },
-  {
-   "group": "央视卫视",
-   "name": "云南卫视",
-   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8",
-   "logo": "https://img.freetv.us.ci/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8"
-   ]
-  },
-  {
-   "group": "央视卫视",
-   "name": "兵团卫视",
-   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8",
-   "logo": "https://img.freetv.us.ci/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8"
-   ]
-  },
-  {
-   "group": "央视卫视",
-   "name": "厦门卫视",
-   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8",
-   "logo": "https://img.freetv.us.ci/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8"
-   ]
-  },
-  {
-   "group": "央视卫视",
-   "name": "广西卫视",
-   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8",
-   "logo": "https://img.freetv.us.ci/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8"
-   ]
-  },
-  {
-   "group": "央视卫视",
-   "name": "河北卫视",
-   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
-   "sources": [
-    "https://event.pull.hebtv.com/live/live101.m3u8"
-   ],
-   "logo": "https://img.freetv.us.ci/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
-   "alive_sources": [
-    "https://event.pull.hebtv.com/live/live101.m3u8"
-   ],
-   "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
-    "https://event.pull.hebtv.com/live/live101.m3u8"
-   ]
-  },
-  {
-   "group": "央视卫视",
-   "name": "西藏卫视",
-   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8",
-   "logo": "https://img.freetv.us.ci/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8"
    ]
   },
   {
@@ -1551,10 +1429,12 @@
    "name": "CHC动作电影",
    "url": "http://120.238.94.82:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0",
    "logo": "https://img.freetv.us.ci/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://120.238.94.82:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ]
   },
   {
    "group": "电影",
@@ -1587,12 +1467,10 @@
    "name": "靖天电影台",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
