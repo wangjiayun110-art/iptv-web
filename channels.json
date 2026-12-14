@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14 08:47",
+ "updated": "2026-12-15 07:03",
  "total": 126,
- "alive": 125,
+ "alive": 116,
  "channels": [
   {
    "group": "央视卫视",
@@ -148,12 +148,9 @@
    ],
    "alive": true,
    "alive_sources": [
-    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
-    "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476926.m3u8",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ]
   },
@@ -924,12 +921,10 @@
    "name": "重庆卫视",
    "url": "http://175.24.134.198:1234/738910914",
    "logo": "https://img.freetv.us.ci/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://175.24.134.198:1234/738910914"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1043,24 +1038,20 @@
    "name": "TVB千禧经典",
    "url": "https://cdn3.indevs.in/stream/live/tvbc/",
    "logo": "https://img.freetv.us.ci/TVB%E5%8D%83%E7%A6%A7%E7%BB%8F%E5%85%B8.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/tvbc/"
-   ]
+   "alive_urls": []
   },
   {
    "group": "港澳台",
    "name": "TVB华丽翡翠",
    "url": "https://cdn3.indevs.in/stream/live/hlt/",
    "logo": "https://img.freetv.us.ci/TVB%E5%8D%8E%E4%B8%BD%E7%BF%A1%E7%BF%A0.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/hlt/"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
@@ -1071,9 +1062,11 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
+   ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/typd/"
+    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ]
   },
   {
@@ -1084,62 +1077,49 @@
    "sources": [
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ],
-   "alive": true,
-   "alive_sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
-   ],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/ccm/",
-    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
-   ]
+   "alive": false,
+   "alive_sources": [],
+   "alive_urls": []
   },
   {
    "group": "港澳台",
    "name": "ASTRO AEC",
    "url": "https://cdn3.indevs.in/stream/live/aec/",
    "logo": "https://img.freetv.us.ci/ASTROAEC.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/aec/"
-   ]
+   "alive_urls": []
   },
   {
    "group": "港澳台",
    "name": "ASTRO AOD",
    "url": "https://cdn3.indevs.in/stream/live/aod/",
    "logo": "https://img.freetv.us.ci/ASTROAOD.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/aod/"
-   ]
+   "alive_urls": []
   },
   {
    "group": "港澳台",
    "name": "ASTRO IQIYI",
    "url": "https://cdn3.indevs.in/stream/live/iqiyi/",
    "logo": "https://img.freetv.us.ci/ASTROIQIYI.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/iqiyi/"
-   ]
+   "alive_urls": []
   },
   {
    "group": "港澳台",
    "name": "ASTRO欢喜",
    "url": "https://cdn3.indevs.in/stream/live/hxt/",
    "logo": "https://img.freetv.us.ci/ASTRO%E6%AC%A2%E5%96%9C.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/hxt/"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1256,12 +1236,9 @@
     "http://113.195.172.192:1808/hls/207/index.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://113.195.172.192:1808/hls/207/index.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
-    "http://113.195.172.192:1808/hls/207/index.m3u8"
+    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
    ]
   },
   {
@@ -1540,12 +1517,10 @@
    "name": "纬来电影台",
    "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
