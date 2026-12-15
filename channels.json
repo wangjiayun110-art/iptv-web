@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15 07:03",
+ "updated": "2026-12-16 07:02",
  "total": 126,
- "alive": 116,
+ "alive": 114,
  "channels": [
   {
    "group": "央视卫视",
@@ -544,36 +544,30 @@
    "name": "江苏卫视",
    "url": "http://113.98.11.46:3000/623899368",
    "logo": "https://img.freetv.us.ci/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://113.98.11.46:3000/623899368"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
    "name": "北京卫视",
    "url": "http://116.237.170.51:7788/630287636",
    "logo": "https://img.freetv.us.ci/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://116.237.170.51:7788/630287636"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
    "name": "广东卫视",
    "url": "http://116.237.170.51:7788/608831231",
    "logo": "https://img.freetv.us.ci/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://116.237.170.51:7788/608831231"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -793,13 +787,11 @@
    "alive": true,
    "alive_sources": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
-    "http://8.137.121.66:20241/609154353",
     "http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0"
    ],
    "alive_urls": [
     "http://175.24.134.198:1234/609154353",
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
-    "http://8.137.121.66:20241/609154353",
     "http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   },
@@ -885,12 +877,10 @@
    "name": "湖北卫视",
    "url": "http://116.237.170.51:7788/947472496",
    "logo": "https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://116.237.170.51:7788/947472496"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -943,12 +933,10 @@
    "name": "江西卫视",
    "url": "http://116.237.170.51:7788/783847495",
    "logo": "https://img.freetv.us.ci/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://116.237.170.51:7788/783847495"
-   ]
+   "alive_urls": []
   },
   {
    "group": "港澳台",
@@ -1038,20 +1026,24 @@
    "name": "TVB千禧经典",
    "url": "https://cdn3.indevs.in/stream/live/tvbc/",
    "logo": "https://img.freetv.us.ci/TVB%E5%8D%83%E7%A6%A7%E7%BB%8F%E5%85%B8.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://cdn3.indevs.in/stream/live/tvbc/"
+   ]
   },
   {
    "group": "港澳台",
    "name": "TVB华丽翡翠",
    "url": "https://cdn3.indevs.in/stream/live/hlt/",
    "logo": "https://img.freetv.us.ci/TVB%E5%8D%8E%E4%B8%BD%E7%BF%A1%E7%BF%A0.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://cdn3.indevs.in/stream/live/hlt/"
+   ]
   },
   {
    "group": "电影",
@@ -1062,11 +1054,9 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
+    "https://cdn3.indevs.in/stream/live/typd/"
    ]
   },
   {
@@ -1077,61 +1067,69 @@
    "sources": [
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ],
-   "alive": false,
+   "alive": true,
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://cdn3.indevs.in/stream/live/ccm/"
+   ]
   },
   {
    "group": "港澳台",
    "name": "ASTRO AEC",
    "url": "https://cdn3.indevs.in/stream/live/aec/",
    "logo": "https://img.freetv.us.ci/ASTROAEC.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://cdn3.indevs.in/stream/live/aec/"
+   ]
   },
   {
    "group": "港澳台",
    "name": "ASTRO AOD",
    "url": "https://cdn3.indevs.in/stream/live/aod/",
    "logo": "https://img.freetv.us.ci/ASTROAOD.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://cdn3.indevs.in/stream/live/aod/"
+   ]
   },
   {
    "group": "港澳台",
    "name": "ASTRO IQIYI",
    "url": "https://cdn3.indevs.in/stream/live/iqiyi/",
    "logo": "https://img.freetv.us.ci/ASTROIQIYI.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://cdn3.indevs.in/stream/live/iqiyi/"
+   ]
   },
   {
    "group": "港澳台",
    "name": "ASTRO欢喜",
    "url": "https://cdn3.indevs.in/stream/live/hxt/",
    "logo": "https://img.freetv.us.ci/ASTRO%E6%AC%A2%E5%96%9C.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://cdn3.indevs.in/stream/live/hxt/"
+   ]
   },
   {
    "group": "央视卫视",
    "name": "海南卫视",
    "url": "http://175.24.134.198:1234/947472502",
    "logo": "https://img.freetv.us.ci/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://175.24.134.198:1234/947472502"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1150,24 +1148,20 @@
    "name": "辽宁卫视",
    "url": "http://175.24.134.198:1234/630291707",
    "logo": "https://img.freetv.us.ci/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://175.24.134.198:1234/630291707"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
    "name": "吉林卫视",
    "url": "http://175.24.134.198:1234/947472500",
    "logo": "https://img.freetv.us.ci/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://175.24.134.198:1234/947472500"
-   ]
+   "alive_urls": []
   },
   {
    "name": "黑龙江卫视",
@@ -1246,24 +1240,20 @@
    "name": "宁夏卫视",
    "url": "http://175.24.134.198:1234/738910535",
    "logo": "https://img.freetv.us.ci/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://175.24.134.198:1234/738910535"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
    "name": "青海卫视",
    "url": "http://175.24.134.198:1234/947472506",
    "logo": "https://img.freetv.us.ci/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://175.24.134.198:1234/947472506"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1306,12 +1296,10 @@
    "name": "大湾区卫视",
    "url": "http://116.237.170.51:7788/608917627",
    "logo": "https://img.freetv.us.ci/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://116.237.170.51:7788/608917627"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1517,20 +1505,24 @@
    "name": "纬来电影台",
    "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8"
+   ]
   },
   {
    "group": "电影",
    "name": "靖天电影台",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
+   ]
   },
   {
    "group": "电影",
