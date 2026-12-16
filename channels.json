@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16 07:02",
+ "updated": "2026-12-17 07:03",
  "total": 126,
- "alive": 114,
+ "alive": 113,
  "channels": [
   {
    "group": "央视卫视",
@@ -151,6 +151,7 @@
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ],
    "alive_urls": [
+    "https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
    ]
   },
@@ -1054,9 +1055,12 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
+   ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/typd/"
+    "https://cdn3.indevs.in/stream/live/typd/",
+    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ]
   },
   {
@@ -1517,12 +1521,10 @@
    "name": "靖天电影台",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
