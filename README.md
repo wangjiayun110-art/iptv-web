@@ -14,7 +14,7 @@
 
 ### 1. FreeTV App（推荐，电视/手机通用）
 
-下载：https://freetv.us.ci/freetv-app.apk
+下载：https://img.freetv.us.ci/freetv/freetv-app.apk（备用：https://freetv.us.ci/freetv-app.apk）
 
 打开就能看央视卫视，遥控器 OK 选台、上下键换台，播不出的台自动跳下一台。
 

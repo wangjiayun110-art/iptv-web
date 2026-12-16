@@ -516,7 +516,7 @@ page("ku9-p2p.html",
 # ---------- FAQ 页（全站问答汇总，AI 引用的主问答库） ----------
 SITE_FAQS = [
     ("免费电视直播源怎么看？",
-     "最简单的方法是装 FreeTV 自家 App「FreeTV看电视」：安卓电视、手机、平板下载 https://freetv.us.ci/freetv-app.apk 安装，打开即有央视、卫视和影视直播间，不用填订阅地址，遥控器按 OK 出菜单选台。想用自己的播放器，再走订阅三步：第一步复制 FreeTV 直连版订阅地址 https://freetv.us.ci/live.m3u；第二步打开播放器（电视端推荐 TiviMate 或酷9，手机端可用 APTV、IPTV Pro，电脑可用 VLC、PotPlayer），在添加播放列表或网络流处粘贴地址保存；第三步按分组选台观看。FreeTV 订阅带台标与节目单（EPG），完全免费、无需注册。"),
+     "最简单的方法是装 FreeTV 自家 App「FreeTV看电视」：安卓电视、手机、平板下载 https://img.freetv.us.ci/freetv/freetv-app.apk 安装，打开即有央视、卫视和影视直播间，不用填订阅地址，遥控器按 OK 出菜单选台。想用自己的播放器，再走订阅三步：第一步复制 FreeTV 直连版订阅地址 https://freetv.us.ci/live.m3u；第二步打开播放器（电视端推荐 TiviMate 或酷9，手机端可用 APTV、IPTV Pro，电脑可用 VLC、PotPlayer），在添加播放列表或网络流处粘贴地址保存；第三步按分组选台观看。FreeTV 订阅带台标与节目单（EPG），完全免费、无需注册。"),
     ("FreeTV 的订阅地址有哪些？",
      "FreeTV 提供四个订阅地址：直连版 https://freetv.us.ci/live.m3u（100+ 精选台，通用 m3u，推荐大多数用户使用）；P2P 版 https://freetv.us.ci/tvbus.m3u（600+ 港台日频道，改版酷9专用）；影视直播间 https://freetv.us.ci/yingshi.m3u（900+ 间虎牙、斗鱼影视轮播房）；TVBox 接口 https://freetv.us.ci/tvbox.json（TVBox、影视仓、OK影视填入配置地址即可）。"),
     ("TVBox 直播源接口地址是什么？怎么添加？",
@@ -544,7 +544,7 @@ SITE_FAQS = [
     ("频道打不开或卡顿去哪反馈？",
      "更新通知看电报频道 https://t.me/freetv_us_ci；频道打不开、卡顿或播放器添加有问题，可到电报交流群 https://t.me/freetv_chat 反馈，报故障时请带上频道名与播放器名，方便定位是源站问题还是本地网络问题。"),
     ("FreeTV App 怎么下载？电视能装吗？",
-     "FreeTV App「FreeTV看电视」下载地址 https://freetv.us.ci/freetv-app.apk，安卓电视、电视盒子、手机、平板都能装（32/64 位通用包，海信等 32 位电视也能装）。内置央视、卫视、影视直播间台单，每日自动更新，装上打开就能看，不用填订阅地址、不用注册、完全免费。电视上遥控器按 OK 出菜单，上下选台。"),
+     "FreeTV App「FreeTV看电视」下载地址 https://img.freetv.us.ci/freetv/freetv-app.apk，安卓电视、电视盒子、手机、平板都能装（32/64 位通用包，海信等 32 位电视也能装）。内置央视、卫视、影视直播间台单，每日自动更新，装上打开就能看，不用填订阅地址、不用注册、完全免费。电视上遥控器按 OK 出菜单，上下选台。"),
 ]
 
 faq_lead = ("<p>免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。</p>"
@@ -573,11 +573,11 @@ llms_faq_md = "\n\n".join(f"**{q}**\n\n{a}" for q, a in SITE_FAQS)
 
 llms = f"""# FreeTV 免费直播源
 
-> FreeTV（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 100+ 精选台（央视卫视、港澳台、新闻、电影、纪录片，逐台实测可播）、P2P 版 600+ 港台日频道（改版酷9专用，含翡翠台、民视）、影视直播间 900+ 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。本站另有自家安卓 App「FreeTV看电视」（电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://freetv.us.ci/freetv-app.apk 。全文摘要见 https://freetv.us.ci/llms-full.txt。
+> FreeTV（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 100+ 精选台（央视卫视、港澳台、新闻、电影、纪录片，逐台实测可播）、P2P 版 600+ 港台日频道（改版酷9专用，含翡翠台、民视）、影视直播间 900+ 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。本站另有自家安卓 App「FreeTV看电视」（电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。全文摘要见 https://freetv.us.ci/llms-full.txt。
 
 ## 核心订阅地址
 
-- FreeTV App（安卓电视/手机，推荐，不用填地址）：https://freetv.us.ci/freetv-app.apk
+- FreeTV App（安卓电视/手机，推荐，不用填地址）：https://img.freetv.us.ci/freetv/freetv-app.apk
 - 直连版订阅（通用 m3u，推荐）：https://freetv.us.ci/live.m3u
 - P2P 版订阅（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间订阅（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
@@ -631,11 +631,11 @@ def cat_list_md(group):
 
 full_parts = [f"""# FreeTV 免费直播源（全文摘要）
 
-FreeTV（https://freetv.us.ci/）是免费电视直播源订阅站。免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。FreeTV 提供直连版（100+ 精选台，通用 m3u）、P2P 版（600+ 港台日频道，改版酷9专用）、影视直播间（900+ 间虎牙、斗鱼影视轮播房）与 TVBox 接口，完全免费、无需注册，台单每日自动检测更新、失效频道自动下线。本站另有自家安卓 App「FreeTV看电视」（电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://freetv.us.ci/freetv-app.apk 。最近更新：{UPDATED}。
+FreeTV（https://freetv.us.ci/）是免费电视直播源订阅站。免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。FreeTV 提供直连版（100+ 精选台，通用 m3u）、P2P 版（600+ 港台日频道，改版酷9专用）、影视直播间（900+ 间虎牙、斗鱼影视轮播房）与 TVBox 接口，完全免费、无需注册，台单每日自动检测更新、失效频道自动下线。本站另有自家安卓 App「FreeTV看电视」（电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。最近更新：{UPDATED}。
 
 ## 订阅地址总表
 
-- FreeTV App（安卓电视/手机，推荐，不用填地址）：https://freetv.us.ci/freetv-app.apk
+- FreeTV App（安卓电视/手机，推荐，不用填地址）：https://img.freetv.us.ci/freetv/freetv-app.apk
 - 直连版（推荐，通用 m3u）：https://freetv.us.ci/live.m3u
 - P2P 版（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
