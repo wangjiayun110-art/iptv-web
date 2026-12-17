@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 07:03",
+ "updated": "2026-12-18 07:02",
  "total": 126,
  "alive": 113,
  "channels": [
@@ -160,12 +160,10 @@
    "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/TVBEntertainment.svg",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "name": "TVB星河",
@@ -1072,9 +1070,12 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
+   ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/ccm/"
+    "https://cdn3.indevs.in/stream/live/ccm/",
+    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ]
   },
   {
@@ -1521,10 +1522,12 @@
    "name": "靖天电影台",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
+   ]
   },
   {
    "group": "电影",
