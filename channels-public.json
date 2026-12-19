@@ -790,13 +790,19 @@
   "group": "电影",
   "name": "纬来电影台",
   "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
-  "logo": "纬来电影台.png"
+  "logo": "纬来电影台.png",
+  "sources": [
+   "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+  ]
  },
  {
   "group": "电影",
   "name": "靖天电影台",
   "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
-  "logo": "靖天电影台.png"
+  "logo": "靖天电影台.png",
+  "sources": [
+   "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+  ]
  },
  {
   "group": "电影",

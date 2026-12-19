@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-19 07:02",
  "total": 126,
- "alive": 113,
+ "alive": 114,
  "channels": [
   {
    "group": "央视卫视",
@@ -1517,10 +1517,16 @@
    "name": "纬来电影台",
    "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": false,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "sources": [
+    "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ],
+   "alive_sources": [
+    "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ],
+   "alive_urls": [
+    "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ]
   },
   {
    "group": "电影",
@@ -1528,10 +1534,15 @@
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ],
+   "alive_sources": [
+    "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
+    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
+    "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ]
   },
   {
