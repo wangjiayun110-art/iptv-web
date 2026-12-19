@@ -18,7 +18,17 @@
 
 打开就能看央视卫视，遥控器 OK 选台、上下键换台，播不出的台自动跳下一台。
 
-### 2. 订阅地址（m3u）
+### 2. 视界通 App（央视卫视港澳台，电视/手机通用）
+
+![视界通下载](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.downloads&label=%E8%A7%86%E7%95%8C%E9%80%9A%E4%B8%8B%E8%BD%BD&color=7c5cd6) ![视界通使用设备](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.installs&label=%E4%BD%BF%E7%94%A8%E8%AE%BE%E5%A4%87&color=35a853)
+
+**主入口（GitHub Release）：https://github.com/wangjiayun110-art/iptv-web/releases/tag/shijietong-v1.0.6**
+
+直接下载：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
+
+央视、卫视、港澳台全收录，按源套分类分栏（直链 / tvbus / vstc 共 13 个源栏），同一个台多套源自动竞速、卡顿自动切轨。打开即看，台单云端更新，新版本自动推送。32/64 位通用，海信电视可装。完全免费，收费的都是盗版。
+
+### 3. 订阅地址（m3u）
 
 ```
 https://freetv.us.ci/live.m3u
@@ -26,7 +36,7 @@ https://freetv.us.ci/live.m3u
 
 支持 TiviMate、VLC、PotPlayer、酷9 等播放器，带台标与节目单。
 
-### 3. TVBox 接口
+### 4. TVBox 接口
 
 ```
 https://freetv.us.ci/tvbox.json
