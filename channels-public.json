@@ -414,7 +414,10 @@
   "group": "央视卫视",
   "name": "重温经典",
   "url": "http://8.138.7.223/tv/cwjd.php",
-  "logo": "重温经典.png"
+  "logo": "重温经典.png",
+  "sources": [
+   "http://198.204.228.26/live/cwjd.m3u8"
+  ]
  },
  {
   "group": "央视卫视",

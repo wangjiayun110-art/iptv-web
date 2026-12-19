@@ -129,6 +129,8 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="https://img.freetv.us.ci/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png" group-title="央视卫视",重温经典
 http://8.138.7.223/tv/cwjd.php
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" tvg-logo="https://img.freetv.us.ci/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png" group-title="央视卫视",重温经典
+http://198.204.228.26/live/cwjd.m3u8
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://img.freetv.us.ci/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="央视卫视",金鹰卡通
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://img.freetv.us.ci/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",陕西卫视

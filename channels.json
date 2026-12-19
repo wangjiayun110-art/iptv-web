@@ -802,10 +802,15 @@
    "url": "http://8.138.7.223/tv/cwjd.php",
    "logo": "https://img.freetv.us.ci/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "http://198.204.228.26/live/cwjd.m3u8"
+   ],
+   "alive_sources": [
+    "http://198.204.228.26/live/cwjd.m3u8"
+   ],
    "alive_urls": [
-    "http://8.138.7.223/tv/cwjd.php"
+    "http://8.138.7.223/tv/cwjd.php",
+    "http://198.204.228.26/live/cwjd.m3u8"
    ]
   },
   {
