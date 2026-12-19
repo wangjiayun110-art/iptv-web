@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 07:02",
+ "updated": "2026-12-20 07:03",
  "total": 126,
  "alive": 114,
  "channels": [
@@ -801,10 +801,10 @@
    "name": "重温经典",
    "url": "http://8.138.7.223/tv/cwjd.php",
    "logo": "https://img.freetv.us.ci/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png",
-   "alive": true,
    "sources": [
     "http://198.204.228.26/live/cwjd.m3u8"
    ],
+   "alive": true,
    "alive_sources": [
     "http://198.204.228.26/live/cwjd.m3u8"
    ],
@@ -1077,12 +1077,9 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/ccm/",
-    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
+    "https://cdn3.indevs.in/stream/live/ccm/"
    ]
   },
   {
@@ -1517,14 +1514,15 @@
    "name": "纬来电影台",
    "url": "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E7%BA%AC%E6%9D%A5%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": true,
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
+   "alive": true,
    "alive_sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
    "alive_urls": [
+    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
     "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ]
   },
@@ -1533,15 +1531,14 @@
    "name": "靖天电影台",
    "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%9D%96%E5%A4%A9%E7%94%B5%E5%BD%B1%E5%8F%B0.png",
-   "alive": true,
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
+   "alive": true,
    "alive_sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8",
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ]
   },
