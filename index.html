@@ -130,6 +130,14 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <p style="margin:.4em 0"><small>安装：下载后打开 APK 安装即可（电视可用 U 盘或文件管理器安装）；首次打开同意协议后自动加载台单。</small></p>
 <p style="margin:.4em 0"><small>本软件完全免费，收费的都是盗版，请认准官网 freetv.us.ci</small></p>
 </div>
+<div class="card" style="text-align:center;border:2px solid #7c5cd6">
+<p style="font-size:1.15em;margin:.2em 0"><b>📱 视界通 App v1.0.6 下载</b> <span class="tag">电视/手机双端</span> <span class="tag">新版</span></p>
+<p style="margin:.4em 0">央视、卫视、港澳台全收录，按源套分类分栏（直链 / tvbus / vstc 共 13 个源栏、956 行），同一个台多套源自动竞速、卡顿自动切轨。打开即看，台单云端更新，新版本自动推送。</p>
+<p style="margin:.6em 0"><a id="sjtDownload" href="https://img.freetv.us.ci/gangtaitong/gangtaitong.apk" download style="display:inline-block;background:#7c5cd6;color:#fff;padding:.6em 1.4em;border-radius:8px;text-decoration:none;font-weight:bold">⬇ 下载 视界通 App（安卓）</a></p>
+<p style="margin:.4em 0"><small id="sjtCount">下载与使用计数加载中…</small></p>
+<p style="margin:.4em 0"><small>安装：下载后打开 APK 安装即可（电视可用 U 盘或文件管理器安装，32/64 位通用）；首次打开同意协议后自动加载台单。老用户覆盖安装即可升级。</small></p>
+<p style="margin:.4em 0"><small>本软件完全免费，收费的都是盗版，请认准官网 freetv.us.ci</small></p>
+</div>
 <div class="card" style="text-align:center;border:2px solid #2aabee">
 <p style="font-size:1.15em;margin:.2em 0"><b>台打不开、卡顿、不会导入？进交流群问</b></p>
 <p style="margin:.4em 0">群里有答疑机器人秒回，报故障带上<b>台名+播放器名</b>即可；频道每日发台单更新通知，新台上线第一时间知道。</p>
@@ -220,6 +228,14 @@ fetch('yingshi.json').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(d=>{
   document.getElementById('yingshiCount').textContent = '虎牙+斗鱼放映房共 ' + d.total + ' 间';
   document.getElementById('yingshiUpdated').textContent = '最近更新：' + d.updated + '（北京时间）· 每 3 小时自动刷新';
 }).catch(()=>{ document.getElementById('yingshiCard').style.display = 'none'; });
+
+// 视界通下载/使用计数（匿名，不存 IP）
+fetch('https://img.freetv.us.ci/gangtaitong-stats/count.json').then(r=>r.json()).then(d=>{
+  document.getElementById('sjtCount').textContent = '累计下载 ' + d.downloads + ' 次 · 累计使用 ' + d.installs + ' 台设备 · 今日活跃 ' + d.dau_today + ' 台';
+}).catch(()=>{ document.getElementById('sjtCount').textContent = ''; });
+document.getElementById('sjtDownload').addEventListener('click', ()=>{
+  try { navigator.sendBeacon('https://img.freetv.us.ci/gangtaitong-stats/download'); } catch(e) {}
+});
 function copyUrl(id, btn){
   const el = document.getElementById(id);
   el.select(); el.setSelectionRange(0, 99999);
