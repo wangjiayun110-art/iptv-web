@@ -60,7 +60,6 @@
  "version": 1,
  "adsterra": {
   "enabled": true,
-  "domain": "bancadeltempoidea.org",
   "nativeId": "32972721",
   "banner728x90": {
    "key": "7f2d39eb237931c7864b4c9459a3d095",
@@ -77,6 +76,9 @@
    "width": 320,
    "height": 50
   },
-  "note": "远程开关: enabled=false 即回落直卖轮播。只横幅/原生,无弹窗推送。"
+  "note": "远程开关: enabled=false 即回落直卖轮播。只横幅/原生,无弹窗推送。",
+  "bannerDomain": "www.highperformanceformat.com",
+  "nativeDomain": "bancadeltempoidea.org",
+  "nativeNote": "32972721为数字ID,缺原生hash/container id,拿到完整代码片段后填nativeId为hash再启用;当前底部300x250"
  }
 }

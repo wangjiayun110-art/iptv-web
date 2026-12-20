@@ -75,7 +75,11 @@
       key: spec.key, format: 'iframe',
       height: spec.height, width: spec.width, params: {}
     };
-    loadScript('//' + cfg.domain + '/' + spec.key + '/invoke.js', box);
+    var sc = loadScript('//' + cfg.bannerDomain + '/' + spec.key + '/invoke.js', box);
+    return new Promise(function (res) {
+      sc.onload = sc.onerror = function () { setTimeout(res, 800); };
+      setTimeout(res, 4000);
+    });
   }
 
   function renderNative(slot, cfg) {
@@ -84,7 +88,7 @@
     box.id = 'container-' + cfg.nativeId;
     box.style.cssText = 'width:100%;min-height:90px';
     slot.appendChild(box);
-    loadScript('//' + cfg.domain + '/' + cfg.nativeId + '/invoke.js', slot);
+    loadScript('//' + cfg.nativeDomain + '/' + cfg.nativeId + '/invoke.js', slot);
     /* 原生 6 秒无内容则兜底 300x250 */
     setTimeout(function () {
       if (!box.children.length && !box.textContent.trim()) {
@@ -98,14 +102,18 @@
     .then(function (r) { return r.json(); })
     .then(function (data) {
       var cfg = data.adsterra;
-      if (cfg && cfg.enabled && cfg.domain) {
+      if (cfg && cfg.enabled && cfg.bannerDomain) {
+        /* atOptions 是全局变量,多横幅必须串行加载防串位 */
+        var chain = Promise.resolve();
         slots.forEach(function (slot) {
-          if (slot.getAttribute('data-ad-slot') === 'footer') {
-            renderNative(slot, cfg);
-          } else {
+          chain = chain.then(function () {
+            if (slot.getAttribute('data-ad-slot') === 'footer') {
+              if (cfg.nativeId && cfg.nativeId.length > 20) { renderNative(slot, cfg); return null; }
+              return renderBanner(slot, cfg, cfg.banner300x250);
+            }
             var wide = Math.min(window.innerWidth || 0, slot.clientWidth || 0) >= 760;
-            renderBanner(slot, cfg, wide ? cfg.banner728x90 : cfg.banner320x50);
-          }
+            return renderBanner(slot, cfg, wide ? cfg.banner728x90 : cfg.banner320x50);
+          });
         });
         return;
       }
