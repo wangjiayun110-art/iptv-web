@@ -22,7 +22,7 @@
 
 ![视界通下载](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.downloads&label=%E8%A7%86%E7%95%8C%E9%80%9A%E4%B8%8B%E8%BD%BD&color=7c5cd6) ![视界通使用设备](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.installs&label=%E4%BD%BF%E7%94%A8%E8%AE%BE%E5%A4%87&color=35a853)
 
-**主入口（GitHub Release，最新版 v1.0.13）：https://github.com/wangjiayun110-art/iptv-web/releases**
+**主入口（GitHub Release，最新版 v1.0.9）：https://github.com/wangjiayun110-art/iptv-web/releases**
 
 直接下载：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
 
@@ -46,7 +46,17 @@ https://freetv.us.ci/tvbox.json
 
 ## 工具
 
-官网提供订阅生成器、直播源检测、台标下载、格式转换四个免费工具：https://freetv.us.ci/
+官网免费工具（打开就能用，不用注册）：
+
+- [M3U 在线编辑器](https://freetv.us.ci/m3u-editor.html)：台单合并、去重、改台名分组，导出 m3u/txt
+- [电视安装助手](https://freetv.us.ci/tv-install.html)：海信/小米/TCL/创维等品牌装直播软件步骤
+- [直播源检测](https://freetv.us.ci/checker.html)：在线测 m3u 能不能播、分辨率码率
+- [订阅生成器](https://freetv.us.ci/generator.html) · [格式转换](https://freetv.us.ci/convert.html) · [台标下载](https://freetv.us.ci/logos.html)
+- [便宜 VPS 比价](https://freetv.us.ci/vps.html)：RackNerd / Vultr / 阿里云配置价格续费对比（购买链接含推广返佣，不影响你的价格）
+
+## 星港导航
+
+常用站点收进一个首页：直播频道、影视电视工具、AI 工具、云服务器、域名、网盘，建议收藏：**https://nav.freetv.us.ci/**
 
 ## 社区
 
