@@ -1,6 +1,7 @@
 /* FreeTV 广告：ads.json 远程开关。
-   adsterra.enabled=true 时顶部横幅(响应式728x90/320x50)+底部原生(失败兜底300x250)；
-   关闭或拉取失败时回落直卖轮播。改 ads.json 推上线即开关，不用改页面。 */
+   adsterra.enabled=true 时顶部横幅(响应式728x90/320x50)+底部原生；
+   Adsterra 对部分地域/无头环境直接返回 0 字节空脚本(无填充)，6 秒内
+   没出 iframe 就回落直卖轮播，绝不留空框。改 ads.json 推上线即开关。 */
 (function () {
   var KEY = 'ftv-ad-closed';
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
@@ -66,56 +67,72 @@
     return s;
   }
 
-  function renderBanner(slot, cfg, spec) {
-    /* invoke.js 自建容器 appendChild(非 document.write),须在主页面注入
-       让域名/来源校验拿到 freetv.us.ci;atOptions 全局,多横幅串行加载 */
+  function filled(box) {
+    /* invoke 出画会往容器里塞 iframe/img/a；只有 script 不算填充 */
+    return !!box.querySelector('iframe,img,video,a[href]');
+  }
+
+  function watchFill(slot, box, fallbackAd, timeoutMs) {
+    return new Promise(function (res) {
+      var t0 = Date.now();
+      var iv = setInterval(function () {
+        if (filled(box)) { clearInterval(iv); res(true); return; }
+        if (Date.now() - t0 >= timeoutMs) {
+          clearInterval(iv);
+          renderDirect(slot, fallbackAd); /* 无填充回落直卖，不留空框 */
+          res(false);
+        }
+      }, 250);
+    });
+  }
+
+  function renderBanner(slot, cfg, spec, fallbackAd) {
+    /* 用后台原代码域名/路径：https://<bannerDomain>/22/<key>
+       (旧猜的 highperformanceformat/<key>/invoke.js 返回空脚本) */
     chrome(slot);
     var box = document.createElement('div');
-    box.style.cssText = 'width:' + spec.width + 'px;max-width:100%;height:' + spec.height + 'px;margin:0 auto';
+    box.style.cssText = 'width:' + spec.width + 'px;max-width:100%;min-height:' + spec.height + 'px;margin:0 auto';
     slot.appendChild(box);
     window.atOptions = {
       key: spec.key, format: 'iframe',
       height: spec.height, width: spec.width, params: {}
     };
-    var sc = loadScript('//' + cfg.bannerDomain + '/' + spec.key + '/invoke.js', box);
-    return new Promise(function (res) {
-      sc.onload = sc.onerror = function () { setTimeout(res, 1500); };
-      setTimeout(res, 5000);
-    });
+    var sc = loadScript('https://' + cfg.bannerDomain + '/22/' + spec.key, box);
+    sc.onerror = function () { renderDirect(slot, fallbackAd); };
+    return watchFill(slot, box, fallbackAd, 6000);
   }
 
-  function renderNative(slot, cfg) {
+  function renderNative(slot, cfg, fallbackAd) {
+    /* 后台原代码：https://<nativeDomain>/21/<hash> + container-<hash> */
     chrome(slot);
     var box = document.createElement('div');
     box.id = 'container-' + cfg.nativeId;
-    box.style.cssText = 'width:100%;min-height:90px';
+    box.style.cssText = 'width:100%;min-height:64px';
     slot.appendChild(box);
-    loadScript('//' + cfg.nativeDomain + '/' + cfg.nativeId + '/invoke.js', slot);
-    /* 原生 6 秒无内容则兜底 300x250 */
-    setTimeout(function () {
-      if (!box.children.length && !box.textContent.trim()) {
-        renderBanner(slot, cfg, cfg.banner300x250);
-      }
-    }, 6000);
+    var sc = loadScript('https://' + cfg.nativeDomain + '/21/' + cfg.nativeId, slot);
+    sc.onerror = function () { renderDirect(slot, fallbackAd); };
+    return watchFill(slot, box, fallbackAd, 6000);
   }
 
-  var bust = Math.floor(Date.now() / 3600000);
+  var bust = Math.floor(Date.now() / 300000);
   fetch('ads.json?v=' + bust)
     .then(function (r) { return r.json(); })
     .then(function (data) {
       var cfg = data.adsterra;
       if (cfg && cfg.enabled && cfg.bannerDomain) {
-        /* atOptions 是全局变量,多横幅必须串行加载防串位 */
-        var chain = Promise.resolve();
+        /* 顶部横幅(atOptions 全局,只此一个)与底部原生并行；
+           每槽预选一条直卖作无填充兜底，两槽不重样 */
+        var usedFb = null;
         slots.forEach(function (slot) {
-          chain = chain.then(function () {
-            if (slot.getAttribute('data-ad-slot') === 'footer') {
-              if (cfg.nativeId && cfg.nativeId.length > 20) { renderNative(slot, cfg); return null; }
-              return renderBanner(slot, cfg, cfg.banner300x250);
-            }
-            var wide = Math.min(window.innerWidth || 0, slot.clientWidth || 0) >= 760;
-            return renderBanner(slot, cfg, wide ? cfg.banner728x90 : cfg.banner320x50);
-          });
+          var fb = pick(data.ads || [], usedFb);
+          if (fb) usedFb = fb.id;
+          if (slot.getAttribute('data-ad-slot') === 'footer') {
+            if (cfg.nativeId && cfg.nativeId.length > 20) renderNative(slot, cfg, fb);
+            else renderDirect(slot, fb);
+            return;
+          }
+          var wide = Math.min(window.innerWidth || 0, slot.clientWidth || 0) >= 760;
+          renderBanner(slot, cfg, wide ? cfg.banner728x90 : cfg.banner320x50, fb);
         });
         return;
       }
