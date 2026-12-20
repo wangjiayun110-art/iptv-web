@@ -67,22 +67,21 @@
   }
 
   function renderBanner(slot, cfg, spec) {
-    /* invoke.js 用 document.write 写 iframe,动态 append 会失效;
-       放进 srcdoc iframe 内同步解析才出画,也避免 atOptions 全局串位 */
+    /* invoke.js 自建容器 appendChild(非 document.write),须在主页面注入
+       让域名/来源校验拿到 freetv.us.ci;atOptions 全局,多横幅串行加载 */
     chrome(slot);
-    var f = document.createElement('iframe');
-    f.width = spec.width; f.height = spec.height;
-    f.style.cssText = 'border:0;max-width:100%;display:block;margin:0 auto;overflow:hidden';
-    f.setAttribute('scrolling', 'no');
-    f.setAttribute('title', '广告');
-    f.srcdoc = '<!doctype html><html><head><meta charset="utf-8">'
-      + '<style>body{margin:0;overflow:hidden}</style></head><body>'
-      + '<script>atOptions={key:"' + spec.key + '",format:"iframe",height:'
-      + spec.height + ',width:' + spec.width + ',params:{}};<\/script>'
-      + '<script src="//' + cfg.bannerDomain + '/' + spec.key + '/invoke.js"><\/script>'
-      + '</body></html>';
-    slot.appendChild(f);
-    return Promise.resolve();
+    var box = document.createElement('div');
+    box.style.cssText = 'width:' + spec.width + 'px;max-width:100%;height:' + spec.height + 'px;margin:0 auto';
+    slot.appendChild(box);
+    window.atOptions = {
+      key: spec.key, format: 'iframe',
+      height: spec.height, width: spec.width, params: {}
+    };
+    var sc = loadScript('//' + cfg.bannerDomain + '/' + spec.key + '/invoke.js', box);
+    return new Promise(function (res) {
+      sc.onload = sc.onerror = function () { setTimeout(res, 1500); };
+      setTimeout(res, 5000);
+    });
   }
 
   function renderNative(slot, cfg) {
