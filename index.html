@@ -58,6 +58,14 @@ ul{padding-left:20px;color:var(--muted);font-size:.92rem}
 footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
 .lang{position:fixed;top:12px;right:12px;background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:20px;padding:6px 14px;cursor:pointer;z-index:9}
 .updated{color:var(--muted);font-size:.85rem;text-align:center}
+.navgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0 22px}
+.navcard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px;display:block}
+.navcard b{color:var(--text);display:block;font-size:.95rem}
+.navcard span{color:var(--muted);font-size:.8rem}
+.navcard:hover{border-color:var(--accent)}
+.navsearch{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.navsearch input{flex:1;min-width:200px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:11px 12px}
+.navsearch select{background:var(--card);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:11px}
 </style>
 <link rel="canonical" href="https://freetv.us.ci/">
 <meta name="robots" content="index,follow">
@@ -79,7 +87,7 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <header>
 <img src="https://img.freetv.us.ci/banner.png?v=20261207" alt="FreeTV 免费直播源" style="width:100%;border-radius:14px;margin-bottom:14px">
 <h1>📺 FreeTV <span data-t="免费直播源">免费直播源</span></h1>
-<p data-t="港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 纪录片 · 每日自动检测更新">港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 纪录片 · 每日自动检测更新</p>
+<p data-t="港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 纪录片 · 每日自动检测更新">港台直播源 m3u 免费订阅 · 央视卫视 / 港澳台 / 新闻 / 纪录片 · 每日自动检测更新 · 星港导航</p>
 <p data-t="FreeTV 是免费电视直播源订阅站：把电视频道的直播流地址整理成 m3u 订阅，导入播放器即可免费看电视直播，台单每日自动验活更新。">FreeTV 是免费电视直播源订阅站：把电视频道的直播流地址整理成 m3u 订阅，导入播放器即可免费看电视直播，台单每日自动验活更新。</p>
 <div class="stats">
 <div class="stat"><b id="stTotal">-</b><span data-t="精选频道">精选频道</span></div>
@@ -142,8 +150,19 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <div class="card" style="text-align:center;border:2px solid #2aabee">
 <p style="font-size:1.15em;margin:.2em 0"><b>台打不开、卡顿、不会导入？进交流群问</b></p>
 <p style="margin:.4em 0">群里有答疑机器人秒回，报故障带上<b>台名+播放器名</b>即可；频道每日发台单更新通知，新台上线第一时间知道。</p>
-<p style="margin:.6em 0"><a href="https://t.me/freetv_chat" target="_blank" rel="noopener" style="display:inline-block;background:#2aabee;color:#fff;padding:.6em 1.4em;border-radius:8px;text-decoration:none;font-weight:bold">💬 进交流群（报故障）</a> <a href="https://t.me/freetv_us_ci" target="_blank" rel="noopener" style="display:inline-block;background:#229ed9;color:#fff;padding:.6em 1.4em;border-radius:8px;text-decoration:none;font-weight:bold">📣 订阅更新频道</a> <a href="https://nav.freetv.us.ci/" target="_blank" rel="noopener" style="display:inline-block;background:#f59e0b;color:#fff;padding:.6em 1.4em;border-radius:8px;text-decoration:none;font-weight:bold">🧭 星港导航</a></p>
+<p style="margin:.6em 0"><a href="https://t.me/freetv_chat" target="_blank" rel="noopener" style="display:inline-block;background:#2aabee;color:#fff;padding:.6em 1.4em;border-radius:8px;text-decoration:none;font-weight:bold">💬 进交流群（报故障）</a> <a href="https://t.me/freetv_us_ci" target="_blank" rel="noopener" style="display:inline-block;background:#229ed9;color:#fff;padding:.6em 1.4em;border-radius:8px;text-decoration:none;font-weight:bold">📣 订阅更新频道</a> <a href="#xinggang" target="_blank" rel="noopener" style="display:inline-block;background:#f59e0b;color:#fff;padding:.6em 1.4em;border-radius:8px;text-decoration:none;font-weight:bold">🧭 星港导航</a></p>
 </div>
+
+<h2 id="xinggang">🧭 星港导航</h2>
+<p class="updated">常用站点一键直达 · 上方下载 App，下方导航找站</p>
+<div class="navsearch"><select id="navEngine"><option value="https://www.baidu.com/s?wd=">百度</option><option value="https://www.bing.com/search?q=">Bing</option><option value="https://www.google.com/search?q=">Google</option></select><input id="navQ" placeholder="输入关键词搜索…" onkeydown="if(event.key==='Enter')navGo()"><button onclick="navGo()">搜索</button></div>
+<h3 style="margin:16px 0 4px;color:var(--accent)">🔍 搜索引擎</h3><div class="navgrid"><a class="navcard" href="https://www.baidu.com" target="_blank" rel="noopener"><b>百度</b><span>中文搜索</span></a><a class="navcard" href="https://www.bing.com" target="_blank" rel="noopener"><b>Bing</b><span>微软搜索</span></a><a class="navcard" href="https://www.google.com" target="_blank" rel="noopener"><b>Google</b><span>全球搜索</span></a><a class="navcard" href="https://duckduckgo.com" target="_blank" rel="noopener"><b>DuckDuckGo</b><span>隐私搜索</span></a></div>
+<h3 style="margin:16px 0 4px;color:var(--accent)">🎬 影音娱乐</h3><div class="navgrid"><a class="navcard" href="https://www.bilibili.com" target="_blank" rel="noopener"><b>哔哩哔哩</b><span>视频社区</span></a><a class="navcard" href="https://www.youtube.com" target="_blank" rel="noopener"><b>YouTube</b><span>视频平台</span></a><a class="navcard" href="https://www.douban.com" target="_blank" rel="noopener"><b>豆瓣</b><span>书影音</span></a><a class="navcard" href="https://music.163.com" target="_blank" rel="noopener"><b>网易云音乐</b><span>音乐</span></a></div>
+<h3 style="margin:16px 0 4px;color:var(--accent)">✨ AI工具</h3><div class="navgrid"><a class="navcard" href="https://chatgpt.com" target="_blank" rel="noopener"><b>ChatGPT</b><span>对话助手</span></a><a class="navcard" href="https://claude.ai" target="_blank" rel="noopener"><b>Claude</b><span>对话助手</span></a><a class="navcard" href="https://kimi.moonshot.cn" target="_blank" rel="noopener"><b>Kimi</b><span>中文助手</span></a><a class="navcard" href="https://gemini.google.com" target="_blank" rel="noopener"><b>Gemini</b><span>多模态助手</span></a></div>
+<h3 style="margin:16px 0 4px;color:var(--accent)">🛠 实用工具</h3><div class="navgrid"><a class="navcard" href="generator.html"><b>订阅生成器</b><span>生成m3u订阅</span></a><a class="navcard" href="checker.html"><b>直播源检测</b><span>检测源活</span></a><a class="navcard" href="convert.html"><b>格式转换</b><span>m3u/txt互转</span></a><a class="navcard" href="logos.html"><b>台标下载</b><span>频道台标</span></a><a class="navcard" href="https://www.deepl.com/translator" target="_blank" rel="noopener"><b>DeepL</b><span>翻译</span></a><a class="navcard" href="https://tinypng.com" target="_blank" rel="noopener"><b>TinyPNG</b><span>图片压缩</span></a></div>
+<h3 style="margin:16px 0 4px;color:var(--accent)">📚 学习资讯</h3><div class="navgrid"><a class="navcard" href="https://www.wikipedia.org" target="_blank" rel="noopener"><b>Wikipedia</b><span>百科</span></a><a class="navcard" href="https://www.zhihu.com" target="_blank" rel="noopener"><b>知乎</b><span>问答社区</span></a><a class="navcard" href="https://juejin.cn" target="_blank" rel="noopener"><b>掘金</b><span>技术社区</span></a><a class="navcard" href="https://github.com" target="_blank" rel="noopener"><b>GitHub</b><span>代码托管</span></a></div>
+<h3 style="margin:16px 0 4px;color:var(--accent)">📺 直播教程</h3><div class="navgrid"><a class="navcard" href="cctv-weishi.html"><b>央视卫视</b><span>直播源</span></a><a class="navcard" href="gangao-tai.html"><b>港澳台</b><span>直播源</span></a><a class="navcard" href="yingshi.html"><b>影视直播间</b><span>900+间</span></a><a class="navcard" href="tvbox.html"><b>TVBox教程</b><span>接口添加</span></a><a class="navcard" href="ku9-p2p.html"><b>酷9教程</b><span>P2P导入</span></a><a class="navcard" href="faq.html"><b>常见问题</b><span>FAQ</span></a></div>
+<script>function navGo(){var q=document.getElementById("navQ").value.trim();if(q)window.open(document.getElementById("navEngine").value+encodeURIComponent(q),"_blank")}</script>
 
 <h2 data-t="三步开始看">三步开始看</h2>
 <div class="steps">
