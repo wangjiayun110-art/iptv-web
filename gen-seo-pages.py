@@ -607,7 +607,10 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
 - 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、电脑看直播 https://freetv.us.ci/pc.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
 - 常见问题汇总：https://freetv.us.ci/faq.html
-- 工具页：订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
+- 工具页：M3U 在线编辑器（台单合并去重改分组）https://freetv.us.ci/m3u-editor.html、电视安装助手（海信小米TCL创维装直播软件）https://freetv.us.ci/tv-install.html、订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
+- 星港导航（常用站点导航，直播频道/影视电视工具/AI工具/云服务器/网盘）：https://nav.freetv.us.ci/
+- 便宜 VPS 比价（RackNerd/Vultr/阿里云）：https://freetv.us.ci/vps.html
+- AI API 聚合（筹备中，收集模型与预算需求）：https://freetv.us.ci/ai-api.html
 - 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt
 
 ## 播放器兼容
@@ -822,6 +825,10 @@ PAGES = [
     ("checker.html", "0.8", "monthly"),
     ("logos.html", "0.8", "monthly"),
     ("convert.html", "0.8", "monthly"),
+    ("m3u-editor.html", "0.8", "monthly"),
+    ("tv-install.html", "0.8", "monthly"),
+    ("vps.html", "0.7", "weekly"),
+    ("ai-api.html", "0.6", "monthly"),
     ("advertise.html", "0.5", "monthly"),
     ("privacy.html", "0.3", "monthly"),
 ]
