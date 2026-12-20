@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M3U 在线编辑器 - 台单合并去重改分组 | FreeTV</title>
+<meta name="description" content="免费 M3U 在线编辑器：粘贴台单即可合并、去重、改台名与分组、删除频道，导出 m3u 或 txt，纯浏览器运行不上传。">
+<link rel="canonical" href="https://freetv.us.ci/m3u-editor.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--bad:#f87171;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 60px}
+header{padding:36px 0 6px;text-align:center}
+header h1{font-size:1.9rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);margin-top:6px;font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:18px}
+.card h3{margin-bottom:10px;font-size:1.05rem}
+textarea{width:100%;height:150px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:12px;font-size:.82rem;font-family:ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+input[type=text]{background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:8px 10px;font-size:.9rem}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+button{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f;border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}
+button.ghost{background:transparent;color:var(--accent);border:1px solid var(--border)}
+.stat{color:var(--muted);font-size:.9rem}.stat b{color:var(--ok)}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.85rem}
+th,td{border-bottom:1px solid var(--border);padding:6px;text-align:left;vertical-align:middle}
+th{color:var(--muted)}
+td input{width:100%;padding:5px 7px;font-size:.82rem}
+.del{color:var(--bad);cursor:pointer;background:none;border:0;font-size:1rem;padding:2px 6px}
+.hint{color:var(--muted);font-size:.85rem;margin-top:8px}
+footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
+@media(max-width:640px){td:nth-child(3){display:none}th:nth-child(3){display:none}}
+</style>
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FreeTV 免费直播源">
+<meta property="og:title" content="M3U 在线编辑器 | FreeTV">
+<meta property="og:description" content="台单合并、去重、改分组，导出 m3u/txt，纯浏览器运行。">
+<meta property="og:url" content="https://freetv.us.ci/m3u-editor.html">
+<meta property="og:image" content="https://img.freetv.us.ci/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"M3U 在线编辑器","url":"https://freetv.us.ci/m3u-editor.html","description":"台单合并、去重、改台名与分组，导出 m3u 或 txt。","applicationCategory":"MultimediaApplication","operatingSystem":"Web","inLanguage":"zh-CN","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>✂️ M3U 在线编辑器</h1>
+<p>台单合并 · 去重 · 改台名分组 · 导出 m3u / txt，纯浏览器运行不上传</p>
+<p><a href="./">← 返回 FreeTV 首页</a></p>
+</header>
+
+<div class="card">
+<h3>1. 粘贴台单（m3u 或 txt 格式都行）</h3>
+<textarea id="input" placeholder="#EXTM3U&#10;#EXTINF:-1 group-title=&quot;央视&quot;,CCTV-1&#10;http://example.com/cctv1.m3u8&#10;&#10;或 txt 格式：央视,#genre#&#10;CCTV-1,http://example.com/cctv1.m3u8"></textarea>
+<div class="row">
+<button onclick="load(false)">解析台单</button>
+<button class="ghost" onclick="load(true)">合并追加到现有列表</button>
+<span class="stat" id="stat"></span>
+</div>
+<p class="hint">想先拿一份台单试试？本站免费台单：<a href="live.m3u">live.m3u</a>（央视卫视港澳台，每日验活）。</p>
+</div>
+
+<div class="card" id="editCard" style="display:none">
+<h3>2. 编辑频道</h3>
+<div class="row">
+<input type="text" id="filter" placeholder="搜索台名/分组过滤" oninput="render()" style="flex:1;min-width:160px">
+<button class="ghost" onclick="dedupe()">按地址去重</button>
+<button class="ghost" onclick="sortByGroup()">按分组排序</button>
+</div>
+<div style="overflow-x:auto"><table>
+<thead><tr><th style="width:26%">台名</th><th style="width:20%">分组</th><th>播放地址</th><th style="width:44px"></th></tr></thead>
+<tbody id="tbody"></tbody>
+</table></div>
+<p class="hint" id="showHint"></p>
+</div>
+
+<div class="card" id="exportCard" style="display:none">
+<h3>3. 导出</h3>
+<div class="row">
+<button onclick="exportFile('m3u')">下载 m3u</button>
+<button onclick="exportFile('txt')">下载 txt（酷9/电视家格式）</button>
+<button class="ghost" onclick="copyOut()">复制到剪贴板</button>
+<span class="stat" id="outStat"></span>
+</div>
+<textarea id="output" style="margin-top:12px" readonly placeholder="导出内容预览"></textarea>
+</div>
+
+<footer>FreeTV 免费直播源 · <a href="./">首页</a> · <a href="checker.html">直播源检测</a> · <a href="convert.html">格式转换</a> · <a href="generator.html">订阅生成器</a> · <a href="https://nav.freetv.us.ci/">星港导航</a></footer>
+</div>
+
+<script>
+let channels=[];
+function parse(text){
+  const out=[];let name='',group='',logo='';
+  const lines=text.split(/\r?\n/);
+  for(const raw of lines){
+    const l=raw.trim();if(!l)continue;
+    if(l.startsWith('#EXTINF')){
+      const g=l.match(/group-title="([^"]*)"/);group=g?g[1]:'';
+      const lg=l.match(/tvg-logo="([^"]*)"/);logo=lg?lg[1]:'';
+      const i=l.lastIndexOf(',');name=i>=0?l.slice(i+1).trim():'未命名';
+    }else if(l.startsWith('#')){
+      continue;
+    }else if(/,#genre#$/i.test(l)){
+      group=l.replace(/,#genre#$/i,'').trim();
+    }else if(/^https?:\/\//i.test(l)||/^[a-z0-9]+:\/\//i.test(l)){
+      out.push({name:name||'未命名',group:group||'未分组',url:l,logo:logo});name='';logo='';
+    }else{
+      const i=l.indexOf(',');
+      if(i>0){const u=l.slice(i+1).trim();if(/:\/\//.test(u))out.push({name:l.slice(0,i).trim(),group:group||'未分组',url:u,logo:''});}
+    }
+  }
+  return out;
+}
+function load(append){
+  const parsed=parse(document.getElementById('input').value);
+  if(!parsed.length){document.getElementById('stat').innerHTML='没解析到频道，检查一下格式';return;}
+  channels=append?channels.concat(parsed):parsed;
+  document.getElementById('editCard').style.display='';
+  document.getElementById('exportCard').style.display='';
+  render();preview();
+}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+function render(){
+  const f=document.getElementById('filter').value.trim().toLowerCase();
+  const tb=document.getElementById('tbody');let html='',shown=0;
+  channels.forEach((c,i)=>{
+    if(f&&!(c.name.toLowerCase().includes(f)||c.group.toLowerCase().includes(f)))return;
+    if(shown>=500)return;shown++;
+    html+='<tr><td><input value="'+esc(c.name)+'" onchange="channels['+i+'].name=this.value;preview()"></td>'
+      +'<td><input value="'+esc(c.group)+'" onchange="channels['+i+'].group=this.value;preview()"></td>'
+      +'<td><input value="'+esc(c.url)+'" onchange="channels['+i+'].url=this.value;preview()"></td>'
+      +'<td><button class="del" title="删除" onclick="channels.splice('+i+',1);render();preview()">✕</button></td></tr>';
+  });
+  tb.innerHTML=html;
+  const groups=new Set(channels.map(c=>c.group)).size;
+  document.getElementById('stat').innerHTML='共 <b>'+channels.length+'</b> 台 · '+groups+' 个分组';
+  document.getElementById('showHint').textContent=channels.length>shown?'列表只显示前 500 台（导出包含全部），可用搜索过滤。':'';
+}
+function dedupe(){
+  const seen=new Set(),before=channels.length;
+  channels=channels.filter(c=>{if(seen.has(c.url))return false;seen.add(c.url);return true;});
+  render();preview();
+  document.getElementById('outStat').textContent='去重删掉 '+(before-channels.length)+' 台重复';
+}
+function sortByGroup(){channels.sort((a,b)=>a.group.localeCompare(b.group,'zh')||a.name.localeCompare(b.name,'zh'));render();preview();}
+function buildM3u(){
+  let s='#EXTM3U\n';
+  for(const c of channels)s+='#EXTINF:-1'+(c.logo?' tvg-logo="'+c.logo+'"':'')+' group-title="'+c.group+'",'+c.name+'\n'+c.url+'\n';
+  return s;
+}
+function buildTxt(){
+  let s='',last='';
+  const sorted=[...channels].sort((a,b)=>a.group.localeCompare(b.group,'zh'));
+  for(const c of sorted){if(c.group!==last){s+=c.group+',#genre#\n';last=c.group;}s+=c.name+','+c.url+'\n';}
+  return s;
+}
+function preview(){document.getElementById('output').value=buildM3u();}
+function exportFile(kind){
+  const text=kind==='m3u'?buildM3u():buildTxt();
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+  a.download='channels.'+kind;a.click();URL.revokeObjectURL(a.href);
+  document.getElementById('outStat').textContent='已下载 '+channels.length+' 台（'+kind+'）';
+}
+function copyOut(){
+  const t=document.getElementById('output');t.select();
+  navigator.clipboard.writeText(t.value).then(()=>document.getElementById('outStat').textContent='已复制 m3u 内容');
+}
+</script>
+</body>
+</html>
