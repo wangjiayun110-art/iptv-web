@@ -196,7 +196,7 @@ def page(filename, title, desc, keywords, h1, lead_html, body_html, faqs, extra_
 <footer>
 <p>FreeTV 免费直播源（freetv.us.ci）：直连版 {TOTAL} 台精选频道（今日检测可播 {ALIVE} 台）、P2P 版 644 台、影视直播间 {YS_TOTAL} 间。台单每日自动更新，最近更新：{esc(UPDATED)}。</p>
 {tg_html}
-<p>本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试。· <a href="advertise.html">广告位招租</a></p>
+<p>本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试。· <a href="advertise.html">广告位招租</a> · <a href="privacy.html">隐私政策</a></p>
 <p id="ftv-stats-line">本站总访问量 <span id="ftv-site-pv">—</span> 次 · 访客数 <span id="ftv-site-uv">—</span> 人</p>
 </footer>
 </div>
@@ -822,6 +822,7 @@ PAGES = [
     ("logos.html", "0.8", "monthly"),
     ("convert.html", "0.8", "monthly"),
     ("advertise.html", "0.5", "monthly"),
+    ("privacy.html", "0.3", "monthly"),
 ]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for p, pri, freq in PAGES:
