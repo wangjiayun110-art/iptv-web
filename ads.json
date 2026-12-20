@@ -80,5 +80,12 @@
   "bannerDomain": "bancadeltempoidea.org",
   "nativeDomain": "bancadeltempoidea.org",
   "nativeNote": "原生hash已填,代码 https://bancadeltempoidea.org/21/<hash> + container-<hash>;横幅 https://bancadeltempoidea.org/22/<key>"
+ },
+ "monetag": {
+  "enabled": true,
+  "zone": "12530195",
+  "src": "https://nap5k.com/tag.min.js",
+  "format": "In-Page Push",
+  "note": "远程开关: enabled=false 即停Monetag浮层。不当广告出现立即关。"
  }
 }
