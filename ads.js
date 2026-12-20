@@ -1,7 +1,9 @@
 /* FreeTV 广告：ads.json 远程开关。
    adsterra.enabled=true 时顶部横幅(响应式728x90/320x50)+底部原生；
    Adsterra 对部分地域/无头环境直接返回 0 字节空脚本(无填充)，6 秒内
-   没出 iframe 就回落直卖轮播，绝不留空框。改 ads.json 推上线即开关。 */
+   没出 iframe 就回落直卖轮播，绝不留空框。改 ads.json 推上线即开关。
+   monetag.enabled=true 时另加载 In-Page Push 浮层(zone 见 ads.json)，
+   与 Adsterra 并行；不当广告出现改 monetag.enabled=false 推上线即关。 */
 (function () {
   var KEY = 'ftv-ad-closed';
   try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
@@ -118,6 +120,13 @@
   fetch('ads.json?v=' + bust)
     .then(function (r) { return r.json(); })
     .then(function (data) {
+      var mon = data.monetag;
+      if (mon && mon.enabled && mon.zone && mon.src) {
+        var ms = document.createElement('script');
+        ms.dataset.zone = mon.zone;
+        ms.src = mon.src;
+        (document.documentElement || document.body).appendChild(ms);
+      }
       var cfg = data.adsterra;
       if (cfg && cfg.enabled && cfg.bannerDomain) {
         /* 顶部横幅(atOptions 全局,只此一个)与底部原生并行；
