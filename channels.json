@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 07:03",
+ "updated": "2026-12-21 07:02",
  "total": 126,
  "alive": 114,
  "channels": [
@@ -1077,9 +1077,12 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
+   ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/ccm/"
+    "https://cdn3.indevs.in/stream/live/ccm/",
+    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ]
   },
   {
@@ -1518,12 +1521,9 @@
     "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
-    "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8"
    ]
   },
   {
@@ -1535,11 +1535,9 @@
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
    ]
   },
   {
