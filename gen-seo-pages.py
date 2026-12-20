@@ -150,7 +150,7 @@ def page(filename, title, desc, keywords, h1, lead_html, body_html, faqs, extra_
     )
     tg_html = (
         '<p>📣 <a href="https://t.me/freetv_us_ci" target="_blank" rel="noopener">电报频道（更新通知）</a> ｜ '
-        '💬 <a href="https://t.me/freetv_chat" target="_blank" rel="noopener">交流群（报故障）</a></p>'
+        '💬 <a href="https://t.me/freetv_chat" target="_blank" rel="noopener">交流群（报故障）</a> · 🧭 <a href="https://nav.freetv.us.ci/" target="_blank" rel="noopener">星港导航</a></p>'
         if filename in {"aptv.html", "ku9-p2p.html", "pc.html"} else ""
     )
     doc = f"""<!DOCTYPE html>
