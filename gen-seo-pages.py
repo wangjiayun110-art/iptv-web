@@ -849,3 +849,19 @@ sm.append("</urlset>")
 open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm) + "\n")
 print("wrote sitemap.xml")
 print("DONE gen")
+
+# ---------- index.html 静态台数/版本同步（2026-12-21 GEO 审计：无 JS 抓取须能读到台数） ----------
+try:
+    import re as _re
+    _ip = os.path.join(BASE, "index.html")
+    _it = open(_ip, encoding="utf-8").read()
+    _it = _re.sub(r'(<b id="stTotal">)[^<]*(</b>)', rf'\g<1>{TOTAL}\g<2>', _it)
+    _it = _re.sub(r'(<b id="stAlive">)[^<]*(</b>)', rf'\g<1>{ALIVE}\g<2>', _it)
+    _it = _re.sub(r'(<p class="updated" id="updated">)[^<]*(</p>)',
+                  rf'\g<1>直连版 {TOTAL} 台 · 今日实测可播 {ALIVE} 台（{TODAY}）· FreeTV App v{APP_VER} · 视界通 v{SJT_VER}\g<2>', _it)
+    _it = _re.sub(r'FreeTV App v[\d.]+ 下载', f'FreeTV App v{APP_VER} 下载', _it)
+    _it = _re.sub(r'视界通 App v[\d.]+ 下载', f'视界通 App v{SJT_VER} 下载', _it)
+    open(_ip, "w", encoding="utf-8").write(_it)
+    print("synced index.html stats")
+except Exception as _e:
+    print("index sync skipped:", _e)
