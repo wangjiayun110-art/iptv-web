@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>直播源存活状态 - 每日验活结果 | FreeTV看电视</title>
+<meta name="description" content="FreeTV 直连台单每日自动验活公开状态：130 台精选、今日可播台数、逐台存活情况，死台自动下线。订阅 https://freetv.us.ci/live.m3u">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b1220">
+<link rel="canonical" href="https://freetv.us.ci/status.html">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--ok:#34d399;--bad:#f87171;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;padding:24px 16px 48px}
+main{max-width:860px;margin:0 auto}
+a{color:var(--accent);text-decoration:none}
+h1{font-size:26px;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:20px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 20px;min-width:140px}
+.stat b{font-size:30px;display:block}
+.stat span{color:var(--muted);font-size:14px}
+h2{font-size:19px;margin:22px 0 10px}
+ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+li{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 12px;font-size:15px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:var(--ok)}
+li.dead{opacity:.55}.dead .dot{background:var(--bad)}
+.foot{color:var(--muted);margin-top:32px;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>直播源存活状态</h1>
+<p class="sub">每日 07:00（北京时间）自动逐台验活，死台自动下线，不留一堆死台。数据来自 <a href="/channels.json">channels.json</a>，订阅地址 <a href="/live.m3u">live.m3u</a>，节目单 <a href="/epg.xml">epg.xml</a>。</p>
+<div class="stats">
+  <div class="stat"><b id="alive">–</b><span>今日可播</span></div>
+  <div class="stat"><b id="total">–</b><span>台单总数</span></div>
+  <div class="stat"><b id="rate">–</b><span>存活率</span></div>
+  <div class="stat"><b id="updated" style="font-size:19px;padding-top:8px">–</b><span>最近验活</span></div>
+</div>
+<div id="list">加载中…</div>
+<p class="foot">台播不了？到 <a href="https://github.com/wangjiayun110-art/iptv-web/issues/new/choose">GitHub 报故障</a> 或电报群 <a href="https://t.me/freetv_chat">t.me/freetv_chat</a>，带台名 + 播放器名。有好源想投稿，同样走 GitHub Issue（成人源不收）。<br><a href="/">← 回 FreeTV 首页</a></p>
+</main>
+<script>
+fetch('/channels.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  document.getElementById('alive').textContent = d.alive;
+  document.getElementById('total').textContent = d.total;
+  document.getElementById('rate').textContent = Math.round(d.alive / d.total * 100) + '%';
+  document.getElementById('updated').textContent = d.updated;
+  const groups = {};
+  d.channels.forEach(c => { (groups[c.group] = groups[c.group] || []).push(c); });
+  document.getElementById('list').innerHTML = Object.entries(groups).map(([g, cs]) =>
+    '<h2>' + g + '（' + cs.filter(c => c.alive).length + '/' + cs.length + ' 可播）</h2><ul>' +
+    cs.map(c => '<li class="' + (c.alive ? '' : 'dead') + '"><span class="dot"></span>' + c.name + '</li>').join('') +
+    '</ul>').join('');
+}).catch(() => { document.getElementById('list').textContent = '状态数据加载失败，请稍后刷新。'; });
+</script>
+</body>
+</html>
