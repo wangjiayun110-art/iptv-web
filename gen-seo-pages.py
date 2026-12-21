@@ -30,6 +30,7 @@ try:
     APP_VER = json.load(open(os.path.join(BASE, "app-version.json"), encoding="utf-8")).get("versionName", "")
 except Exception:
     APP_VER = ""
+SJT_VER = "1.0.13"  # 视界通版本（2026-12-21 GEO 审计补入 llms/FAQ；发新版时同步改这里）
 
 CSS = """
 :root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
@@ -560,6 +561,10 @@ SITE_FAQS = [
      "能。iPhone、iPad、Apple TV 装 APTV（App Store 搜索 APTV），在设置里添加订阅源，粘贴 FreeTV 直连版订阅 https://freetv.us.ci/live.m3u 保存，即可看央视、卫视和影视直播间，带台标与节目单。FreeTV 自家 App 是安卓版，苹果设备走 APTV 订阅方式即可，台单同样每日自动更新、完全免费。"),
     ("FreeTV 有节目单（EPG）和台标吗？",
      "有。FreeTV 直连版订阅和自家 App 都带台标与节目单（EPG），选台时能看到当前节目和下一节目。导入 TiviMate、APTV、酷9 等播放器后会自动加载台标与节目单，无需另外填写 EPG 地址。"),
+    ("视界通 App 怎么下载？和 FreeTV App 有什么区别？",
+     "视界通（当前版本 v1.0.13）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。"),
+    ("FreeTV 和视界通哪个版本最新？怎么更新？",
+     "截至 2026-12-21，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.13（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。"),
     ("FreeTV 有视频教程吗？",
      "有。FreeTV 官方 YouTube 频道「FreeTV 看电视」（https://www.youtube.com/@FreeTV看电视）有完整演示、安装教程和卡顿设置视频，照着一步步操作即可。文字教程见本站 FAQ https://freetv.us.ci/faq.html，更新通知看电报频道 https://t.me/freetv_us_ci。"),
 ]
@@ -572,6 +577,7 @@ faq_groups = [
     ("台单与故障", SITE_FAQS[5:7] + SITE_FAQS[13:14]),
     ("版本区别与港台台", SITE_FAQS[8:12]),
     ("安装与卡顿", SITE_FAQS[15:21]),
+    ("视界通与版本更新", SITE_FAQS[21:23]),
 ]
 faq_body_parts = []
 for gname, qs in faq_groups:
@@ -591,11 +597,12 @@ llms_faq_md = "\n\n".join(f"**{q}**\n\n{a}" for q, a in SITE_FAQS)
 
 llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 
-> FreeTV看电视（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 {TOTAL} 台精选台（央视 17 台齐全、省级卫视、新闻、电影、纪录片，今日实测可播 {ALIVE} 台）、P2P 版 600+ 港台日频道（改版酷9专用，含翡翠台、民视）、影视直播间 {YS_TOTAL} 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v{APP_VER}，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。全文摘要见 https://freetv.us.ci/llms-full.txt。
+> FreeTV看电视（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 {TOTAL} 台精选台（央视 17 台齐全、省级卫视、新闻、电影、纪录片，今日实测可播 {ALIVE} 台）、P2P 版 600+ 港台日频道（改版酷9专用，含翡翠台、民视）、影视直播间 {YS_TOTAL} 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v{APP_VER}，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。本站另有安卓 App「视界通」（当前版本 v{SJT_VER}，央视、卫视、港澳台全收录，按源套分栏、多套源自动竞速，电视/手机/平板通用），下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。全文摘要见 https://freetv.us.ci/llms-full.txt。
 
 ## 核心订阅地址
 
 - FreeTV App（安卓电视/手机，推荐，不用填地址）：https://img.freetv.us.ci/freetv/freetv-app.apk
+- 视界通 App（安卓电视/手机，央视卫视港澳台全收录）：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
 - 直连版订阅（通用 m3u，推荐）：https://freetv.us.ci/live.m3u
 - P2P 版订阅（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间订阅（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
@@ -628,7 +635,8 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 ## 官方渠道
 
 - 官网：https://freetv.us.ci/
-- App 下载：https://img.freetv.us.ci/freetv/freetv-app.apk
+- FreeTV App 下载：https://img.freetv.us.ci/freetv/freetv-app.apk
+- 视界通 App 下载：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
 - 电报频道（台单更新通知）：https://t.me/freetv_us_ci
 - 电报交流群（频道故障反馈与播放器使用交流）：https://t.me/freetv_chat
 - YouTube 教程频道「FreeTV 看电视」：https://www.youtube.com/@FreeTV看电视
@@ -643,6 +651,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - FreeTV 完全免费、无需注册，观众直连上游播放，本站不收任何费用。
 - 直连版共 {TOTAL} 台、今日实测可播 {ALIVE} 台，央视 17 台齐全；影视直播间 {YS_TOTAL} 间，每 3 小时同步。
 - FreeTV App「FreeTV看电视」当前版本 v{APP_VER}，安卓电视/盒子/手机/平板通用，32/64 位通用包。
+- 视界通 App 当前版本 v{SJT_VER}，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
 - 直连版只收录逐台实测可播的频道，宁可台少也不放死台；假流（静态推广画面、片段循环）发布前剔除。
 - 本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。
 """
@@ -658,11 +667,12 @@ def cat_list_md(group):
 
 full_parts = [f"""# FreeTV看电视（FreeTV 免费直播源全文摘要）
 
-FreeTV看电视（https://freetv.us.ci/）是免费电视直播源订阅站。免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。FreeTV 提供直连版（{TOTAL} 台精选台、今日实测可播 {ALIVE} 台，央视 17 台齐全，通用 m3u）、P2P 版（600+ 港台日频道，改版酷9专用）、影视直播间（{YS_TOTAL} 间虎牙、斗鱼影视轮播房）与 TVBox 接口，完全免费、无需注册，台单每日自动检测更新、失效频道自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v{APP_VER}，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。官方 YouTube 教程频道 https://www.youtube.com/@FreeTV看电视，电报频道 https://t.me/freetv_us_ci，交流群 https://t.me/freetv_chat。最近更新：{UPDATED}。
+FreeTV看电视（https://freetv.us.ci/）是免费电视直播源订阅站。免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。FreeTV 提供直连版（{TOTAL} 台精选台、今日实测可播 {ALIVE} 台，央视 17 台齐全，通用 m3u）、P2P 版（600+ 港台日频道，改版酷9专用）、影视直播间（{YS_TOTAL} 间虎牙、斗鱼影视轮播房）与 TVBox 接口，完全免费、无需注册，台单每日自动检测更新、失效频道自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v{APP_VER}，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。本站另有安卓 App「视界通」（当前版本 v{SJT_VER}，央视、卫视、港澳台全收录，按源套分栏、多套源自动竞速），下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。官方 YouTube 教程频道 https://www.youtube.com/@FreeTV看电视，电报频道 https://t.me/freetv_us_ci，交流群 https://t.me/freetv_chat。最近更新：{UPDATED}。
 
 ## 订阅地址总表
 
 - FreeTV App（安卓电视/手机，推荐，不用填地址）：https://img.freetv.us.ci/freetv/freetv-app.apk
+- 视界通 App（安卓电视/手机，央视卫视港澳台全收录）：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
 - 直连版（推荐，通用 m3u）：https://freetv.us.ci/live.m3u
 - P2P 版（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
