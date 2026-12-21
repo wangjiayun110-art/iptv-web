@@ -1,10 +1,12 @@
 # 📺 FreeTV看电视
 
-免费电视直播源 + 电视 App。**126 台直连，每日验活，死台自动下线**——台数不贪多，能看、稳定优先。
+免费电视直播源 + 电视 App。**130 台精选直连、今日可播 126 台，每日验活，死台自动下线**——台数不贪多，能看、稳定优先。
 
 - 央视 17 台齐全，卫视、电影、少儿、纪录片等精选频道
 - 影视直播间约 947 间（随每 3 小时同步浮动）
 - 每日自动逐台检测存活，失效台自动移除，不留一堆死台
+
+[![今日可播](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffreetv.us.ci%2Fchannels.json&query=%24.alive&label=%E4%BB%8A%E6%97%A5%E5%8F%AF%E6%92%AD&color=35a853)](https://freetv.us.ci/status.html) [![台单总数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffreetv.us.ci%2Fchannels.json&query=%24.total&label=%E5%8F%B0%E5%8D%95%E6%80%BB%E6%95%B0&color=38bdf8)](https://freetv.us.ci/status.html)
 
 ## 官网
 
@@ -57,6 +59,20 @@ https://freetv.us.ci/tvbox.json
 ## 星港导航
 
 常用站点收进一个首页：直播频道、影视电视工具、AI 工具、云服务器、域名、网盘，建议收藏：**https://nav.freetv.us.ci/**
+
+
+## 节目单（EPG）与存活状态
+
+- EPG 节目单：https://freetv.us.ci/epg.xml （台单已带 `x-tvg-url` 指向它，`tvg-id` 与台名对齐，播放器自动加载）
+- 存活状态页：https://freetv.us.ci/status.html （每日验活结果逐台公开）
+- 原始数据：https://freetv.us.ci/channels.json
+
+## 社区投稿
+
+学 iptv-org 的社区打法，欢迎投稿和报故障：
+
+- [投稿新源](https://github.com/wangjiayun110-art/iptv-web/issues/new?template=new-source.yml)：写台名、链接、地区，我们抓帧验真后收录。**成人源一律不收**；范围央视/卫视/港澳台/新马华语，假流错标不收。
+- [报故障](https://github.com/wangjiayun110-art/iptv-web/issues/new?template=bug-report.yml)：台播不了/卡顿/错台，带台名 + 播放器名。
 
 ## 社区
 
