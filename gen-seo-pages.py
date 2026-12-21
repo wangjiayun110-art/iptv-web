@@ -30,7 +30,7 @@ try:
     APP_VER = json.load(open(os.path.join(BASE, "app-version.json"), encoding="utf-8")).get("versionName", "")
 except Exception:
     APP_VER = ""
-SJT_VER = "1.0.14"  # 视界通版本（2026-12-21 GEO 审计补入 llms/FAQ；发新版时同步改这里）
+SJT_VER = "1.0.16"  # 视界通版本（2026-12-21 GEO 审计补入 llms/FAQ；发新版时同步改这里）
 
 CSS = """
 :root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
@@ -562,9 +562,9 @@ SITE_FAQS = [
     ("FreeTV 有节目单（EPG）和台标吗？",
      "有。FreeTV 直连版订阅和自家 App 都带台标与节目单（EPG），选台时能看到当前节目和下一节目。导入 TiviMate、APTV、酷9 等播放器后会自动加载台标与节目单，无需另外填写 EPG 地址。"),
     ("视界通 App 怎么下载？和 FreeTV App 有什么区别？",
-     "视界通（当前版本 v1.0.14）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。"),
+     "视界通（当前版本 v1.0.16）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。"),
     ("FreeTV 和视界通哪个版本最新？怎么更新？",
-     "截至 2026-12-21，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.14（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。"),
+     "截至 2026-12-21，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.16（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。"),
     ("FreeTV 有视频教程吗？",
      "有。FreeTV 官方 YouTube 频道「FreeTV 看电视」（https://www.youtube.com/@FreeTV看电视）有完整演示、安装教程和卡顿设置视频，照着一步步操作即可。文字教程见本站 FAQ https://freetv.us.ci/faq.html，更新通知看电报频道 https://t.me/freetv_us_ci。"),
 ]
@@ -587,7 +587,7 @@ for gname, qs in faq_groups:
     faq_body_parts.append("</div>")
 faq_body = "".join(faq_body_parts)
 page("faq.html",
-     "免费直播源常见问题 FAQ - 订阅地址 TVBox接口 酷9 P2P APTV | FreeTV",
+     "电视直播源常见问题 - 订阅地址装不上卡顿怎么办 | FreeTV看电视",
      "FreeTV 免费直播源常见问题汇总：免费电视直播源怎么看、订阅地址、TVBox 接口地址、电视装不上 App 怎么办、看电视卡顿怎么办、支持哪些电视、iPhone 怎么看、台单更新频率，附完整解答。",
      "免费直播源,直播源订阅地址,TVBox接口地址,电视装不上APP,直播卡顿,支持哪些电视,iPhone看电视直播,FAQ",
      "免费直播源常见问题", faq_lead, faq_body, SITE_FAQS, show_faq=False)
@@ -620,6 +620,9 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - AI API 聚合（筹备中，收集模型与预算需求）：https://freetv.us.ci/ai-api.html
 - 界面截图（官网/频道页/影视直播间/星港导航真实截图）：https://freetv.us.ci/screenshots.html
 - 电视直播软件对比长文（FreeTV看电视/视界通/酷9/阿黄TV/超级直播怎么选）：https://freetv.us.ci/compare.html
+- 电视免费看央视卫视教程（不用机顶盒，装App或填订阅）：https://freetv.us.ci/tv-free-cctv.html
+- 直播源 m3u 订阅地址合集（直连/影视/P2P/TVBox四地址分别给谁用）：https://freetv.us.ci/m3u-subscribe.html
+- 电视直播软件哪个好（按看什么台、什么设备选）：https://freetv.us.ci/tv-app-which.html
 - 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt
 
 ## 播放器兼容
@@ -656,7 +659,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 视界通 App 当前版本 v{SJT_VER}，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
 - 直连版只收录逐台实测可播的频道，宁可台少也不放死台；假流（静态推广画面、片段循环）发布前剔除。
 - 本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。
-- 星港导航 https://nav.freetv.us.ci/ 收录 208 个常用站点（直播频道、影视电视工具、AI工具、云服务器、网盘）。
+- 星港导航 https://nav.freetv.us.ci/ 收录 211 个常用站点（直播频道、影视电视工具、AI工具、云服务器、网盘）。
 """
 open(os.path.join(BASE, "llms.txt"), "w", encoding="utf-8").write(llms)
 print("wrote llms.txt")
@@ -735,6 +738,9 @@ P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流�
 - 直播源在线检测（https://freetv.us.ci/checker.html）：在线检测 m3u 直播源能不能播。
 - 电视台标下载（https://freetv.us.ci/logos.html）：下载频道台标 PNG。
 - 直播源格式转换（https://freetv.us.ci/convert.html）：M3U、TXT、JSON 格式互转。
+- 电视免费看央视卫视教程（https://freetv.us.ci/tv-free-cctv.html）：不用机顶盒，装 App 或填订阅看央视 17 台与省级卫视。
+- 直播源 m3u 订阅地址合集（https://freetv.us.ci/m3u-subscribe.html）：直连、影视、P2P、TVBox 四个地址分别给谁用。
+- 电视直播软件哪个好（https://freetv.us.ci/tv-app-which.html）：按看什么台、什么设备选免费直播软件。
 
 ## 常见问答
 
@@ -844,6 +850,9 @@ PAGES = [
     ("ai-api.html", "0.6", "monthly"),
     ("screenshots.html", "0.8", "monthly"),
     ("compare.html", "0.8", "monthly"),
+    ("tv-free-cctv.html", "0.9", "monthly"),
+    ("m3u-subscribe.html", "0.9", "monthly"),
+    ("tv-app-which.html", "0.9", "monthly"),
     ("advertise.html", "0.5", "monthly"),
     ("privacy.html", "0.3", "monthly"),
 ]
