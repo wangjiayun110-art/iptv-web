@@ -16,7 +16,7 @@ SRC = os.path.join(BASE, 'channels-public.json')
 M3U = os.path.join(BASE, 'live.m3u')
 CJ = os.path.join(BASE, 'channels.json')
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'}
-EPG = 'https://epg.112114.xyz/pp.xml'
+EPG = 'https://freetv.us.ci/epg.xml'
 LOGO_BASE = 'https://img.freetv.us.ci/'
 
 def channel_urls(c):
