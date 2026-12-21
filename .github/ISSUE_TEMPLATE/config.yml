@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 电报交流群
+    url: https://t.me/freetv_chat
+    about: 报故障也可以来群里，带台名 + 播放器名
+  - name: 官网
+    url: https://freetv.us.ci/
+    about: 台单、App 下载、存活状态页
