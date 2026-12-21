@@ -1,0 +1,49 @@
+name: 投稿新源
+description: 有能播的直播源想加进台单，在这里投稿
+title: "[投稿] "
+labels: ["投稿"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢投稿！收录标准：**能播、稳定优先**，我们会抓帧验内容 + 序号推进复测，假流、错标台不收。
+        **成人源一律不收**，投稿成人内容直接关闭。收录范围：央视、卫视、港澳台、新马华语台；外国台一般不收（HBO 等个别除外）。
+        短时效签名源（几小时就过期）请注明，不进公开静态单。
+  - type: input
+    id: channel
+    attributes:
+      label: 台名
+      placeholder: 如 山东卫视、TVB 星河
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 直播源链接
+      description: m3u8 / flv 等直链，一行一条；多条备线可写在补充说明
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: 地区 / 可播范围
+      description: 如 国内直连、需翻墙、仅某运营商
+      placeholder: 国内直连
+    validations:
+      required: true
+  - type: dropdown
+    id: tested
+    attributes:
+      label: 你实测过吗
+      options:
+        - 刚实测能播
+        - 之前能播，现在不确定
+        - 没测过，转发来的
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 补充说明
+      description: 来源、清晰度、是否带台标水印、备线链接等
