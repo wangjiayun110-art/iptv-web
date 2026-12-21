@@ -137,7 +137,7 @@
  {
   "name": "三立新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8",
-  "group": "港澳台",
+  "group": "港澳台（翻墙可看）",
   "logo": "iNews互动新闻台.svg",
   "sources": [
    "https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8"
@@ -156,19 +156,19 @@
  {
   "name": "东森新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
-  "group": "港澳台",
+  "group": "港澳台（翻墙可看）",
   "logo": "东森新闻.png"
  },
  {
   "name": "中视新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8",
-  "group": "港澳台",
+  "group": "港澳台（翻墙可看）",
   "logo": "中视新闻台.png"
  },
  {
   "name": "华视新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8",
-  "group": "港澳台",
+  "group": "港澳台（翻墙可看）",
   "logo": "华视.png",
   "sources": [
    "http://38.64.72.148/hls/modn/list/4025/playlist.m3u8"
@@ -177,7 +177,7 @@
  {
   "name": "民视新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
-  "group": "港澳台",
+  "group": "港澳台（翻墙可看）",
   "logo": "民视新闻台.png",
   "sources": [
    "http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8"
