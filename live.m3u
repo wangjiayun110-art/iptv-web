@@ -283,3 +283,27 @@ https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 https://hls.nntv.cn/nnlive/WLSH_24.m3u8
 #EXTINF:-1 tvg-id="文旅纪录" tvg-name="文旅纪录" tvg-logo="https://img.freetv.us.ci/%E6%96%87%E6%97%85%E7%BA%AA%E5%BD%95.svg" group-title="纪录片",文旅纪录
 https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://img.freetv.us.ci/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",北京卫视
+http://120.198.84.146:9901/tsfile/live/1063_1.m3u8
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://img.freetv.us.ci/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",大湾区卫视
+http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608917627
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://img.freetv.us.ci/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",宁夏卫视
+http://120.198.84.146:9901/tsfile/live/1056_1.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广东卫视
+http://120.198.84.146:9901/tsfile/live/1000_1.m3u8
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://img.freetv.us.ci/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",江西卫视
+http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://img.freetv.us.ci/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",辽宁卫视
+http://120.198.84.146:9901/tsfile/live/1055_1.m3u8
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://img.freetv.us.ci/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",重庆卫视
+http://120.198.84.146:9901/tsfile/live/1058_1.m3u8
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://img.freetv.us.ci/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",青海卫视
+http://120.198.84.146:9901/tsfile/live/1057_1.m3u8
+#EXTINF:-1 tvg-id="CCTV-5+ 体育赛事" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png" group-title="央视卫视",CCTV-5+ 体育赛事
+http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
+#EXTINF:-1 tvg-id="CCTV-4 欧洲" tvg-name="CCTV-4 欧洲" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 欧洲
+http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419
+#EXTINF:-1 tvg-id="CCTV-4 美洲" tvg-name="CCTV-4 美洲" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 美洲
+http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807416
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="" group-title="央视卫视",中国农林卫视
+http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=956904896
