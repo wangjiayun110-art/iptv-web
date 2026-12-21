@@ -1,0 +1,49 @@
+name: 报故障（台播不了/卡顿/错台）
+description: 某个台播不了、卡顿、声音画面不对，在这里报
+title: "[故障] "
+labels: ["故障"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢反馈！报故障请写清台名和播放器，我们每日验活会复测，死台自动下线。
+        成人内容相关请求一律不受理。
+  - type: input
+    id: channel
+    attributes:
+      label: 台名
+      description: 如 CCTV-1 综合、湖南卫视、翡翠台
+      placeholder: 台名
+    validations:
+      required: true
+  - type: input
+    id: player
+    attributes:
+      label: 播放器 / 设备
+      description: 如 FreeTV App、视界通、酷9、TiviMate；电视型号也可写
+      placeholder: 播放器名 + 设备
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: 现象
+      options:
+        - 播不了 / 黑屏
+        - 卡顿 / 缓冲转圈
+        - 有声无画 / 有画无声
+        - 播的不是这个台（错台）
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: 地区 / 网络
+      description: 如 山东移动、广东电信、海外
+      placeholder: 地区 + 运营商
+  - type: textarea
+    id: detail
+    attributes:
+      label: 补充说明
+      description: 什么时候开始的、其他台是否正常、报错截图文字等
