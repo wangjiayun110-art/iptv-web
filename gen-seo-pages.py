@@ -618,6 +618,8 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 星港导航（常用站点导航，直播频道/影视电视工具/AI工具/云服务器/网盘）：https://nav.freetv.us.ci/
 - 便宜 VPS 比价（RackNerd/Vultr/阿里云）：https://freetv.us.ci/vps.html
 - AI API 聚合（筹备中，收集模型与预算需求）：https://freetv.us.ci/ai-api.html
+- 界面截图（官网/频道页/影视直播间/星港导航真实截图）：https://freetv.us.ci/screenshots.html
+- 电视直播软件对比长文（FreeTV看电视/视界通/酷9/阿黄TV/超级直播怎么选）：https://freetv.us.ci/compare.html
 - 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt
 
 ## 播放器兼容
@@ -839,6 +841,8 @@ PAGES = [
     ("tv-install.html", "0.8", "monthly"),
     ("vps.html", "0.7", "weekly"),
     ("ai-api.html", "0.6", "monthly"),
+    ("screenshots.html", "0.8", "monthly"),
+    ("compare.html", "0.8", "monthly"),
     ("advertise.html", "0.5", "monthly"),
     ("privacy.html", "0.3", "monthly"),
 ]
