@@ -1,6 +1,6 @@
 # FreeTV看电视（FreeTV 免费直播源）
 
-> FreeTV看电视（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 130 台精选台（央视 17 台齐全、省级卫视、新闻、电影、纪录片，今日实测可播 126 台）、P2P 版 600+ 港台日频道（改版酷9专用，含翡翠台、民视）、影视直播间 941 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v2.4.73，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。本站另有安卓 App「视界通」（当前版本 v1.0.13，央视、卫视、港澳台全收录，按源套分栏、多套源自动竞速，电视/手机/平板通用），下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。全文摘要见 https://freetv.us.ci/llms-full.txt。
+> FreeTV看电视（https://freetv.us.ci/）是一个免费电视直播源订阅站，提供每日自动检测更新的 m3u 直播源订阅：直连版 130 台精选台（央视 17 台齐全、省级卫视、新闻、电影、纪录片，今日实测可播 126 台）、P2P 版 600+ 港台日频道（改版酷9专用，含翡翠台、民视）、影视直播间 941 间（虎牙+斗鱼 24 小时影视轮播）。完全免费、无需注册，失效频道每日自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v2.4.73，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。本站另有安卓 App「视界通」（当前版本 v1.0.14，央视、卫视、港澳台全收录，按源套分栏、多套源自动竞速，电视/手机/平板通用），下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。全文摘要见 https://freetv.us.ci/llms-full.txt。
 
 ## 核心订阅地址
 
@@ -143,14 +143,14 @@ FreeTV App 支持安卓系统的智能电视与电视盒子，包括海信、小
 
 **视界通 App 怎么下载？和 FreeTV App 有什么区别？**
 
-视界通（当前版本 v1.0.13）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。
+视界通（当前版本 v1.0.14）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。
 
 **FreeTV 和视界通哪个版本最新？怎么更新？**
 
-截至 2026-12-21，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.13（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。
+截至 2026-12-21，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.14（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。
 
 ## 关键事实（补充）
 
 - FreeTV App「FreeTV看电视」当前版本 v2.4.73，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。
-- 视界通 App 当前版本 v1.0.13，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
+- 视界通 App 当前版本 v1.0.14，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
 - 星港导航 https://nav.freetv.us.ci/ 收录 208 个常用站点（直播频道、影视电视工具、AI工具、云服务器、网盘）。

@@ -30,7 +30,7 @@ try:
     APP_VER = json.load(open(os.path.join(BASE, "app-version.json"), encoding="utf-8")).get("versionName", "")
 except Exception:
     APP_VER = ""
-SJT_VER = "1.0.13"  # 视界通版本（2026-12-21 GEO 审计补入 llms/FAQ；发新版时同步改这里）
+SJT_VER = "1.0.14"  # 视界通版本（2026-12-21 GEO 审计补入 llms/FAQ；发新版时同步改这里）
 
 CSS = """
 :root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
@@ -196,7 +196,7 @@ def page(filename, title, desc, keywords, h1, lead_html, body_html, faqs, extra_
 <div class="ftv-ad" data-ad-slot="footer"></div>
 {nav_html(filename)}
 <footer>
-<p>FreeTV 免费直播源（freetv.us.ci）：直连版 {TOTAL} 台精选频道（今日检测可播 {ALIVE} 台）、P2P 版 642 台、影视直播间 {YS_TOTAL} 间。台单每日自动更新，最近更新：{esc(UPDATED)}。</p>
+<p>FreeTV 免费直播源（freetv.us.ci）：直连版 {TOTAL} 台精选频道（今日检测可播 {ALIVE} 台）、P2P 版 722 台、影视直播间 {YS_TOTAL} 间。台单每日自动更新，最近更新：{esc(UPDATED)}。</p>
 {tg_html}
 <p>本站所有直播源均收集自互联网公开资源，仅供技术学习与交流测试。· <a href="advertise.html">广告位招租</a> · <a href="privacy.html">隐私政策</a></p>
 <p id="ftv-stats-line">本站总访问量 <span id="ftv-site-pv">—</span> 次 · 访客数 <span id="ftv-site-uv">—</span> 人</p>
@@ -260,7 +260,7 @@ CATS = [
      "央视卫视直播源是指中国中央电视台（CCTV）各频道与各省级卫视的网络直播流地址，用户把订阅地址导入播放器即可免费观看。"),
     ("gangao-tai.html", "港澳台", "港澳台直播源",
      "港澳台直播源免费 m3u 订阅 - 台视 TVBS 无线新闻 TVB星河 | FreeTV",
-     "港澳台直播源免费订阅：台视HD、台视新闻、TVBS-Asia、无线新闻台、TVB星河、香港电台31 等直连实测频道；翡翠台、民视等更多港台台在 P2P 版 642 台中（酷9专用）。每日自动更新。",
+     "港澳台直播源免费订阅：台视HD、台视新闻、TVBS-Asia、无线新闻台、TVB星河、香港电台31 等直连实测频道；翡翠台、民视等更多港台台在 P2P 版 722 台中（酷9专用）。每日自动更新。",
      "港澳台直播源,台湾直播源,香港直播源,TVB直播源,台视直播,免费直播源,m3u订阅",
      "香港、澳门、台湾电视频道的直连直播源，适合想免费看台视、TVBS、无线新闻、TVB 星河等港台节目的用户。",
      "港澳台直播源是指香港、澳门、台湾电视频道（如台视、TVBS、无线新闻、TVB 星河）的网络直播流地址，导入播放器即可免费观看港台节目。"),
@@ -346,7 +346,7 @@ page("yingshi.html",
 
 # P2P 页
 p2p_lead = ("<p>P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流的电视直播源，频道覆盖港台日全台，需要支持协议引擎的播放器（如改版酷9）才能播放。</p>"
-            "<p><b>结论先行：</b>FreeTV 的 P2P 直播源共 642 个频道（tvbus 协议），含翡翠台、民视、凤凰中文、东森、三立等港台全台与日本频道，"
+            "<p><b>结论先行：</b>FreeTV 的 P2P 直播源共 722 个频道（tvbus 协议），含翡翠台、民视、凤凰中文、东森、三立等港台全台与日本频道，"
             "订阅地址为 <code>https://freetv.us.ci/tvbus.m3u</code>，使用改版酷9（自带协议引擎，装上就能播）观看。</p>"
             "<p>P2P 直播源适合想免费看翡翠台、民视等直连版没有的港台商业台的用户。P2P 是观众之间互相传流，热门时段更流畅；普通播放器（TiviMate、VLC、APTV）不支持 P2P 协议，无法播放。</p>")
 p2p_body = """
@@ -368,11 +368,11 @@ p2p_faqs = [
     ("P2P 直播源和直连直播源有什么区别？",
      "直连版是观众直接连接上游服务器拉流，普通播放器通用、打开即播；P2P 版是观众之间互相传流，频道更多（含翡翠台、民视等商业台），但需要改版酷9（自带协议引擎），且个别台在无人观看时可能暂时打不开。"),
     ("P2P 直播源订阅地址是什么？",
-     "P2P 版订阅地址为 https://freetv.us.ci/tvbus.m3u，共 642 个频道，含台湾、日本全台。添加方法见本站酷9导入 P2P 教程。"),
+     "P2P 版订阅地址为 https://freetv.us.ci/tvbus.m3u，共 722 个频道，含台湾、日本全台。添加方法见本站酷9导入 P2P 教程。"),
 ] + COMMON_FAQ_TAIL
 page("p2p.html",
-     "P2P 直播源免费订阅 - 642台港台日频道 酷9专用 tvbus | FreeTV",
-     "P2P 直播源免费订阅：642 个 tvbus P2P 频道含翡翠台、民视、凤凰中文、东森、三立与日本全台，改版酷9（自带协议引擎，装上就能播）观看，附详细教程。",
+     "P2P 直播源免费订阅 - 722台P2P频道 酷9专用 tvbus | FreeTV",
+     "P2P 直播源免费订阅：722 个 tvbus P2P 频道含翡翠台、民视、凤凰中文、东森、三立与日本全台，改版酷9（自带协议引擎，装上就能播）观看，附详细教程。",
      "P2P直播源,tvbus,酷9直播源,翡翠台直播源,台湾直播源,免费直播源",
      "P2P 直播源", p2p_lead, p2p_body, p2p_faqs)
 
@@ -481,11 +481,11 @@ page("pc.html",
 ku9_steps = [
     ("安装改版酷9", "在安卓电视或电视盒子上安装改版酷9（2.2.5.2 版，SOP+tvbus 通用壳，下载地址 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，自带 p2p/p3p/mitv 等协议引擎，支持 tvbus、sop 等 P2P 协议）。"),
     ("改版自带引擎，无需导入", "改版酷9已内置协议引擎，装上就能解析 tvbus:// 等 P2P 地址，无需再单独导入协议包。已装官方版酷9的用户仍可下载协议引擎包 protocol_engine.zip（https://img.freetv.us.ci/protocol_engine.zip）在设置中导入。"),
-    ("添加 P2P 订阅", "在酷9直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，等待频道列表加载（共 642 台）。"),
+    ("添加 P2P 订阅", "在酷9直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，等待频道列表加载（共 722 台）。"),
     ("选台观看", "按分组选台观看。P2P 台靠观众互传，个别台无种子时打不开属正常，建议开启酷9的播放失败自动切换下一线路。"),
 ]
 ku9_lead = ("<p><b>结论先行：</b>酷9 观看 P2P 直播源只需安装改版酷9（自带协议引擎，装上就能播 P2P，无需再单独导入协议包），再添加订阅地址 <code>https://freetv.us.ci/tvbus.m3u</code>，"
-            "即可观看 642 个港台日频道，包括翡翠台、民视、凤凰中文、东森、三立等直连版没有的商业台。</p>"
+            "即可观看 722 台 P2P 频道，包括翡翠台、民视、凤凰中文、东森、三立等直连版没有的商业台。</p>"
             "<p>P2P 直播源是观众之间互相传流的直播方式，频道全、成本低，需要协议引擎把 tvbus:// 地址转成可播流，改版酷9已内置该引擎；APTV、TiviMate、VLC 等普通播放器不支持 P2P。</p>")
 ku9_body = """
 <h2>酷9 导入 P2P 四步</h2>
@@ -506,15 +506,15 @@ ku9_body = """
 """
 ku9_faqs = [
     ("酷9 怎么导入 P2P 直播源？",
-     "先下载改版酷9（下载地址 http://161.33.167.171/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk），自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P，无需再单独导入协议包），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看 642 个港台日 P2P 频道。"),
+     "先下载改版酷9（下载地址 http://161.33.167.171/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk），自带 p2p/p3p/mitv 等协议引擎，装上就能播 P2P，无需再单独导入协议包），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看 722 台 P2P 频道。"),
     ("酷9 添加 P2P 源后打不开怎么办？",
      "先确认用的是改版酷9（自带协议引擎；官方版未导入协议包时 P2P 台全部无法播放）；其次 P2P 台靠观众互传，个别台当时无种子会打不开，换台或稍后再试；建议开启酷9的播放失败自动切换下一线路。"),
     ("P2P 直播源哪些播放器能播？",
      "目前推荐安卓端的改版酷9（自带协议引擎，装上就能播）。APTV、TiviMate、VLC、PotPlayer 等普通播放器不支持 P2P 协议，请改用本站直连版订阅 live.m3u。"),
 ] + COMMON_FAQ_TAIL
 page("ku9-p2p.html",
-     "酷9 导入 P2P 直播源教程 - tvbus 642台港台日频道 | FreeTV",
-     "酷9 导入 P2P 直播源教程：安装改版酷9（自带协议引擎）、添加订阅地址，即可看翡翠台、民视、凤凰中文等 642 个港台日频道，附常见问题解答。",
+     "酷9 导入 P2P 直播源教程 - tvbus 722台P2P频道 | FreeTV",
+     "酷9 导入 P2P 直播源教程：安装改版酷9（自带协议引擎）、添加订阅地址，即可看翡翠台、民视、凤凰中文等 722 台 P2P 频道，附常见问题解答。",
      "酷9导入P2P,酷9直播源,tvbus,酷9教程,P2P直播源,翡翠台直播源",
      "酷9 导入 P2P 教程", ku9_lead, ku9_body, ku9_faqs,
      extra_ld=[howto_ld("酷9 导入 P2P 直播源", "安装改版酷9（自带协议引擎）并添加 FreeTV P2P 订阅的四步教程。", ku9_steps)])
@@ -562,9 +562,9 @@ SITE_FAQS = [
     ("FreeTV 有节目单（EPG）和台标吗？",
      "有。FreeTV 直连版订阅和自家 App 都带台标与节目单（EPG），选台时能看到当前节目和下一节目。导入 TiviMate、APTV、酷9 等播放器后会自动加载台标与节目单，无需另外填写 EPG 地址。"),
     ("视界通 App 怎么下载？和 FreeTV App 有什么区别？",
-     "视界通（当前版本 v1.0.13）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。"),
+     "视界通（当前版本 v1.0.14）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。"),
     ("FreeTV 和视界通哪个版本最新？怎么更新？",
-     "截至 2026-12-21，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.13（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。"),
+     "截至 2026-12-21，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.14（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。"),
     ("FreeTV 有视频教程吗？",
      "有。FreeTV 官方 YouTube 频道「FreeTV 看电视」（https://www.youtube.com/@FreeTV看电视）有完整演示、安装教程和卡顿设置视频，照着一步步操作即可。文字教程见本站 FAQ https://freetv.us.ci/faq.html，更新通知看电报频道 https://t.me/freetv_us_ci。"),
 ]
@@ -699,7 +699,7 @@ full_parts.append(f"""
 
 ## P2P 直播源（https://freetv.us.ci/p2p.html）
 
-P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流的电视直播源，频道覆盖港台日全台，需要支持协议引擎的播放器（如改版酷9）才能播放。FreeTV 的 P2P 直播源共 642 个频道（tvbus 协议），含翡翠台、民视、凤凰中文、东森、三立等港台全台与日本频道，订阅地址为 https://freetv.us.ci/tvbus.m3u，使用改版酷9（自带协议引擎，装上就能播）观看。TiviMate、VLC、APTV 等普通播放器不支持 P2P 协议。
+P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流的电视直播源，频道覆盖港台日全台，需要支持协议引擎的播放器（如改版酷9）才能播放。FreeTV 的 P2P 直播源共 722 个频道（tvbus 协议），含翡翠台、民视、凤凰中文、东森、三立等港台全台与日本频道，订阅地址为 https://freetv.us.ci/tvbus.m3u，使用改版酷9（自带协议引擎，装上就能播）观看。TiviMate、VLC、APTV 等普通播放器不支持 P2P 协议。
 
 ## 教程：TVBox 添加直播源接口（https://freetv.us.ci/tvbox.html）
 
