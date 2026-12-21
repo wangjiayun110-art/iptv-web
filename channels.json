@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21 07:02",
- "total": 130,
- "alive": 126,
+ "updated": "2026-12-21 08:40",
+ "total": 136,
+ "alive": 132,
  "channels": [
   {
    "group": "央视卫视",
@@ -356,6 +356,78 @@
    "alive_urls": [
     "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
     "http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8"
+   ]
+  },
+  {
+   "name": "三立新闻（翻墙）",
+   "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8",
+   "group": "港澳台",
+   "logo": "https://img.freetv.us.ci/iNews%E4%BA%92%E5%8A%A8%E6%96%B0%E9%97%BB%E5%8F%B0.svg",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "中天新闻（翻墙）",
+   "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
+   "group": "港澳台",
+   "logo": "https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "东森新闻（翻墙）",
+   "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
+   "group": "港澳台",
+   "logo": "https://img.freetv.us.ci/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "中视新闻（翻墙）",
+   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8",
+   "group": "港澳台",
+   "logo": "https://img.freetv.us.ci/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "华视新闻（翻墙）",
+   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8",
+   "group": "港澳台",
+   "logo": "https://img.freetv.us.ci/%E5%8D%8E%E8%A7%86.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "民视新闻（翻墙）",
+   "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
+   "group": "港澳台",
+   "logo": "https://img.freetv.us.ci/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8"
    ]
   },
   {

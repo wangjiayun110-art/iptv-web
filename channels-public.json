@@ -184,6 +184,42 @@
   ]
  },
  {
+  "name": "三立新闻（翻墙）",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8",
+  "group": "港澳台",
+  "logo": "iNews互动新闻台.svg"
+ },
+ {
+  "name": "中天新闻（翻墙）",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8",
+  "group": "港澳台",
+  "logo": "中天新闻.png"
+ },
+ {
+  "name": "东森新闻（翻墙）",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
+  "group": "港澳台",
+  "logo": "东森新闻.png"
+ },
+ {
+  "name": "中视新闻（翻墙）",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8",
+  "group": "港澳台",
+  "logo": "中视新闻台.png"
+ },
+ {
+  "name": "华视新闻（翻墙）",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8",
+  "group": "港澳台",
+  "logo": "华视.png"
+ },
+ {
+  "name": "民视新闻（翻墙）",
+  "url": "https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8",
+  "group": "港澳台",
+  "logo": "民视新闻台.png"
+ },
+ {
   "name": "TVBS新闻",
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8",
   "group": "港澳台",
