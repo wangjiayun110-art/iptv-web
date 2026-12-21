@@ -13,7 +13,7 @@ AUTO = "/home/ubuntu/freetv-auto"
 LOGDIR = os.path.join(AUTO, "logs")
 DRY = "--dry-run" in sys.argv
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
-EPG = "https://epg.112114.xyz/pp.xml"
+EPG = "https://freetv.us.ci/epg.xml"
 LOGO_BASE = "https://img.freetv.us.ci/"
 IP_RE = re.compile(r"^https?://\d{1,3}(\.\d{1,3}){3}[:/]")
 
@@ -334,6 +334,12 @@ def main():
     except Exception as e:
         status["tvbox_synced"] = f"failed: {e}"
         log("tvbox sync failed:", e)
+
+    # 5c) EPG 节目单刷新（失败不中断，旧 epg.xml 保留）
+    r = subprocess.run(["python3", "gen-epg.py"], cwd=REPO, capture_output=True, text=True, timeout=180)
+    status["epg_ok"] = r.returncode == 0
+    if r.returncode != 0:
+        log("epg failed:", r.stderr[-300:])
 
     # 6) SEO 刷新（失败不中断）
     r = subprocess.run(["python3", "gen-seo-pages.py"], cwd=REPO, capture_output=True, text=True, timeout=300)
