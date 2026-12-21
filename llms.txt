@@ -153,4 +153,4 @@ FreeTV App 支持安卓系统的智能电视与电视盒子，包括海信、小
 
 - FreeTV App「FreeTV看电视」当前版本 v2.4.73，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。
 - 视界通 App 当前版本 v1.0.13，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
-- 星港导航 https://nav.freetv.us.ci/ 收录 186 个常用站点（直播频道、影视电视工具、AI工具、云服务器、网盘）。
+- 星港导航 https://nav.freetv.us.ci/ 收录 208 个常用站点（直播频道、影视电视工具、AI工具、云服务器、网盘）。

@@ -656,6 +656,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 视界通 App 当前版本 v{SJT_VER}，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
 - 直连版只收录逐台实测可播的频道，宁可台少也不放死台；假流（静态推广画面、片段循环）发布前剔除。
 - 本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。
+- 星港导航 https://nav.freetv.us.ci/ 收录 208 个常用站点（直播频道、影视电视工具、AI工具、云服务器、网盘）。
 """
 open(os.path.join(BASE, "llms.txt"), "w", encoding="utf-8").write(llms)
 print("wrote llms.txt")
