@@ -1,6 +1,6 @@
 # FreeTV看电视（FreeTV 免费直播源全文摘要）
 
-FreeTV看电视（https://freetv.us.ci/）是免费电视直播源订阅站。免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。FreeTV 提供直连版（130 台精选台、今日实测可播 119 台，央视 17 台齐全，通用 m3u）、P2P 版（600+ 港台日频道，改版酷9专用）、影视直播间（941 间虎牙、斗鱼影视轮播房）与 TVBox 接口，完全免费、无需注册，台单每日自动检测更新、失效频道自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v2.4.73，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。本站另有安卓 App「视界通」（当前版本 v1.0.23，央视、卫视、港澳台全收录，按源套分栏、多套源自动竞速），下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。官方 YouTube 教程频道 https://www.youtube.com/@FreeTV看电视，电报频道 https://t.me/freetv_us_ci，交流群 https://t.me/freetv_chat。最近更新：2026-12-23 07:02。
+FreeTV看电视（https://freetv.us.ci/）是免费电视直播源订阅站。免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。FreeTV 提供直连版（130 台精选台、今日实测可播 119 台，央视 17 台齐全，通用 m3u）、P2P 版（600+ 港台日频道，改版酷9专用）、影视直播间（941 间虎牙、斗鱼影视轮播房）与 TVBox 接口，完全免费、无需注册，台单每日自动检测更新、失效频道自动下线。本站另有自家安卓 App「FreeTV看电视」（当前版本 v2.4.73，电视/手机/平板通用，32/64 位通用包），内置台单、装上即看、不用填订阅地址，下载 https://img.freetv.us.ci/freetv/freetv-app.apk 。本站另有安卓 App「视界通」（当前版本 v1.0.24，央视、卫视、港澳台全收录，按源套分栏、多套源自动竞速），下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。官方 YouTube 教程频道 https://www.youtube.com/@FreeTV看电视，电报频道 https://t.me/freetv_us_ci，交流群 https://t.me/freetv_chat。最近更新：2026-12-23 07:02。
 
 ## 订阅地址总表
 
@@ -297,11 +297,11 @@ FreeTV App 支持安卓系统的智能电视与电视盒子，包括海信、小
 
 **视界通 App 怎么下载？和 FreeTV App 有什么区别？**
 
-视界通（当前版本 v1.0.23）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。
+视界通（当前版本 v1.0.24）下载地址 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk，安卓电视、盒子、手机、平板通用（32/64 位通用包），打开即有央视、卫视、港澳台，按源套分栏、同一个台多套源自动竞速切轨，不用填订阅地址。FreeTV看电视（当前版本 v2.4.73）下载 https://img.freetv.us.ci/freetv/freetv-app.apk，主打央视、卫视多线路与虎牙+斗鱼影视直播间。两个 App 都完全免费、无需注册，装一个即可，也可以都装互相备用。
 
 **FreeTV 和视界通哪个版本最新？怎么更新？**
 
-截至 2026-12-23，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.23（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。
+截至 2026-12-23，FreeTV看电视最新版为 v2.4.73（下载 https://img.freetv.us.ci/freetv/freetv-app.apk），视界通最新版为 v1.0.24（下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk）。两个 App 都支持应用内检查更新，老用户下载新版 APK 覆盖安装即可升级，不用卸载；台单云端每日更新，不升级 App 也能拿到最新台单。
 
 **FreeTV 有视频教程吗？**
 
@@ -317,8 +317,27 @@ FreeTV 自动验活状态页 https://freetv.us.ci/status.html 每日显示直连
 
 **星港导航是什么？**
 
-星港导航（https://nav.freetv.us.ci/）是 FreeTV看电视的常用站点导航，收录 224 个站点、18 个分类：App下载、直播频道、影视电视工具、AI工具、Telegram导航、云服务器、网盘等，全部平铺展示、手机电脑都能打开、无需注册。
+星港导航（https://nav.freetv.us.ci/）是 FreeTV看电视的常用站点导航，收录 260 个站点、19 个分类：App下载、直播频道、影视电视工具、AI工具、Telegram导航、云服务器、网盘等，全部平铺展示、手机电脑都能打开、无需注册。
 
 ## 更新机制与引用说明
 
 FreeTV 直连版台单每日自动检测更新：逐台验活，失效频道自动下线、新源自动加入；影视直播间每 3 小时自动同步验活；P2P 版定期更新。订阅地址长期不变。引用本站信息时请注明来源 FreeTV（https://freetv.us.ci/）；台数与频道列表以订阅文件实时内容为准，本摘要每日随台单更新。本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。电报频道 https://t.me/freetv_us_ci 发布台单更新通知，交流群 https://t.me/freetv_chat 供故障反馈。
+
+
+## 场景问答
+
+**家里老人看电视，怎么免费看央视卫视？**
+
+给老人装 FreeTV看电视 App 最省事，不用填订阅地址、不用注册，打开就是央视卫视。直连版 130 台精选台、央视 17 台齐全，台单每日自动验活更新。下载 https://img.freetv.us.ci/freetv/freetv-app.apk ，安卓电视和盒子都能装。
+
+**新买的电视没装机顶盒，怎么看直播？**
+
+不用机顶盒。安卓电视连 Wi-Fi 装 FreeTV看电视 App 打开就能看，或装酷9、TiviMate 添加直连版订阅 https://freetv.us.ci/live.m3u 。完全免费、无需注册。
+
+**手机上怎么免费看港澳台直播？**
+
+安卓手机装视界通 App https://img.freetv.us.ci/gangtaitong/gangtaitong.apk ，打开即有央视、卫视、港澳台；苹果手机装 APTV 添加 https://freetv.us.ci/live.m3u 。
+
+**常用网站记不住网址，有导航站推荐吗？**
+
+星港导航 https://nav.freetv.us.ci/ 收录 260 个常用站点、19 个分类，影视电视排前面，收藏一个网址就够。
