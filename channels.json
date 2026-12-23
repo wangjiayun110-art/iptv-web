@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 19:30",
- "total": 135,
- "alive": 124,
+ "updated": "2026-12-23 21:30",
+ "total": 146,
+ "alive": 134,
  "channels": [
   {
    "group": "央视卫视",
@@ -292,15 +292,18 @@
    "logo": "https://img.freetv.us.ci/%E4%B8%AD%E5%A4%A9%E6%96%B0%E9%97%BB.png",
    "sources": [
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
-    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8"
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8",
+    "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8"
    ],
    "alive": true,
    "alive_sources": [
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+    "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8"
    ],
    "alive_urls": [
     "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+    "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8"
    ]
   },
   {
@@ -325,10 +328,12 @@
    "group": "港澳台",
    "url": "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E4%B8%9C%E6%A3%AE%E7%94%B5%E5%BD%B1.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8"
+   ]
   },
   {
    "name": "中视新闻",
@@ -1599,9 +1604,11 @@
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
-   "alive": false,
+   "alive": true,
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
+   ]
   },
   {
    "group": "电影",
@@ -1786,6 +1793,132 @@
    "alive_urls": [
     "http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed"
    ]
+  },
+  {
+   "group": "港澳台",
+   "name": "东森超视",
+   "url": "http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "东森美洲",
+   "url": "http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "http://38.64.72.148:80/hls/modn/list/2015/chunklist1.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "东森洋片台",
+   "url": "http://45.192.97.170:8880/play/153416.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "http://45.192.97.170:8880/play/153416.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "美亞電影台",
+   "url": "https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "RTM TV2",
+   "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2",
+   "logo": "",
+   "alive": false,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": []
+  },
+  {
+   "group": "港澳台",
+   "name": "Okey",
+   "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
+   "logo": "",
+   "alive": false,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": []
+  },
+  {
+   "group": "港澳台（翻墙可看）",
+   "name": "新加坡Channel 8",
+   "url": "https://cdn.qd.je/163189/ch8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://cdn.qd.je/163189/ch8"
+   ]
+  },
+  {
+   "group": "港澳台（翻墙可看）",
+   "name": "新加坡Channel U",
+   "url": "https://cdn.qd.je/163189/chu",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://cdn.qd.je/163189/chu"
+   ]
+  },
+  {
+   "group": "港澳台（翻墙可看）",
+   "name": "澳门资讯",
+   "url": "https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台（翻墙可看）",
+   "name": "澳视澳门",
+   "url": "https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台（翻墙可看）",
+   "name": "耀才财经",
+   "url": "https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8",
+   "logo": "",
+   "alive": false,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": []
   }
  ]
 }
