@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 21:37",
+ "updated": "2026-12-23 21:43",
  "total": 146,
- "alive": 129,
+ "alive": 128,
  "channels": [
   {
    "group": "央视卫视",
@@ -1566,11 +1566,9 @@
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
-   "alive": true,
+   "alive": false,
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
