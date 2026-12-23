@@ -1,6 +1,6 @@
 {
-  "listVersion": 1797980553,
-  "generatedAt": 1797980553,
+  "listVersion": 1797998591,
+  "generatedAt": 1797998591,
   "keyVersion": 87,
   "minKeyVersion": 39,
   "files": {
@@ -767,6 +767,14 @@
     "yingshi.vc87.enc.json": {
       "sha256": "280c438be49966337e53a4cf5e97151e033363ca1ed6744ad0eb3d79f206326f",
       "bytes": 120197
+    },
+    "p2p.vc87.enc.json": {
+      "sha256": "72ff11aa42b1ce25d42402e446428ceb7c5d89c5c87f4cd4de6ff75706964d26",
+      "bytes": 175161
+    },
+    "radio.vc87.enc.json": {
+      "sha256": "d930d1c25108a49d80e6dc8e5b1485d8a3c33214925a09738eb82f1b198e9b04",
+      "bytes": 2137
     }
   }
 }
