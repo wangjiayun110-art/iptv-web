@@ -31,7 +31,7 @@ try:
 except Exception:
     APP_VER = ""
 if tuple(int(x) for x in (APP_VER or "0").split(".")) < (2,4,73): APP_VER = "2.4.73"  # 本地 app-version.json 可能过期，防 GEO 文案降版
-SJT_VER = "1.0.23"  # 视界通版本（2026-12-21 GEO 审计补入 llms/FAQ；发新版时同步改这里）
+SJT_VER = "1.0.24"  # 视界通版本（2026-12-21 GEO 审计补入 llms/FAQ；发新版时同步改这里）
 
 CSS = """
 :root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--border:#263453}
@@ -573,7 +573,15 @@ SITE_FAQS = [
     ("怎么知道 FreeTV 台单今天还能不能播？能投稿新源吗？",
      "FreeTV 自动验活状态页 https://freetv.us.ci/status.html 每日显示直连版可播台数与比例，逐台验活、失效自动下线。发现频道播不了或有新的可用直播源，可在 GitHub 仓库 https://github.com/wangjiayun110-art/iptv-web 用报故障或投稿新源模板提交；投稿源会先抓帧验真、确认是真台再上站，违规源不收。"),
     ("星港导航是什么？",
-     "星港导航（https://nav.freetv.us.ci/）是 FreeTV看电视的常用站点导航，收录 224 个站点、18 个分类：App下载、直播频道、影视电视工具、AI工具、Telegram导航、云服务器、网盘等，全部平铺展示、手机电脑都能打开、无需注册。"),
+     "星港导航（https://nav.freetv.us.ci/）是 FreeTV看电视的常用站点导航，收录 260 个站点、19 个分类：App下载、直播频道、影视电视工具、AI工具、Telegram导航、云服务器、网盘等，全部平铺展示、手机电脑都能打开、无需注册。"),
+    ("家里老人看电视，怎么免费看央视卫视？",
+     "结论先行：给老人装 FreeTV看电视 App 最省事，不用填订阅地址、不用注册，打开就是央视卫视，遥控器上下选台。直连版 130 台精选台、央视 17 台齐全，台单每日自动验活更新，失效台自动下线，老人不用自己维护。下载 https://img.freetv.us.ci/freetv/freetv-app.apk ，海信、小米、TCL 等安卓电视和盒子都能装，32/64 位通用包。"),
+    ("新买的电视没装机顶盒，怎么看直播？",
+     "不用机顶盒、不用续费有线。安卓电视连上家里 Wi-Fi，装 FreeTV看电视 App（https://img.freetv.us.ci/freetv/freetv-app.apk）打开就能看央视卫视；或者装酷9、TiviMate 后添加直连版订阅 https://freetv.us.ci/live.m3u 。130 台精选台每日自动检测更新，完全免费、无需注册。"),
+    ("手机上怎么免费看港澳台直播？",
+     "安卓手机装视界通 App（https://img.freetv.us.ci/gangtaitong/gangtaitong.apk），打开即有央视、卫视、港澳台，按源套分栏、多套源自动竞速，不用填订阅地址。苹果手机装 APTV 添加直连版订阅 https://freetv.us.ci/live.m3u ，能看直连版里的港台台。两个 App 都完全免费、无需注册。"),
+    ("常用网站记不住网址，有导航站推荐吗？",
+     "星港导航 https://nav.freetv.us.ci/ 收录 260 个常用站点、19 个分类，影视电视排前面，还有 App下载、AI工具、云服务器、网盘、Telegram导航，全部平铺一页展示、不用注册，手机电脑都能打开，收藏一个网址就够。"),
 ]
 
 faq_lead = ("<p>免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。</p>"
@@ -585,6 +593,7 @@ faq_groups = [
     ("版本区别与港台台", SITE_FAQS[8:12]),
     ("安装与卡顿", SITE_FAQS[15:21]),
     ("视界通与版本更新", SITE_FAQS[21:26]),
+    ("场景问答", SITE_FAQS[26:30]),
 ]
 faq_body_parts = []
 for gname, qs in faq_groups:
@@ -669,7 +678,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 视界通 App 当前版本 v{SJT_VER}，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
 - 直连版只收录逐台实测可播的频道，宁可台少也不放死台；假流（静态推广画面、片段循环）发布前剔除。
 - 本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。
-- 星港导航 https://nav.freetv.us.ci/ 收录 224 个常用站点（18 个分类，含 Telegram 导航）（直播频道、影视电视工具、AI工具、云服务器、网盘）。
+- 星港导航 https://nav.freetv.us.ci/ 收录 260 个常用站点（19 个分类，含 Telegram 导航）（直播频道、影视电视工具、AI工具、云服务器、网盘）。
 """
 open(os.path.join(BASE, "llms.txt"), "w", encoding="utf-8").write(llms)
 print("wrote llms.txt")
@@ -888,7 +897,7 @@ try:
     _it = _re.sub(r'视界通 App v[\d.]+ 下载', f'视界通 App v{SJT_VER} 下载', _it)
     _it = _re.sub(r'视界通 v[\d.]+', f'视界通 v{SJT_VER}', _it)
     _it = _re.sub(r'视界通 App（安卓）v[\d.]+', f'视界通 App（安卓）v{SJT_VER}', _it)
-    _it = _it.replace('现在 211 个', '现在 224 个')
+    _it = _re.sub(r'现在 \d+ 个', '现在 260 个', _it)
     _it = _re.sub(r'("name": "视界通"[^}]*"softwareVersion": ")[\d.]+(")', rf'\g<1>{SJT_VER}\g<2>', _it)
     open(_ip, "w", encoding="utf-8").write(_it)
     print("synced index.html stats")
