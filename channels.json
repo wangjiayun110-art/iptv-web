@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 16:56",
- "total": 131,
- "alive": 122,
+ "updated": "2026-12-23 19:30",
+ "total": 135,
+ "alive": 124,
  "channels": [
   {
    "group": "央视卫视",
@@ -305,13 +305,18 @@
   },
   {
    "name": "东森新闻",
-   "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
-   "group": "港澳台（翻墙可看）",
+   "url": "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef",
+   "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E4%B8%9C%E6%A3%AE%E6%96%B0%E9%97%BB.png",
+   "sources": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8"
+   ],
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "alive_sources": [
+    "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8"
+   ],
    "alive_urls": [
+    "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef",
     "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8"
    ]
   },
@@ -320,12 +325,10 @@
    "group": "港澳台",
    "url": "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E4%B8%9C%E6%A3%AE%E7%94%B5%E5%BD%B1.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "name": "中视新闻",
@@ -379,15 +382,18 @@
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/TVBSNews%E6%96%B0%E9%97%BB%E5%8F%B0.svg",
    "sources": [
-    "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8"
+    "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8",
+    "http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d"
    ],
    "alive": true,
    "alive_sources": [
-    "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8"
+    "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8",
+    "http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d"
    ],
    "alive_urls": [
     "https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8",
-    "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8"
+    "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8",
+    "http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d"
    ]
   },
   {
@@ -1593,11 +1599,9 @@
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
-   "alive": true,
+   "alive": false,
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
@@ -1734,6 +1738,54 @@
    "sources": [],
    "alive_sources": [],
    "alive_urls": []
+  },
+  {
+   "name": "年代新闻",
+   "group": "港澳台",
+   "url": "http://50.7.38.210:8072/niandainews_twn/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/%E5%B9%B4%E4%BB%A3%E6%96%B0%E9%97%BB.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "http://50.7.38.210:8072/niandainews_twn/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "八大第一",
+   "group": "港澳台",
+   "url": "http://50.7.38.210:8072/badafirst/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/%E5%85%AB%E5%A4%A7%E7%AC%AC%E4%B8%80.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "http://50.7.38.210:8072/badafirst/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "八大戏剧",
+   "group": "港澳台",
+   "url": "http://50.7.38.210:8072/badadrama/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/%E5%85%AB%E5%A4%A7%E6%88%8F%E5%89%A7.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "http://50.7.38.210:8072/badadrama/playlist.m3u8"
+   ]
+  },
+  {
+   "name": "公视",
+   "group": "港澳台",
+   "url": "http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed",
+   "logo": "https://img.freetv.us.ci/%E5%85%AC%E8%A7%86.png",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed"
+   ]
   }
  ]
 }

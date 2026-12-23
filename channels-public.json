@@ -156,9 +156,12 @@
  },
  {
   "name": "东森新闻",
-  "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
-  "group": "港澳台（翻墙可看）",
-  "logo": "东森新闻.png"
+  "url": "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef",
+  "group": "港澳台",
+  "logo": "东森新闻.png",
+  "sources": [
+   "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8"
+  ]
  },
  {
   "name": "东森电影",
@@ -196,7 +199,8 @@
   "group": "港澳台",
   "logo": "TVBSNews新闻台.svg",
   "sources": [
-   "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8"
+   "http://38.64.72.148/hls/modn/list/4027/playlist.m3u8",
+   "http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d"
   ]
  },
  {
@@ -906,5 +910,29 @@
   "name": "中国农林卫视",
   "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=956904896",
   "logo": ""
+ },
+ {
+  "name": "年代新闻",
+  "group": "港澳台",
+  "url": "http://50.7.38.210:8072/niandainews_twn/playlist.m3u8",
+  "logo": "年代新闻.png"
+ },
+ {
+  "name": "八大第一",
+  "group": "港澳台",
+  "url": "http://50.7.38.210:8072/badafirst/playlist.m3u8",
+  "logo": "八大第一.png"
+ },
+ {
+  "name": "八大戏剧",
+  "group": "港澳台",
+  "url": "http://50.7.38.210:8072/badadrama/playlist.m3u8",
+  "logo": "八大戏剧.png"
+ },
+ {
+  "name": "公视",
+  "group": "港澳台",
+  "url": "http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed",
+  "logo": "公视.png"
  }
 ]
