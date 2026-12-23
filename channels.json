@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 21:30",
+ "updated": "2026-12-23 21:37",
  "total": 146,
- "alive": 134,
+ "alive": 129,
  "channels": [
   {
    "group": "央视卫视",
@@ -584,13 +584,9 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8"
    ],
-   "alive": true,
-   "alive_sources": [
-    "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8"
-   ],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8"
-   ]
+   "alive": false,
+   "alive_sources": [],
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -600,13 +596,9 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8"
    ],
-   "alive": true,
-   "alive_sources": [
-    "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8"
-   ],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8"
-   ]
+   "alive": false,
+   "alive_sources": [],
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -958,13 +950,9 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8"
    ],
-   "alive": true,
-   "alive_sources": [
-    "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8"
-   ],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8"
-   ]
+   "alive": false,
+   "alive_sources": [],
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1213,13 +1201,9 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8"
    ],
-   "alive": true,
-   "alive_sources": [
-    "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8"
-   ],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8"
-   ]
+   "alive": false,
+   "alive_sources": [],
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1311,13 +1295,9 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8"
    ],
-   "alive": true,
-   "alive_sources": [
-    "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8"
-   ],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8"
-   ]
+   "alive": false,
+   "alive_sources": [],
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1327,13 +1307,9 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8"
    ],
-   "alive": true,
-   "alive_sources": [
-    "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8"
-   ],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8"
-   ]
+   "alive": false,
+   "alive_sources": [],
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1709,12 +1685,10 @@
    "name": "CCTV-5+ 体育赛事",
    "url": "http://120.198.84.146:9901/tsfile/live/1005_1.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1005_1.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1847,20 +1821,24 @@
    "name": "RTM TV2",
    "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2",
    "logo": "",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2"
+   ]
   },
   {
    "group": "港澳台",
    "name": "Okey",
    "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
    "logo": "",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3"
+   ]
   },
   {
    "group": "港澳台（翻墙可看）",
