@@ -53,6 +53,7 @@ https://freetv.us.ci/tvbox.json
 - [M3U 在线编辑器](https://freetv.us.ci/m3u-editor.html)：台单合并、去重、改台名分组，导出 m3u/txt
 - [电视安装助手](https://freetv.us.ci/tv-install.html)：海信/小米/TCL/创维等品牌装直播软件步骤
 - [直播源检测](https://freetv.us.ci/checker.html)：在线测 m3u 能不能播、分辨率码率
+- 直播源扫描：批量测活、去重、导出可用单 https://freetv.us.ci/checker.html
 - [订阅生成器](https://freetv.us.ci/generator.html) · [格式转换](https://freetv.us.ci/convert.html) · [台标下载](https://freetv.us.ci/logos.html)
 - [便宜 VPS 比价](https://freetv.us.ci/vps.html)：RackNerd / Vultr / 阿里云配置价格续费对比（购买链接含推广返佣，不影响你的价格）
 
