@@ -101,7 +101,8 @@
   "sources": [
    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
    "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv"
   ]
  },
  {
@@ -158,6 +159,12 @@
   "url": "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8",
   "group": "港澳台（翻墙可看）",
   "logo": "东森新闻.png"
+ },
+ {
+  "name": "东森电影",
+  "group": "港澳台",
+  "url": "https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8",
+  "logo": "东森电影.png"
  },
  {
   "name": "中视新闻",
