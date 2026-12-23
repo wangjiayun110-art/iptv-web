@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 21:43",
+ "updated": "2026-12-24 07:03",
  "total": 146,
- "alive": 128,
+ "alive": 126,
  "channels": [
   {
    "group": "央视卫视",
@@ -160,12 +160,10 @@
    "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/TVBEntertainment.svg",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "name": "TVB星河",
@@ -512,12 +510,10 @@
    "url": "http://120.198.84.146:9901/tsfile/live/1053_1.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://120.198.84.146:9901/tsfile/live/1053_1.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "name": "凤凰资讯",
@@ -1566,9 +1562,11 @@
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
-   "alive": false,
+   "alive": true,
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8"
+   ]
   },
   {
    "group": "电影",
@@ -1578,11 +1576,9 @@
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
-   "alive": true,
+   "alive": false,
    "alive_sources": [],
-   "alive_urls": [
-    "https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
