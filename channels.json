@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 07:03",
+ "updated": "2026-12-25 07:04",
  "total": 146,
- "alive": 126,
+ "alive": 140,
  "channels": [
   {
    "group": "央视卫视",
@@ -32,12 +32,10 @@
    "name": "RHK 31",
    "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
    "logo": "https://img.freetv.us.ci/RHK31.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -56,12 +54,10 @@
    "name": "文旅纪录",
    "url": "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8",
    "logo": "https://img.freetv.us.ci/%E6%96%87%E6%97%85%E7%BA%AA%E5%BD%95.svg",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "纪录片",
@@ -120,9 +116,12 @@
     "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
+   ],
    "alive_urls": [
-    "http://91.226.96.110:5555/TTV/index.m3u8"
+    "http://91.226.96.110:5555/TTV/index.m3u8",
+    "https://iptv.yang-1989.xyz/tw/b3678y.m3u8"
    ]
   },
   {
@@ -160,10 +159,12 @@
    "url": "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/TVBEntertainment.svg",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8"
+   ]
   },
   {
    "name": "TVB星河",
@@ -195,12 +196,14 @@
    ],
    "alive": true,
    "alive_sources": [
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
     "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv"
    ],
    "alive_urls": [
     "https://cdn3.indevs.in/stream/tvb/fct/",
+    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
     "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv"
@@ -296,11 +299,13 @@
    "alive": true,
    "alive_sources": [
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8",
     "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8"
    ],
    "alive_urls": [
     "http://38.64.72.148/hls/modn/list/4010/playlist.m3u8",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+    "https://iptv.yang-1989.xyz/tw/6ded2c.m3u8",
     "https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8"
    ]
   },
@@ -510,10 +515,12 @@
    "url": "http://120.198.84.146:9901/tsfile/live/1053_1.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://120.198.84.146:9901/tsfile/live/1053_1.m3u8"
+   ]
   },
   {
    "name": "凤凰资讯",
@@ -567,10 +574,12 @@
    "name": "江苏卫视",
    "url": "http://113.98.11.46:3000/623899368",
    "logo": "https://img.freetv.us.ci/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://113.98.11.46:3000/623899368"
+   ]
   },
   {
    "group": "央视卫视",
@@ -580,9 +589,14 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8"
+   ],
+   "alive_urls": [
+    "http://116.237.170.51:7788/630287636",
+    "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
@@ -592,9 +606,14 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8"
+   ],
+   "alive_urls": [
+    "http://116.237.170.51:7788/608831231",
+    "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
@@ -814,11 +833,13 @@
    "alive": true,
    "alive_sources": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
+    "http://8.137.121.66:20241/609154353",
     "http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0"
    ],
    "alive_urls": [
     "http://175.24.134.198:1234/609154353",
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
+    "http://8.137.121.66:20241/609154353",
     "http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   },
@@ -909,10 +930,12 @@
    "name": "湖北卫视",
    "url": "http://116.237.170.51:7788/947472496",
    "logo": "https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://116.237.170.51:7788/947472496"
+   ]
   },
   {
    "group": "央视卫视",
@@ -946,9 +969,14 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8"
+   ],
+   "alive_urls": [
+    "http://175.24.134.198:1234/738910914",
+    "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
@@ -975,6 +1003,7 @@
     "http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
    ],
    "alive_urls": [
+    "http://116.237.170.51:7788/783847495",
     "http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   },
@@ -1054,11 +1083,13 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
    ],
    "alive_urls": [
     "https://cdn3.indevs.in/stream/tvb/mzt/",
-    "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
    ]
   },
   {
@@ -1111,12 +1142,9 @@
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/ccm/",
-    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
+    "https://cdn3.indevs.in/stream/live/ccm/"
    ]
   },
   {
@@ -1172,10 +1200,12 @@
    "name": "海南卫视",
    "url": "http://175.24.134.198:1234/947472502",
    "logo": "https://img.freetv.us.ci/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://175.24.134.198:1234/947472502"
+   ]
   },
   {
    "group": "央视卫视",
@@ -1197,19 +1227,26 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8"
+   ],
+   "alive_urls": [
+    "http://175.24.134.198:1234/630291707",
+    "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
    "name": "吉林卫视",
    "url": "http://175.24.134.198:1234/947472500",
    "logo": "https://img.freetv.us.ci/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://175.24.134.198:1234/947472500"
+   ]
   },
   {
    "name": "黑龙江卫视",
@@ -1220,12 +1257,9 @@
     "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8",
-    "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8"
    ]
   },
   {
@@ -1278,9 +1312,12 @@
     "http://113.195.172.192:1808/hls/207/index.m3u8"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "http://113.195.172.192:1808/hls/207/index.m3u8"
+   ],
    "alive_urls": [
-    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+    "http://113.195.172.192:1808/hls/207/index.m3u8"
    ]
   },
   {
@@ -1291,9 +1328,14 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8"
+   ],
+   "alive_urls": [
+    "http://175.24.134.198:1234/738910535",
+    "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
@@ -1303,9 +1345,14 @@
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8"
+   ],
+   "alive_urls": [
+    "http://175.24.134.198:1234/947472506",
+    "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
@@ -1351,9 +1398,14 @@
    "sources": [
     "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608917627"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608917627"
+   ],
+   "alive_urls": [
+    "http://116.237.170.51:7788/608917627",
+    "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608917627"
+   ]
   },
   {
    "group": "央视卫视",
@@ -1461,12 +1513,10 @@
    "name": "烟台新闻综合",
    "url": "http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8",
    "logo": "https://img.freetv.us.ci/%E7%83%9F%E5%8F%B0%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
@@ -1563,9 +1613,12 @@
     "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ],
    "alive_urls": [
-    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8"
+    "https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8",
+    "http://85.137.240.153/php/go.php?f=tv&c=QgHYs2R_9raKk0Uivopcsg&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ]
   },
   {
@@ -1576,9 +1629,13 @@
    "sources": [
     "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ],
+   "alive_urls": [
+    "http://85.137.240.153/php/go.php?f=tv&c=ZS5v_-r4nIpXvooEitwliA&token=kOfnBjejk9yBt1Co-RJA0cZ5ADVAoXeF"
+   ]
   },
   {
    "group": "电影",
@@ -1597,12 +1654,10 @@
    "name": "陕西西部电影",
    "url": "http://gxlive.snrtv.com/sx8-SD.m3u8",
    "logo": "https://img.freetv.us.ci/%E9%99%95%E8%A5%BF%E8%A5%BF%E9%83%A8%E7%94%B5%E5%BD%B1.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://gxlive.snrtv.com/sx8-SD.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "电影",
@@ -1679,40 +1734,48 @@
    "name": "CCTV-5+ 体育赛事",
    "url": "http://120.198.84.146:9901/tsfile/live/1005_1.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://120.198.84.146:9901/tsfile/live/1005_1.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
    "name": "CCTV-4 欧洲",
    "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419",
    "logo": "https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419"
+   ]
   },
   {
    "group": "央视卫视",
    "name": "CCTV-4 美洲",
    "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807416",
    "logo": "https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807416"
+   ]
   },
   {
    "group": "央视卫视",
    "name": "中国农林卫视",
    "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=956904896",
    "logo": "",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=956904896"
+   ]
   },
   {
    "name": "年代新闻",
