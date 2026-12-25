@@ -121,7 +121,10 @@
   "group": "港澳台",
   "name": "ViuTV",
   "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv",
-  "logo": "ViuTV.png"
+  "logo": "ViuTV.png",
+  "sources": [
+   "https://hrtv.118138.xyz/hr/VklVVFY.m3u8"
+  ]
  },
  {
   "name": "RTHK32",
@@ -133,7 +136,10 @@
   "name": "CNA",
   "url": "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd",
   "group": "港澳台",
-  "logo": "CNA.png"
+  "logo": "CNA.png",
+  "sources": [
+   "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
+  ]
  },
  {
   "name": "三立新闻",
@@ -970,6 +976,60 @@
   "group": "港澳台",
   "name": "Okey",
   "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "三立台湾",
+  "url": "https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "中天娱乐台",
+  "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "八大娱乐台",
+  "url": "https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "靖天国际",
+  "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "民视影剧台",
+  "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "民视旅游台",
+  "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "民视第一台",
+  "url": "https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "民视综艺台",
+  "url": "https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8",
+  "logo": ""
+ },
+ {
+  "group": "港澳台",
+  "name": "民视台湾台",
+  "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8",
   "logo": ""
  },
  {
