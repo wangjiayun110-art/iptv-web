@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 12:42",
- "total": 155,
- "alive": 149,
+ "updated": "2026-12-25 13:33",
+ "total": 148,
+ "alive": 141,
  "channels": [
   {
    "group": "央视卫视",
@@ -168,28 +168,24 @@
   },
   {
    "name": "TVB星河",
-   "url": "https://cdn3.indevs.in/stream/live/tvbxh/",
+   "url": "http://8.134.101.151/gdmzyd.php?id=1005_1",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/TVB%E6%98%9F%E6%B2%B3.png",
-   "sources": [
-    "http://8.134.101.151/gdmzyd.php?id=1005_1"
-   ],
+   "sources": [],
    "alive": true,
    "alive_sources": [
     "http://8.134.101.151/gdmzyd.php?id=1005_1"
    ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/tvbxh/",
     "http://8.134.101.151/gdmzyd.php?id=1005_1"
    ]
   },
   {
    "name": "翡翠台",
-   "url": "https://cdn3.indevs.in/stream/tvb/fct/",
+   "url": "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/%E7%BF%A1%E7%BF%A0%E5%8F%B0.png",
    "sources": [
-    "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
     "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv"
@@ -202,7 +198,6 @@
     "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv"
    ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/tvb/fct/",
     "https://iptv.yang-1989.xyz/hk/gchwt4.m3u8",
     "http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://120.238.94.82:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -506,18 +501,6 @@
    "alive_sources": [],
    "alive_urls": [
     "https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8"
-   ]
-  },
-  {
-   "name": "TVBJ1",
-   "url": "https://cdn3.indevs.in/stream/tvb/tvbp/",
-   "group": "港澳台",
-   "logo": "https://img.freetv.us.ci/TVBJ1.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/tvb/tvbp/"
    ]
   },
   {
@@ -1085,10 +1068,9 @@
   {
    "group": "港澳台",
    "name": "明珠台",
-   "url": "https://cdn3.indevs.in/stream/tvb/mzt/",
+   "url": "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
    "logo": "https://img.freetv.us.ci/%E6%98%8E%E7%8F%A0%E5%8F%B0.png",
    "sources": [
-    "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
     "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
    ],
    "alive": true,
@@ -1097,113 +1079,33 @@
     "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
    ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/tvb/mzt/",
     "http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
     "https://iptv.yang-1989.xyz/hk/6t5htv.m3u8"
-   ]
-  },
-  {
-   "group": "港澳台",
-   "name": "TVB千禧经典",
-   "url": "https://cdn3.indevs.in/stream/live/tvbc/",
-   "logo": "https://img.freetv.us.ci/TVB%E5%8D%83%E7%A6%A7%E7%BB%8F%E5%85%B8.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/tvbc/"
-   ]
-  },
-  {
-   "group": "港澳台",
-   "name": "TVB华丽翡翠",
-   "url": "https://cdn3.indevs.in/stream/live/hlt/",
-   "logo": "https://img.freetv.us.ci/TVB%E5%8D%8E%E4%B8%BD%E7%BF%A1%E7%BF%A0.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/hlt/"
    ]
   },
   {
    "group": "电影",
    "name": "天映电影",
-   "url": "https://cdn3.indevs.in/stream/live/typd/",
+   "url": "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%94%B5%E5%BD%B1.png",
-   "sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
-   ],
+   "sources": [],
    "alive": true,
    "alive_sources": [
     "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ],
    "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/typd/",
     "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8"
    ]
   },
   {
    "group": "电影",
    "name": "天映经典",
-   "url": "https://cdn3.indevs.in/stream/live/ccm/",
+   "url": "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png",
-   "sources": [
-    "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
-   ],
-   "alive": true,
-   "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/ccm/"
-   ]
-  },
-  {
-   "group": "港澳台",
-   "name": "ASTRO AEC",
-   "url": "https://cdn3.indevs.in/stream/live/aec/",
-   "logo": "https://img.freetv.us.ci/ASTROAEC.png",
-   "alive": true,
    "sources": [],
+   "alive": false,
    "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/aec/"
-   ]
-  },
-  {
-   "group": "港澳台",
-   "name": "ASTRO AOD",
-   "url": "https://cdn3.indevs.in/stream/live/aod/",
-   "logo": "https://img.freetv.us.ci/ASTROAOD.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/aod/"
-   ]
-  },
-  {
-   "group": "港澳台",
-   "name": "ASTRO IQIYI",
-   "url": "https://cdn3.indevs.in/stream/live/iqiyi/",
-   "logo": "https://img.freetv.us.ci/ASTROIQIYI.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/iqiyi/"
-   ]
-  },
-  {
-   "group": "港澳台",
-   "name": "ASTRO欢喜",
-   "url": "https://cdn3.indevs.in/stream/live/hxt/",
-   "logo": "https://img.freetv.us.ci/ASTRO%E6%AC%A2%E5%96%9C.png",
-   "alive": true,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": [
-    "https://cdn3.indevs.in/stream/live/hxt/"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
