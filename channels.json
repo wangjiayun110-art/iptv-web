@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 07:04",
- "total": 146,
- "alive": 140,
+ "updated": "2026-12-25 12:42",
+ "total": 155,
+ "alive": 149,
  "channels": [
   {
    "group": "央视卫视",
@@ -239,10 +239,15 @@
    "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv",
    "logo": "https://img.freetv.us.ci/ViuTV.png",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "https://hrtv.118138.xyz/hr/VklVVFY.m3u8"
+   ],
+   "alive_sources": [
+    "https://hrtv.118138.xyz/hr/VklVVFY.m3u8"
+   ],
    "alive_urls": [
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv"
+    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv",
+    "https://hrtv.118138.xyz/hr/VklVVFY.m3u8"
    ]
   },
   {
@@ -263,10 +268,15 @@
    "group": "港澳台",
    "logo": "https://img.freetv.us.ci/CNA.png",
    "alive": true,
-   "sources": [],
-   "alive_sources": [],
+   "sources": [
+    "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
+   ],
+   "alive_sources": [
+    "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
+   ],
    "alive_urls": [
-    "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd"
+    "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd",
+    "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
    ]
   },
   {
@@ -1895,6 +1905,114 @@
    "alive_sources": [],
    "alive_urls": [
     "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "三立台湾",
+   "url": "https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "中天娱乐台",
+   "url": "https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "八大娱乐台",
+   "url": "https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "靖天国际",
+   "url": "https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "民视影剧台",
+   "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "民视旅游台",
+   "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "民视第一台",
+   "url": "https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "民视综艺台",
+   "url": "https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8"
+   ]
+  },
+  {
+   "group": "港澳台",
+   "name": "民视台湾台",
+   "url": "https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8",
+   "logo": "",
+   "alive": true,
+   "sources": [],
+   "alive_sources": [],
+   "alive_urls": [
+    "https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8"
    ]
   },
   {
