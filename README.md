@@ -24,7 +24,7 @@
 
 ![星港电视下载](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.downloads&label=%E6%98%9F%E6%B8%AF%E7%94%B5%E8%A7%86%E4%B8%8B%E8%BD%BD&color=7c5cd6) ![星港电视使用设备](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.installs&label=%E4%BD%BF%E7%94%A8%E8%AE%BE%E5%A4%87&color=35a853)
 
-**主入口（GitHub Release，最新版 v1.0.37）：https://github.com/wangjiayun110-art/iptv-web/releases**
+**主入口（GitHub Release，最新版 v1.0.39）：https://github.com/wangjiayun110-art/iptv-web/releases**
 
 直接下载：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
 
