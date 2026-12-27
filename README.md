@@ -20,11 +20,11 @@
 
 打开就能看央视卫视，遥控器 OK 选台、上下键换台，播不出的台自动跳下一台。
 
-### 2. 视界通 App（央视卫视港澳台，电视/手机通用）
+### 2. 星港电视 App（央视卫视港澳台，电视/手机通用）
 
-![视界通下载](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.downloads&label=%E8%A7%86%E7%95%8C%E9%80%9A%E4%B8%8B%E8%BD%BD&color=7c5cd6) ![视界通使用设备](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.installs&label=%E4%BD%BF%E7%94%A8%E8%AE%BE%E5%A4%87&color=35a853)
+![星港电视下载](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.downloads&label=%E6%98%9F%E6%B8%AF%E7%94%B5%E8%A7%86%E4%B8%8B%E8%BD%BD&color=7c5cd6) ![星港电视使用设备](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fimg.freetv.us.ci%2Fgangtaitong-stats%2Fcount.json&query=%24.installs&label=%E4%BD%BF%E7%94%A8%E8%AE%BE%E5%A4%87&color=35a853)
 
-**主入口（GitHub Release，最新版 v1.0.9）：https://github.com/wangjiayun110-art/iptv-web/releases**
+**主入口（GitHub Release，最新版 v1.0.37）：https://github.com/wangjiayun110-art/iptv-web/releases**
 
 直接下载：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
 
@@ -59,7 +59,7 @@ https://freetv.us.ci/tvbox.json
 
 ## 星港导航
 
-常用站点收进一个首页：直播频道、影视电视工具、AI 工具、云服务器、域名、网盘，建议收藏：**https://nav.freetv.us.ci/**
+常用站点收进一个首页：直播频道、影视电视工具、AI 工具、云服务器、域名、网盘，建议收藏：**https://xinggangtv.com/**（261 站）
 
 
 ## 节目单（EPG）与存活状态
