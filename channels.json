@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-27 07:04",
- "total": 151,
- "alive": 136,
+ "total": 153,
+ "alive": 138,
  "channels": [
   {
    "group": "央视卫视",
@@ -1071,7 +1071,7 @@
   },
   {
    "group": "电影",
-   "name": "天映电影",
+   "name": "天映电影1",
    "url": "https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%94%B5%E5%BD%B1.png",
    "sources": [],
@@ -1083,7 +1083,19 @@
   },
   {
    "group": "电影",
-   "name": "天映经典",
+   "name": "天映电影2",
+   "url": "http://50.7.38.210:8072/Celestial/playlist.m3u8",
+   "logo": "https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%94%B5%E5%BD%B1.png",
+   "sources": [],
+   "alive": true,
+   "alive_sources": [],
+   "alive_urls": [
+    "http://50.7.38.210:8072/Celestial/playlist.m3u8"
+   ]
+  },
+  {
+   "group": "电影",
+   "name": "天映经典1",
    "url": "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png",
    "sources": [],
@@ -1091,6 +1103,18 @@
    "alive_sources": [],
    "alive_urls": [
     "https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8"
+   ]
+  },
+  {
+   "group": "电影",
+   "name": "天映经典2",
+   "url": "http://50.7.38.210:8072/Celestial2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946",
+   "logo": "https://img.freetv.us.ci/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png",
+   "sources": [],
+   "alive": true,
+   "alive_sources": [],
+   "alive_urls": [
+    "http://50.7.38.210:8072/Celestial2/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946"
    ]
   },
   {
