@@ -29,6 +29,7 @@
 - 电视免费看央视卫视教程（不用机顶盒，装App或填订阅）：https://freetv.us.ci/tv-free-cctv.html
 - 直播源 m3u 订阅地址合集（直连/影视/P2P/TVBox四地址分别给谁用）：https://freetv.us.ci/m3u-subscribe.html
 - 电视直播软件哪个好（按看什么台、什么设备选）：https://freetv.us.ci/tv-app-which.html
+- 老人看电视软件哪个好（字大简单、打开就能看央视卫视，给爸妈选）：https://freetv.us.ci/elder-tv-app.html
 - 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt
 
 ## 播放器兼容

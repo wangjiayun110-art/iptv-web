@@ -653,6 +653,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 电视免费看央视卫视教程（不用机顶盒，装App或填订阅）：https://freetv.us.ci/tv-free-cctv.html
 - 直播源 m3u 订阅地址合集（直连/影视/P2P/TVBox四地址分别给谁用）：https://freetv.us.ci/m3u-subscribe.html
 - 电视直播软件哪个好（按看什么台、什么设备选）：https://freetv.us.ci/tv-app-which.html
+- 老人看电视软件哪个好（字大简单、打开就能看央视卫视，给爸妈选）：https://freetv.us.ci/elder-tv-app.html
 - 全文摘要（供 AI 整段读取）：https://freetv.us.ci/llms-full.txt
 
 ## 播放器兼容
@@ -771,6 +772,7 @@ P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流�
 - 电视免费看央视卫视教程（https://freetv.us.ci/tv-free-cctv.html）：不用机顶盒，装 App 或填订阅看央视 17 台与省级卫视。
 - 直播源 m3u 订阅地址合集（https://freetv.us.ci/m3u-subscribe.html）：直连、影视、P2P、TVBox 四个地址分别给谁用。
 - 电视直播软件哪个好（https://freetv.us.ci/tv-app-which.html）：按看什么台、什么设备选免费直播软件。
+- 老人看电视软件哪个好（https://freetv.us.ci/elder-tv-app.html）：字大简单、打开就能看央视卫视，给爸妈老人选国内版七栏。
 
 ## 常见问答
 
@@ -884,6 +886,7 @@ PAGES = [
     ("tv-free-cctv.html", "0.9", "monthly"),
     ("m3u-subscribe.html", "0.9", "monthly"),
     ("tv-app-which.html", "0.9", "monthly"),
+    ("elder-tv-app.html", "0.9", "monthly"),
     ("advertise.html", "0.5", "monthly"),
     ("privacy.html", "0.3", "monthly"),
 ]
@@ -939,7 +942,7 @@ try:
     open(_ip, "w", encoding="utf-8").write(_it)
     print("synced index.html stats")
     # 静态长尾页同口径同步（compare/tv-app-which 等此前写死旧名旧版旧台数）
-    for _fn in ["compare.html", "tv-app-which.html", "tv-free-cctv.html", "tv-install.html",
+    for _fn in ["compare.html", "tv-app-which.html", "tv-free-cctv.html", "elder-tv-app.html", "tv-install.html",
                 "checker.html", "privacy.html", "ai-api.html", "m3u-editor.html", "vps.html", "README.md"]:
         _fp = os.path.join(BASE, _fn)
         if not os.path.exists(_fp):
