@@ -291,12 +291,10 @@
  {
   "group": "央视卫视",
   "name": "山东教育",
-  "url": "http://175.24.134.198:1234/609154353",
+  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
   "logo": "山东教育.png",
   "sources": [
-   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8",
    "http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8",
-   "http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://110.72.52.63:808/hls/36/index.m3u8"
   ]
  },
@@ -553,11 +551,9 @@
  {
   "group": "央视卫视",
   "name": "大湾区卫视",
-  "url": "http://183.11.239.36:808/hls/132/index.m3u8",
+  "url": "http://167.88.62.43:64011/0.ts",
   "logo": "大湾区卫视.png",
-  "sources": [
-   "http://167.88.62.43:64011/0.ts"
-  ]
+  "sources": []
  },
  {
   "group": "央视卫视",
@@ -743,11 +739,10 @@
  {
   "group": "央视卫视",
   "name": "央视台球",
-  "url": "http://173.208.212.130:8181/720p/ystq.m3u8",
+  "url": "http://122.141.60.94:8888/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "央视台球.png",
   "sources": [
-   "http://113.9.165.223:9003/hls/77/index.m3u8",
-   "http://122.141.60.94:8888/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://113.9.165.223:9003/hls/77/index.m3u8"
   ]
  },
  {
