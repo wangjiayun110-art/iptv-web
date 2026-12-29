@@ -175,9 +175,7 @@
   "name": "CCTV-4 中文国际",
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
   "logo": "CCTV-4中文国际.png",
-  "sources": [
-   "http://183.250.156.180:9999/newlive/live/hls/4/live.m3u8"
-  ]
+  "sources": []
  },
  {
   "group": "央视卫视",
@@ -304,7 +302,6 @@
   "url": "http://8.138.7.223/tv/cwjd.php",
   "logo": "重温经典.png",
   "sources": [
-   "https://cdn6.cc.cd/163189/cwjd",
    "http://183.162.120.239:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
@@ -419,7 +416,6 @@
   "url": "http://113.9.165.223:9003/hls/48/index.m3u8",
   "logo": "海南卫视.png",
   "sources": [
-   "http://122.141.60.94:8888/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://182.207.218.94:998/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },

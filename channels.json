@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 23:05",
+ "updated": "2026-12-29 23:07",
  "total": 86,
  "alive": 83,
  "channels": [
@@ -343,9 +343,7 @@
    "name": "CCTV-4 中文国际",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",
-   "sources": [
-    "http://183.250.156.180:9999/newlive/live/hls/4/live.m3u8"
-   ],
+   "sources": [],
    "alive": true,
    "alive_sources": [],
    "alive_urls": [
@@ -585,7 +583,6 @@
    "url": "http://8.138.7.223/tv/cwjd.php",
    "logo": "https://img.freetv.us.ci/%E9%87%8D%E6%B8%A9%E7%BB%8F%E5%85%B8.png",
    "sources": [
-    "https://cdn6.cc.cd/163189/cwjd",
     "http://183.162.120.239:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0"
    ],
    "alive": true,
@@ -808,7 +805,6 @@
    "url": "http://113.9.165.223:9003/hls/48/index.m3u8",
    "logo": "https://img.freetv.us.ci/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",
    "sources": [
-    "http://122.141.60.94:8888/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://182.207.218.94:998/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0"
    ],
    "alive": true,
