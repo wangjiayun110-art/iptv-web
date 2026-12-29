@@ -29,6 +29,7 @@ v2.4.91 更新：台标补齐 62 个，老安卓电视台标加载修复（https
 **主入口（GitHub Release，最新版 v1.0.56）：https://github.com/wangjiayun110-art/iptv-web/releases**
 
 直接下载：https://img.freetv.us.ci/gangtaitong/gangtaitong.apk
+仓库直链（APK + 版本信息）：https://github.com/wangjiayun110-art/iptv-web/blob/master/gangtaitong.apk · https://github.com/wangjiayun110-art/iptv-web/blob/master/gangtaitong-version.json
 
 央视、卫视、港澳台全收录，按源套分类分栏（直链 / tvbus / vstc 共 13 个源栏），同一个台多套源自动竞速、卡顿自动切轨。打开即看，台单云端更新，新版本自动推送。32/64 位通用，海信电视可装。完全免费，收费的都是盗版。
 
