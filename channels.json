@@ -1632,7 +1632,7 @@
    "group": "央视卫视",
    "name": "中国农林卫视",
    "url": "http://110.72.52.63:808/hls/18/index.m3u8",
-   "logo": "",
+   "logo": "https://img.freetv.us.ci/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png",
    "sources": [
     "http://47.100.80.251:50001/956904896",
     "http://bobohome.ignorelist.com:20247/migu?id=956904896"
