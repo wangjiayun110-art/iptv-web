@@ -5,7 +5,8 @@
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8",
   "logo": "CCTV-9纪录.png",
   "sources": [
-   "http://74.91.26.218:82/live/cctv9hd.m3u8"
+   "http://183.162.120.239:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://125.43.242.222:85/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -14,7 +15,8 @@
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
   "logo": "CCTV-12社会与法.png",
   "sources": [
-   "http://74.91.26.218:82/live/cctv12hd.m3u8"
+   "http://183.162.120.239:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -123,19 +125,21 @@
  {
   "group": "央视卫视",
   "name": "北京卫视",
-  "url": "http://116.237.170.51:7788/630287636",
+  "url": "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8",
   "logo": "北京卫视.png",
   "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8"
+   "http://183.162.120.239:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
   "group": "央视卫视",
   "name": "广东卫视",
-  "url": "http://116.237.170.51:7788/608831231",
+  "url": "http://183.162.120.239:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "广东卫视.png",
   "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8"
+   "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8",
+   "http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -153,7 +157,8 @@
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
   "logo": "CCTV-2财经.png",
   "sources": [
-   "http://183.250.156.180:9999/newlive/live/hls/2/live.m3u8"
+   "http://183.162.120.239:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -317,10 +322,11 @@
  {
   "group": "央视卫视",
   "name": "河南卫视",
-  "url": "http://175.24.134.198:1234/790187291",
+  "url": "http://60.187.244.18:85/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "河南卫视.png",
   "sources": [
-   "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0"
+   "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "http://125.43.242.222:85/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -335,19 +341,21 @@
  {
   "group": "央视卫视",
   "name": "怀旧剧场",
-  "url": "http://173.208.212.130:8181/720p/hjjc.m3u8",
+  "url": "http://183.162.120.239:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "怀旧剧场.png",
   "sources": [
-   "http://111.61.236.247:9081/hls/67/index.m3u8"
+   "http://111.61.236.247:9081/hls/67/index.m3u8",
+   "http://183.164.84.146:4022/rtp/238.1.79.61:4624"
   ]
  },
  {
   "group": "央视卫视",
   "name": "风云足球",
-  "url": "http://173.208.212.130:8181/720p/fyzq.m3u8",
+  "url": "http://111.61.236.247:9081/hls/58/index.m3u8",
   "logo": "风云足球.png",
   "sources": [
-   "http://111.61.236.247:9081/hls/58/index.m3u8"
+   "http://183.164.84.146:4022/rtp/238.1.79.57:4592",
+   "http://60.223.78.230:7000/rtp/226.0.2.225:9712"
   ]
  },
  {
@@ -381,10 +389,11 @@
  {
   "group": "央视卫视",
   "name": "重庆卫视",
-  "url": "http://175.24.134.198:1234/738910914",
+  "url": "http://60.187.244.18:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "重庆卫视.png",
   "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8"
+   "http://120.198.84.146:9901/tsfile/live/1058_1.m3u8",
+   "http://183.162.120.239:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -399,10 +408,11 @@
  {
   "group": "央视卫视",
   "name": "江西卫视",
-  "url": "http://116.237.170.51:7788/783847495",
+  "url": "http://183.162.120.239:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "江西卫视.png",
   "sources": [
-   "http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://120.198.86.251:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://60.187.244.18:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -427,10 +437,10 @@
  {
   "group": "央视卫视",
   "name": "辽宁卫视",
-  "url": "http://175.24.134.198:1234/630291707",
+  "url": "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8",
   "logo": "辽宁卫视.png",
   "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1055_1.m3u8"
+   "http://60.187.244.18:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -465,10 +475,11 @@
  {
   "group": "央视卫视",
   "name": "陕西卫视",
-  "url": "http://175.24.134.198:1234/738910838",
+  "url": "http://182.207.218.94:998/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "陕西卫视.png",
   "sources": [
-   "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://183.162.120.239:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -494,19 +505,21 @@
  {
   "group": "央视卫视",
   "name": "宁夏卫视",
-  "url": "http://175.24.134.198:1234/738910535",
+  "url": "http://101.27.17.233:4080/hls/32/index.m3u8",
   "logo": "宁夏卫视.png",
   "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8"
+   "http://120.198.84.146:9901/tsfile/live/1056_1.m3u8",
+   "http://182.207.218.94:998/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
   "group": "央视卫视",
   "name": "青海卫视",
-  "url": "http://175.24.134.198:1234/947472506",
+  "url": "http://182.207.218.94:998/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "青海卫视.png",
   "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8"
+   "http://120.198.84.146:9901/tsfile/live/1057_1.m3u8",
+   "http://1.192.247.121:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -604,7 +617,11 @@
   "group": "央视卫视",
   "name": "山东综艺",
   "url": "http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "logo": "山东综艺.png"
+  "logo": "山东综艺.png",
+  "sources": [
+   "http://27.223.171.126:4002/rtp/239.253.254.159:8000",
+   "http://27.223.190.187:4001/rtp/239.253.254.159:8000"
+  ]
  },
  {
   "group": "央视卫视",
@@ -622,19 +639,31 @@
   "group": "央视卫视",
   "name": "山东体育休闲",
   "url": "http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "logo": "山东体育休闲.png"
+  "logo": "山东体育休闲.png",
+  "sources": [
+   "http://27.223.171.126:4002/rtp/239.253.254.22:8000",
+   "http://27.223.190.187:4001/rtp/239.253.254.22:8000"
+  ]
  },
  {
   "group": "央视卫视",
   "name": "山东文旅",
   "url": "http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "logo": "山东文旅.png"
+  "logo": "山东文旅.png",
+  "sources": [
+   "http://27.223.171.126:4002/rtp/239.253.254.160:8000",
+   "http://27.223.190.187:4001/rtp/239.253.254.160:8000"
+  ]
  },
  {
   "group": "央视卫视",
   "name": "山东少儿",
   "url": "http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "logo": "山东少儿.png"
+  "logo": "山东少儿.png",
+  "sources": [
+   "http://27.223.190.187:4001/rtp/239.253.254.25:8000",
+   "http://27.223.171.126:4002/rtp/239.253.254.25:8000"
+  ]
  },
  {
   "group": "电影",
@@ -699,7 +728,7 @@
   "url": "http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "嘉佳卡通.png",
   "sources": [
-   "http://110.72.60.102:8181/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://183.162.120.239:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
