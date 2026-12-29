@@ -82,7 +82,7 @@
   "nativeNote": "原生hash已填,代码 https://bancadeltempoidea.org/21/<hash> + container-<hash>;横幅 https://bancadeltempoidea.org/22/<key>"
  },
  "monetag": {
-  "enabled": true,
+  "enabled": false,
   "zone": "12530195",
   "src": "https://nap5k.com/tag.min.js",
   "format": "In-Page Push",
