@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://freetv.us.ci/epg.xml" url-tvg="https://freetv.us.ci/epg.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-29 11:04 (Asia/Shanghai) · 共 73 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-29 17:04 (Asia/Shanghai) · 共 74 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -123,6 +123,8 @@ http://101.66.194.243:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://img.freetv.us.ci/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",天津卫视
 http://123.159.70.169:85/tsfile/live/1040_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="https://img.freetv.us.ci/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="央视卫视",央视台球
+http://173.208.212.130:8181/720p/ystq.m3u8
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://img.freetv.us.ci/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",宁夏卫视
 http://175.24.134.198:1234/738910535
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://img.freetv.us.ci/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",宁夏卫视

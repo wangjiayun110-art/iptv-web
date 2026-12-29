@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 11:04",
+ "updated": "2026-12-29 17:04",
  "total": 86,
- "alive": 73,
+ "alive": 74,
  "channels": [
   {
    "group": "央视卫视",
@@ -1281,10 +1281,12 @@
    "name": "央视台球",
    "url": "http://173.208.212.130:8181/720p/ystq.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png",
-   "alive": false,
+   "alive": true,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": []
+   "alive_urls": [
+    "http://173.208.212.130:8181/720p/ystq.m3u8"
+   ]
   },
   {
    "group": "央视卫视",
