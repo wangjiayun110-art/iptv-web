@@ -1,12 +1,10 @@
 #EXTM3U x-tvg-url="https://freetv.us.ci/epg.xml" url-tvg="https://freetv.us.ci/epg.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-30 00:08 (Asia/Shanghai) · 共 85 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-30 07:05 (Asia/Shanghai) · 共 85 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://120.198.84.146:9901/tsfile/live/1023_1.m3u8
-#EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
-http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://j.s.bkpcp.top/jj/cctv1
 #EXTINF:-1 tvg-id="CCTV-10 科教" tvg-name="CCTV-10 科教" tvg-logo="https://img.freetv.us.ci/CCTV-10%E7%A7%91%E6%95%99.png" group-title="央视卫视",CCTV-10 科教
@@ -17,8 +15,6 @@ http://101.66.194.149:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" tvg-logo="https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png" group-title="央视卫视",CCTV-11 戏曲
 http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" tvg-logo="https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png" group-title="央视卫视",CCTV-11 戏曲
-http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11
 #EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" tvg-logo="https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png" group-title="央视卫视",CCTV-11 戏曲
 http://j.s.bkpcp.top/jj/cctv11
 #EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
@@ -114,8 +110,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" tvg-logo="https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视卫视",CCTV-8 电视剧
 http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" tvg-logo="https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视卫视",CCTV-8 电视剧
-http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv8
-#EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" tvg-logo="https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视卫视",CCTV-8 电视剧
 http://j.s.bkpcp.top/jj/cctv8
 #EXTINF:-1 tvg-id="CCTV-9 纪录" tvg-name="CCTV-9 纪录" tvg-logo="https://img.freetv.us.ci/CCTV-9%E7%BA%AA%E5%BD%95.png" group-title="央视卫视",CCTV-9 纪录
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
@@ -143,11 +137,11 @@ http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://img.freetv.us.ci/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",东方卫视4K
 http://by4.nty.tv189.cn/live/tm-xpdfws-2000k.m3u8
-#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="" group-title="央视卫视",中国农林卫视
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",中国农林卫视
 http://110.72.52.63:808/hls/18/index.m3u8
-#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="" group-title="央视卫视",中国农林卫视
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",中国农林卫视
 http://47.100.80.251:50001/956904896
-#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="" group-title="央视卫视",中国农林卫视
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="https://img.freetv.us.ci/%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",中国农林卫视
 http://bobohome.ignorelist.com:20247/migu?id=956904896
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://img.freetv.us.ci/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",云南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8

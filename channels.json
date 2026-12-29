@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 00:08",
+ "updated": "2026-12-30 07:05",
  "total": 86,
  "alive": 85,
  "channels": [
@@ -336,13 +336,11 @@
    "alive": true,
    "alive_sources": [
     "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1",
     "http://j.s.bkpcp.top/jj/cctv1"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
     "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1",
     "http://j.s.bkpcp.top/jj/cctv1"
    ]
   },
@@ -482,13 +480,11 @@
    "alive": true,
    "alive_sources": [
     "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv8",
     "http://j.s.bkpcp.top/jj/cctv8"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
     "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv8",
     "http://j.s.bkpcp.top/jj/cctv8"
    ]
   },
@@ -522,13 +518,11 @@
    "alive": true,
    "alive_sources": [
     "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11",
     "http://j.s.bkpcp.top/jj/cctv11"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
     "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11",
     "http://j.s.bkpcp.top/jj/cctv11"
    ]
   },
