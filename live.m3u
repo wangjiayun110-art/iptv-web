@@ -1,10 +1,14 @@
 #EXTM3U x-tvg-url="https://freetv.us.ci/epg.xml" url-tvg="https://freetv.us.ci/epg.xml"
-# FreeTV 免费直播源 · 生成于 2026-12-29 23:07 (Asia/Shanghai) · 共 83 个频道
+# FreeTV 免费直播源 · 生成于 2026-12-29 23:37 (Asia/Shanghai) · 共 85 个频道
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
 http://120.198.84.146:9901/tsfile/live/1023_1.m3u8
+#EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1
+#EXTINF:-1 tvg-id="CCTV-1 综合" tvg-name="CCTV-1 综合" tvg-logo="https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png" group-title="央视卫视",CCTV-1 综合
+http://j.s.bkpcp.top/jj/cctv1
 #EXTINF:-1 tvg-id="CCTV-10 科教" tvg-name="CCTV-10 科教" tvg-logo="https://img.freetv.us.ci/CCTV-10%E7%A7%91%E6%95%99.png" group-title="央视卫视",CCTV-10 科教
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-10 科教" tvg-name="CCTV-10 科教" tvg-logo="https://img.freetv.us.ci/CCTV-10%E7%A7%91%E6%95%99.png" group-title="央视卫视",CCTV-10 科教
@@ -13,20 +17,32 @@ http://101.66.194.149:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" tvg-logo="https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png" group-title="央视卫视",CCTV-11 戏曲
 http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" tvg-logo="https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png" group-title="央视卫视",CCTV-11 戏曲
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11
+#EXTINF:-1 tvg-id="CCTV-11 戏曲" tvg-name="CCTV-11 戏曲" tvg-logo="https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png" group-title="央视卫视",CCTV-11 戏曲
+http://j.s.bkpcp.top/jj/cctv11
 #EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
 http://183.162.120.239:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
 http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12
+#EXTINF:-1 tvg-id="CCTV-12 社会与法" tvg-name="CCTV-12 社会与法" tvg-logo="https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png" group-title="央视卫视",CCTV-12 社会与法
+http://j.s.bkpcp.top/jj/cctv12
 #EXTINF:-1 tvg-id="CCTV-13 新闻" tvg-name="CCTV-13 新闻" tvg-logo="https://img.freetv.us.ci/CCTV-13%E6%96%B0%E9%97%BB.png" group-title="央视卫视",CCTV-13 新闻
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-13 新闻" tvg-name="CCTV-13 新闻" tvg-logo="https://img.freetv.us.ci/CCTV-13%E6%96%B0%E9%97%BB.png" group-title="央视卫视",CCTV-13 新闻
 http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-13 新闻" tvg-name="CCTV-13 新闻" tvg-logo="https://img.freetv.us.ci/CCTV-13%E6%96%B0%E9%97%BB.png" group-title="央视卫视",CCTV-13 新闻
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13
 #EXTINF:-1 tvg-id="CCTV-14 少儿" tvg-name="CCTV-14 少儿" tvg-logo="https://img.freetv.us.ci/CCTV-14%E5%B0%91%E5%84%BF.png" group-title="央视卫视",CCTV-14 少儿
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-14 少儿" tvg-name="CCTV-14 少儿" tvg-logo="https://img.freetv.us.ci/CCTV-14%E5%B0%91%E5%84%BF.png" group-title="央视卫视",CCTV-14 少儿
 http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-14 少儿" tvg-name="CCTV-14 少儿" tvg-logo="https://img.freetv.us.ci/CCTV-14%E5%B0%91%E5%84%BF.png" group-title="央视卫视",CCTV-14 少儿
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14
 #EXTINF:-1 tvg-id="CCTV-15 音乐" tvg-name="CCTV-15 音乐" tvg-logo="https://img.freetv.us.ci/CCTV-15%E9%9F%B3%E4%B9%90.png" group-title="央视卫视",CCTV-15 音乐
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-15 音乐" tvg-name="CCTV-15 音乐" tvg-logo="https://img.freetv.us.ci/CCTV-15%E9%9F%B3%E4%B9%90.png" group-title="央视卫视",CCTV-15 音乐
@@ -45,16 +61,40 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 http://183.162.120.239:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-2 财经" tvg-name="CCTV-2 财经" tvg-logo="https://img.freetv.us.ci/CCTV-2%E8%B4%A2%E7%BB%8F.png" group-title="央视卫视",CCTV-2 财经
 http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-2 财经" tvg-name="CCTV-2 财经" tvg-logo="https://img.freetv.us.ci/CCTV-2%E8%B4%A2%E7%BB%8F.png" group-title="央视卫视",CCTV-2 财经
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv2
+#EXTINF:-1 tvg-id="CCTV-2 财经" tvg-name="CCTV-2 财经" tvg-logo="https://img.freetv.us.ci/CCTV-2%E8%B4%A2%E7%BB%8F.png" group-title="央视卫视",CCTV-2 财经
+http://j.s.bkpcp.top/jj/cctv2
 #EXTINF:-1 tvg-id="CCTV-3 综艺" tvg-name="CCTV-3 综艺" tvg-logo="https://img.freetv.us.ci/CCTV-3%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",CCTV-3 综艺
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-3 综艺" tvg-name="CCTV-3 综艺" tvg-logo="https://img.freetv.us.ci/CCTV-3%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",CCTV-3 综艺
 http://139.227.221.198:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="CCTV-3 综艺" tvg-name="CCTV-3 综艺" tvg-logo="https://img.freetv.us.ci/CCTV-3%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",CCTV-3 综艺
+http://j.s.bkpcp.top/jj/cctv3
 #EXTINF:-1 tvg-id="CCTV-4 中文国际" tvg-name="CCTV-4 中文国际" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 中文国际
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 tvg-id="CCTV-4 中文国际" tvg-name="CCTV-4 中文国际" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 中文国际
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv4
+#EXTINF:-1 tvg-id="CCTV-4 中文国际" tvg-name="CCTV-4 中文国际" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 中文国际
+http://j.s.bkpcp.top/jj/cctv4
+#EXTINF:-1 tvg-id="CCTV-4 欧洲" tvg-name="CCTV-4 欧洲" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 欧洲
+http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419
+#EXTINF:-1 tvg-id="CCTV-4 欧洲" tvg-name="CCTV-4 欧洲" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 欧洲
+http://k.061899.xyz/k.php?id=cctv4o
+#EXTINF:-1 tvg-id="CCTV-4 美洲" tvg-name="CCTV-4 美洲" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 美洲
+http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807416
+#EXTINF:-1 tvg-id="CCTV-4 美洲" tvg-name="CCTV-4 美洲" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 美洲
+http://k.061899.xyz/k.php?id=cctv4m
+#EXTINF:-1 tvg-id="CCTV-4 美洲" tvg-name="CCTV-4 美洲" tvg-logo="https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png" group-title="央视卫视",CCTV-4 美洲
+http://47.100.80.251:50001/608807416
 #EXTINF:-1 tvg-id="CCTV-5 体育" tvg-name="CCTV-5 体育" tvg-logo="https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png" group-title="央视卫视",CCTV-5 体育
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-5 体育" tvg-name="CCTV-5 体育" tvg-logo="https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png" group-title="央视卫视",CCTV-5 体育
 http://101.66.199.59:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="CCTV-5 体育" tvg-name="CCTV-5 体育" tvg-logo="https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png" group-title="央视卫视",CCTV-5 体育
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5
+#EXTINF:-1 tvg-id="CCTV-5 体育" tvg-name="CCTV-5 体育" tvg-logo="https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png" group-title="央视卫视",CCTV-5 体育
+http://j.s.bkpcp.top/jj/cctv5
 #EXTINF:-1 tvg-id="CCTV-5+ 体育赛事" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png" group-title="央视卫视",CCTV-5+ 体育赛事
 http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
 #EXTINF:-1 tvg-id="CCTV-5+ 体育赛事" tvg-name="CCTV-5+ 体育赛事" tvg-logo="https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png" group-title="央视卫视",CCTV-5+ 体育赛事
@@ -71,6 +111,10 @@ http://123.159.69.174:85/tsfile/live/1019_1.m3u8?key=txiptv&playlive=0&authid=0
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" tvg-logo="https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视卫视",CCTV-8 电视剧
 http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" tvg-logo="https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视卫视",CCTV-8 电视剧
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv8
+#EXTINF:-1 tvg-id="CCTV-8 电视剧" tvg-name="CCTV-8 电视剧" tvg-logo="https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="央视卫视",CCTV-8 电视剧
+http://j.s.bkpcp.top/jj/cctv8
 #EXTINF:-1 tvg-id="CCTV-9 纪录" tvg-name="CCTV-9 纪录" tvg-logo="https://img.freetv.us.ci/CCTV-9%E7%BA%AA%E5%BD%95.png" group-title="央视卫视",CCTV-9 纪录
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 tvg-id="CCTV-9 纪录" tvg-name="CCTV-9 纪录" tvg-logo="https://img.freetv.us.ci/CCTV-9%E7%BA%AA%E5%BD%95.png" group-title="央视卫视",CCTV-9 纪录
@@ -89,8 +133,14 @@ http://120.198.86.251:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=
 https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://img.freetv.us.ci/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",东方卫视4K
 http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://img.freetv.us.ci/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",东方卫视4K
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws
 #EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="" group-title="央视卫视",中国农林卫视
 http://110.72.52.63:808/hls/18/index.m3u8
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="" group-title="央视卫视",中国农林卫视
+http://47.100.80.251:50001/956904896
+#EXTINF:-1 tvg-id="中国农林卫视" tvg-name="中国农林卫视" tvg-logo="" group-title="央视卫视",中国农林卫视
+http://bobohome.ignorelist.com:20247/migu?id=956904896
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://img.freetv.us.ci/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",云南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://img.freetv.us.ci/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",云南卫视
@@ -113,6 +163,8 @@ http://120.198.84.146:9901/tsfile/live/1063_1.m3u8
 http://183.162.120.239:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://img.freetv.us.ci/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",北京卫视
 http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://img.freetv.us.ci/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",北京卫视
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=bjws
 #EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://img.freetv.us.ci/%E5%8D%97%E5%9B%BD%E9%83%BD%E5%B8%82.png" group-title="央视卫视",南国都市4K
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 #EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://img.freetv.us.ci/%E5%8D%97%E5%9B%BD%E9%83%BD%E5%B8%82.png" group-title="央视卫视",南国都市4K
@@ -161,20 +213,12 @@ http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8
 http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="央视卫视",山东体育休闲
 http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="央视卫视",山东体育休闲
-http://27.223.171.126:4002/rtp/239.253.254.22:8000
-#EXTINF:-1 tvg-id="山东体育休闲" tvg-name="山东体育休闲" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="央视卫视",山东体育休闲
-http://27.223.190.187:4001/rtp/239.253.254.22:8000
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山东卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山东卫视
 http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="央视卫视",山东少儿
 http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="央视卫视",山东少儿
-http://27.223.190.187:4001/rtp/239.253.254.25:8000
-#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E5%B0%91%E5%84%BF.png" group-title="央视卫视",山东少儿
-http://27.223.171.126:4002/rtp/239.253.254.25:8000
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="央视卫视",山东教育
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
 #EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2.png" group-title="央视卫视",山东教育
@@ -183,16 +227,8 @@ http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playl
 http://110.72.52.63:808/hls/36/index.m3u8
 #EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" group-title="央视卫视",山东文旅
 http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" group-title="央视卫视",山东文旅
-http://27.223.171.126:4002/rtp/239.253.254.160:8000
-#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E6%96%87%E6%97%85.png" group-title="央视卫视",山东文旅
-http://27.223.190.187:4001/rtp/239.253.254.160:8000
 #EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",山东综艺
 http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",山东综艺
-http://27.223.171.126:4002/rtp/239.253.254.159:8000
-#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",山东综艺
-http://27.223.190.187:4001/rtp/239.253.254.159:8000
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山西卫视
 http://1.192.247.121:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山西卫视
@@ -205,6 +241,8 @@ http://183.162.120.239:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid
 http://120.198.84.146:9901/tsfile/live/1000_1.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广东卫视
 http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广东卫视
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=gdws
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广西卫视
@@ -217,8 +255,6 @@ https://srs.iyb983.cn:443/video/CYS/index.m3u8
 http://183.162.120.239:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://img.freetv.us.ci/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="央视卫视",怀旧剧场
 http://111.61.236.247:9081/hls/67/index.m3u8
-#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://img.freetv.us.ci/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="央视卫视",怀旧剧场
-http://183.164.84.146:4022/rtp/238.1.79.61:4624
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://img.freetv.us.ci/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",新疆卫视
 http://1.192.247.121:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://img.freetv.us.ci/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",新疆卫视
@@ -257,6 +293,8 @@ https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 http://101.66.195.168:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",浙江卫视
 http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",浙江卫视
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=zjws
 #EXTINF:-1 tvg-id="浙江钱江都市" tvg-name="浙江钱江都市" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E9%92%B1%E6%B1%9F%E9%83%BD%E5%B8%82.svg" group-title="央视卫视",浙江钱江都市
 https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",海南卫视
@@ -269,6 +307,8 @@ http://110.241.189.123:808/hls/23/index.m3u8
 http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",深圳卫视
 http://101.27.17.233:4080/hls/22/index.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",深圳卫视
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖北卫视
 http://1.192.247.121:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖北卫视
@@ -279,6 +319,8 @@ http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖南卫视
 http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖南卫视
+http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖南卫视4K
@@ -329,10 +371,6 @@ http://120.198.84.146:9901/tsfile/live/1057_1.m3u8
 http://1.192.247.121:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="央视卫视",风云足球
 http://111.61.236.247:9081/hls/58/index.m3u8
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="央视卫视",风云足球
-http://183.164.84.146:4022/rtp/238.1.79.57:4592
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="央视卫视",风云足球
-http://60.223.78.230:7000/rtp/226.0.2.225:9712
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png" group-title="央视卫视",风云音乐
 http://173.208.212.130:8181/1080p/fyyy.m3u8
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png" group-title="央视卫视",风云音乐

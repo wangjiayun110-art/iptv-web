@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 23:07",
+ "updated": "2026-12-29 23:37",
  "total": 86,
- "alive": 83,
+ "alive": 85,
  "channels": [
   {
    "group": "央视卫视",
@@ -30,17 +30,23 @@
    "logo": "https://img.freetv.us.ci/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png",
    "sources": [
     "http://183.162.120.239:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12",
+    "http://j.s.bkpcp.top/jj/cctv12"
    ],
    "alive": true,
    "alive_sources": [
     "http://183.162.120.239:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12",
+    "http://j.s.bkpcp.top/jj/cctv12"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
     "http://183.162.120.239:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12",
+    "http://j.s.bkpcp.top/jj/cctv12"
    ]
   },
   {
@@ -136,15 +142,18 @@
    "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
    "logo": "https://img.freetv.us.ci/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",
    "sources": [
-    "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws"
    ],
    "alive": true,
    "alive_sources": [
-    "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws"
    ],
    "alive_urls": [
     "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-    "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws"
    ]
   },
   {
@@ -190,21 +199,24 @@
     "https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
     "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
     "http://101.66.195.168:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=zjws"
    ],
    "alive": true,
    "alive_sources": [
     "https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
     "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
     "http://101.66.195.168:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=zjws"
    ],
    "alive_urls": [
     "https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
     "https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
     "https://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
     "http://101.66.195.168:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=zjws"
    ]
   },
   {
@@ -213,15 +225,18 @@
    "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
    "logo": "https://img.freetv.us.ci/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",
    "sources": [
-    "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws"
    ],
    "alive": true,
    "alive_sources": [
-    "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws"
    ],
    "alive_urls": [
     "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-    "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=dfws"
    ]
   },
   {
@@ -251,17 +266,20 @@
    "logo": "https://img.freetv.us.ci/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",
    "sources": [
     "http://183.162.120.239:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=bjws"
    ],
    "alive": true,
    "alive_sources": [
     "http://183.162.120.239:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=bjws"
    ],
    "alive_urls": [
     "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8",
     "http://183.162.120.239:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://60.187.244.18:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=bjws"
    ]
   },
   {
@@ -271,17 +289,20 @@
    "logo": "https://img.freetv.us.ci/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",
    "sources": [
     "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8",
-    "http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=gdws"
    ],
    "alive": true,
    "alive_sources": [
     "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8",
-    "http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=gdws"
    ],
    "alive_urls": [
     "http://183.162.120.239:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://120.198.84.146:9901/tsfile/live/1000_1.m3u8",
-    "http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=gdws"
    ]
   },
   {
@@ -290,15 +311,21 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-1%E7%BB%BC%E5%90%88.png",
    "sources": [
-    "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8"
+    "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1",
+    "http://j.s.bkpcp.top/jj/cctv1"
    ],
    "alive": true,
    "alive_sources": [
-    "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8"
+    "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1",
+    "http://j.s.bkpcp.top/jj/cctv1"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
-    "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8"
+    "http://120.198.84.146:9901/tsfile/live/1023_1.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1",
+    "http://j.s.bkpcp.top/jj/cctv1"
    ]
   },
   {
@@ -308,17 +335,23 @@
    "logo": "https://img.freetv.us.ci/CCTV-2%E8%B4%A2%E7%BB%8F.png",
    "sources": [
     "http://183.162.120.239:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv2",
+    "http://j.s.bkpcp.top/jj/cctv2"
    ],
    "alive": true,
    "alive_sources": [
     "http://183.162.120.239:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv2",
+    "http://j.s.bkpcp.top/jj/cctv2"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
     "http://183.162.120.239:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://125.43.242.222:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv2",
+    "http://j.s.bkpcp.top/jj/cctv2"
    ]
   },
   {
@@ -327,15 +360,18 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-3%E7%BB%BC%E8%89%BA.png",
    "sources": [
-    "http://139.227.221.198:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://139.227.221.198:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://j.s.bkpcp.top/jj/cctv3"
    ],
    "alive": true,
    "alive_sources": [
-    "http://139.227.221.198:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://139.227.221.198:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://j.s.bkpcp.top/jj/cctv3"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8",
-    "http://139.227.221.198:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://139.227.221.198:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://j.s.bkpcp.top/jj/cctv3"
    ]
   },
   {
@@ -343,11 +379,19 @@
    "name": "CCTV-4 中文国际",
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",
-   "sources": [],
+   "sources": [
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv4",
+    "http://j.s.bkpcp.top/jj/cctv4"
+   ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv4",
+    "http://j.s.bkpcp.top/jj/cctv4"
+   ],
    "alive_urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv4",
+    "http://j.s.bkpcp.top/jj/cctv4"
    ]
   },
   {
@@ -356,15 +400,21 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-5%E4%BD%93%E8%82%B2.png",
    "sources": [
-    "http://101.66.199.59:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.199.59:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5",
+    "http://j.s.bkpcp.top/jj/cctv5"
    ],
    "alive": true,
    "alive_sources": [
-    "http://101.66.199.59:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.199.59:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5",
+    "http://j.s.bkpcp.top/jj/cctv5"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8",
-    "http://101.66.199.59:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.199.59:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5",
+    "http://j.s.bkpcp.top/jj/cctv5"
    ]
   },
   {
@@ -407,15 +457,21 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",
    "sources": [
-    "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv8",
+    "http://j.s.bkpcp.top/jj/cctv8"
    ],
    "alive": true,
    "alive_sources": [
-    "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv8",
+    "http://j.s.bkpcp.top/jj/cctv8"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-    "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv8",
+    "http://j.s.bkpcp.top/jj/cctv8"
    ]
   },
   {
@@ -441,15 +497,21 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-11%E6%88%8F%E6%9B%B2.png",
    "sources": [
-    "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11",
+    "http://j.s.bkpcp.top/jj/cctv11"
    ],
    "alive": true,
    "alive_sources": [
-    "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11",
+    "http://j.s.bkpcp.top/jj/cctv11"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8",
-    "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.195.168:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv11",
+    "http://j.s.bkpcp.top/jj/cctv11"
    ]
   },
   {
@@ -458,15 +520,18 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-13%E6%96%B0%E9%97%BB.png",
    "sources": [
-    "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13"
    ],
    "alive": true,
    "alive_sources": [
-    "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
-    "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13"
    ]
   },
   {
@@ -475,15 +540,18 @@
    "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
    "logo": "https://img.freetv.us.ci/CCTV-14%E5%B0%91%E5%84%BF.png",
    "sources": [
-    "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
    ],
    "alive": true,
    "alive_sources": [
-    "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
-    "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
    ]
   },
   {
@@ -544,17 +612,20 @@
    "logo": "https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",
    "sources": [
     "http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://101.27.17.233:4080/hls/22/index.m3u8"
+    "http://101.27.17.233:4080/hls/22/index.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws"
    ],
    "alive": true,
    "alive_sources": [
     "http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://101.27.17.233:4080/hls/22/index.m3u8"
+    "http://101.27.17.233:4080/hls/22/index.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws"
    ],
    "alive_urls": [
     "http://110.241.189.123:808/hls/23/index.m3u8",
     "http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://101.27.17.233:4080/hls/22/index.m3u8"
+    "http://101.27.17.233:4080/hls/22/index.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws"
    ]
   },
   {
@@ -659,13 +730,11 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://111.61.236.247:9081/hls/67/index.m3u8",
-    "http://183.164.84.146:4022/rtp/238.1.79.61:4624"
+    "http://111.61.236.247:9081/hls/67/index.m3u8"
    ],
    "alive_urls": [
     "http://183.162.120.239:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://111.61.236.247:9081/hls/67/index.m3u8",
-    "http://183.164.84.146:4022/rtp/238.1.79.61:4624"
+    "http://111.61.236.247:9081/hls/67/index.m3u8"
    ]
   },
   {
@@ -678,14 +747,9 @@
     "http://60.223.78.230:7000/rtp/226.0.2.225:9712"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://183.164.84.146:4022/rtp/238.1.79.57:4592",
-    "http://60.223.78.230:7000/rtp/226.0.2.225:9712"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://111.61.236.247:9081/hls/58/index.m3u8",
-    "http://183.164.84.146:4022/rtp/238.1.79.57:4592",
-    "http://60.223.78.230:7000/rtp/226.0.2.225:9712"
+    "http://111.61.236.247:9081/hls/58/index.m3u8"
    ]
   },
   {
@@ -1185,14 +1249,9 @@
     "http://27.223.190.187:4001/rtp/239.253.254.159:8000"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://27.223.171.126:4002/rtp/239.253.254.159:8000",
-    "http://27.223.190.187:4001/rtp/239.253.254.159:8000"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://27.223.171.126:4002/rtp/239.253.254.159:8000",
-    "http://27.223.190.187:4001/rtp/239.253.254.159:8000"
+    "http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   },
   {
@@ -1229,14 +1288,9 @@
     "http://27.223.190.187:4001/rtp/239.253.254.22:8000"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://27.223.171.126:4002/rtp/239.253.254.22:8000",
-    "http://27.223.190.187:4001/rtp/239.253.254.22:8000"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://27.223.171.126:4002/rtp/239.253.254.22:8000",
-    "http://27.223.190.187:4001/rtp/239.253.254.22:8000"
+    "http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   },
   {
@@ -1249,14 +1303,9 @@
     "http://27.223.190.187:4001/rtp/239.253.254.160:8000"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://27.223.171.126:4002/rtp/239.253.254.160:8000",
-    "http://27.223.190.187:4001/rtp/239.253.254.160:8000"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://27.223.171.126:4002/rtp/239.253.254.160:8000",
-    "http://27.223.190.187:4001/rtp/239.253.254.160:8000"
+    "http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   },
   {
@@ -1269,14 +1318,9 @@
     "http://27.223.171.126:4002/rtp/239.253.254.25:8000"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://27.223.190.187:4001/rtp/239.253.254.25:8000",
-    "http://27.223.171.126:4002/rtp/239.253.254.25:8000"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://27.223.190.187:4001/rtp/239.253.254.25:8000",
-    "http://27.223.171.126:4002/rtp/239.253.254.25:8000"
+    "http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   },
   {
@@ -1459,31 +1503,56 @@
    "name": "CCTV-4 欧洲",
    "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419",
    "logo": "https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",
-   "alive": false,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": []
+   "sources": [
+    "http://k.061899.xyz/k.php?id=cctv4o"
+   ],
+   "alive": true,
+   "alive_sources": [
+    "http://k.061899.xyz/k.php?id=cctv4o"
+   ],
+   "alive_urls": [
+    "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419",
+    "http://k.061899.xyz/k.php?id=cctv4o"
+   ]
   },
   {
    "group": "央视卫视",
    "name": "CCTV-4 美洲",
    "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807416",
    "logo": "https://img.freetv.us.ci/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",
-   "alive": false,
-   "sources": [],
-   "alive_sources": [],
-   "alive_urls": []
+   "sources": [
+    "http://k.061899.xyz/k.php?id=cctv4m",
+    "http://47.100.80.251:50001/608807416"
+   ],
+   "alive": true,
+   "alive_sources": [
+    "http://k.061899.xyz/k.php?id=cctv4m",
+    "http://47.100.80.251:50001/608807416"
+   ],
+   "alive_urls": [
+    "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807416",
+    "http://k.061899.xyz/k.php?id=cctv4m",
+    "http://47.100.80.251:50001/608807416"
+   ]
   },
   {
    "group": "央视卫视",
    "name": "中国农林卫视",
    "url": "http://110.72.52.63:808/hls/18/index.m3u8",
    "logo": "",
-   "sources": [],
+   "sources": [
+    "http://47.100.80.251:50001/956904896",
+    "http://bobohome.ignorelist.com:20247/migu?id=956904896"
+   ],
    "alive": true,
-   "alive_sources": [],
+   "alive_sources": [
+    "http://47.100.80.251:50001/956904896",
+    "http://bobohome.ignorelist.com:20247/migu?id=956904896"
+   ],
    "alive_urls": [
-    "http://110.72.52.63:808/hls/18/index.m3u8"
+    "http://110.72.52.63:808/hls/18/index.m3u8",
+    "http://47.100.80.251:50001/956904896",
+    "http://bobohome.ignorelist.com:20247/migu?id=956904896"
    ]
   }
  ]
