@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 07:03",
+ "updated": "2026-12-29 09:57",
  "total": 86,
- "alive": 74,
+ "alive": 73,
  "channels": [
   {
    "group": "央视卫视",
@@ -452,12 +452,9 @@
     "http://198.204.228.26/live/cwjd.m3u8"
    ],
    "alive": true,
-   "alive_sources": [
-    "http://198.204.228.26/live/cwjd.m3u8"
-   ],
+   "alive_sources": [],
    "alive_urls": [
-    "http://8.138.7.223/tv/cwjd.php",
-    "http://198.204.228.26/live/cwjd.m3u8"
+    "http://8.138.7.223/tv/cwjd.php"
    ]
   },
   {
@@ -1066,12 +1063,10 @@
    "name": "央视台球",
    "url": "http://173.208.212.130:8181/720p/ystq.m3u8",
    "logo": "https://img.freetv.us.ci/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png",
-   "alive": true,
+   "alive": false,
    "sources": [],
    "alive_sources": [],
-   "alive_urls": [
-    "http://173.208.212.130:8181/720p/ystq.m3u8"
-   ]
+   "alive_urls": []
   },
   {
    "group": "央视卫视",
