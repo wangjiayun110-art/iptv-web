@@ -1,8 +1,8 @@
 {
   "_note": "官网口径单一来源（2026-12-27）：星港电视发新版/星港导航站数变化时只改这里，gen-seo-pages.py 每日生成 FAQ/llms/index 及静态页时自动引用，勿在模板里写死版本号与站数。",
-  "freetv_version": "2.4.84",
+  "freetv_version": "2.4.91",
   "xinggang_nav_categories": 19,
   "xinggang_nav_sites": 261,
   "xinggang_nav_url": "https://xinggangtv.com/",
-  "xinggangtv_version": "1.0.49"
+  "xinggangtv_version": "1.0.56"
 }
