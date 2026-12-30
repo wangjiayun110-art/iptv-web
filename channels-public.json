@@ -28,7 +28,11 @@
   "group": "央视卫视",
   "name": "浙江钱江都市",
   "url": "https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
-  "logo": "浙江钱江都市.svg"
+  "logo": "浙江钱江都市.svg",
+  "sources": [
+   "http://122.246.145.231:8188/rtp/233.50.201.132:5140",
+   "http://122.246.144.119:8188/rtp/233.50.201.132:5140"
+  ]
  },
  {
   "group": "纪录片",
@@ -85,7 +89,10 @@
   "group": "央视卫视",
   "logo": "湖南卫视.png",
   "sources": [
-   "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8",
+   "http://ottalhd.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.ts",
+   "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws"
   ]
  },
  {
@@ -326,7 +333,9 @@
   "url": "http://183.129.255.66:8480/hls/17/index.m3u8",
   "logo": "CCTV-16奥林匹克.png",
   "sources": [
-   "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?BR=td",
+   "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16"
   ]
  },
  {
@@ -637,7 +646,9 @@
   "group": "央视卫视",
   "logo": "三沙卫视.png",
   "sources": [
-   "http://122.141.60.94:8888/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://122.141.60.94:8888/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://907698324.xyz:7088/udp/239.77.1.117:5146",
+   "http://yanshifen.top:8889/rtp/239.77.1.117:5146"
   ]
  },
  {
@@ -645,7 +656,10 @@
   "name": "大湾区卫视",
   "url": "http://167.88.62.43:64011/0.ts",
   "logo": "大湾区卫视.png",
-  "sources": []
+  "sources": [
+   "http://907698324.xyz:7088/udp/239.77.0.9:5146",
+   "http://47.100.80.251:50001/608917627"
+  ]
  },
  {
   "group": "央视卫视",
@@ -653,7 +667,9 @@
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8",
   "logo": "云南卫视.png",
   "sources": [
-   "http://139.211.217.166:9004/hls/56/index.m3u8"
+   "http://139.211.217.166:9004/hls/56/index.m3u8",
+   "http://907698324.xyz:7088/udp/239.77.0.62:5146",
+   "http://yanshifen.top:8889/rtp/239.77.0.62:5146"
   ]
  },
  {
@@ -662,7 +678,9 @@
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8",
   "logo": "兵团卫视.png",
   "sources": [
-   "http://139.211.217.166:9004/hls/42/index.m3u8"
+   "http://139.211.217.166:9004/hls/42/index.m3u8",
+   "http://907698324.xyz:7088/udp/239.77.0.77:5146",
+   "http://yanshifen.top:8889/rtp/239.77.0.77:5146"
   ]
  },
  {
@@ -808,7 +826,9 @@
   "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8",
   "logo": "金鹰卡通.png",
   "sources": [
-   "http://125.43.240.182:85/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://125.43.240.182:85/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://907698324.xyz:7088/udp/239.77.1.52:5146",
+   "http://124.90.45.52:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -838,7 +858,9 @@
   "url": "http://173.208.212.130:8181/1080p/fyyy.m3u8",
   "logo": "风云音乐.png",
   "sources": [
-   "http://120.198.84.146:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://120.198.84.146:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://907698324.xyz:7088/udp/239.253.43.29:5146",
+   "http://60.223.78.230:7000/rtp/226.0.2.220:9672"
   ]
  },
  {
@@ -847,7 +869,9 @@
   "url": "http://122.141.60.94:8888/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "央视台球.png",
   "sources": [
-   "http://113.9.165.223:9003/hls/77/index.m3u8"
+   "http://113.9.165.223:9003/hls/77/index.m3u8",
+   "http://907698324.xyz:7088/udp/239.253.43.21:5146",
+   "http://60.223.78.230:7000/rtp/226.0.2.216:9640"
   ]
  },
  {
@@ -866,7 +890,8 @@
   "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419",
   "logo": "CCTV-4中文国际.png",
   "sources": [
-   "http://k.061899.xyz/k.php?id=cctv4o"
+   "http://k.061899.xyz/k.php?id=cctv4o",
+   "http://47.100.80.251:50001/608807419"
   ]
  },
  {
