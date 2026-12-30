@@ -1,0 +1,1 @@
+{"apkUrl": "https://img.freetv.us.ci/freetv/beta/freetv-beta.apk", "force": false, "notes": "v2.4.93 内测：设置菜单改超级直播 VST 单层皮肤（全屏黑带+右侧竖排滚轮+自绘蓝色线条图标+红针白星，换源/音轨/超时换源按线路数动态隐藏）；开机红包海报停留 5.5s→10s（任意键可跳过），修 8s 硬超时提前截断", "versionCode": 107, "versionName": "2.4.93", "sha256": "c172d0b23ca09b27795e04c0f2eee99e0befcce065f47edcf78afb3abd325430", "bytes": 10123043}
