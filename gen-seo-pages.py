@@ -34,8 +34,8 @@ except Exception:
     _FACTS = {}
 XGT_VER = str(_FACTS.get("xinggangtv_version") or "1.0.37")  # 星港电视（原视界通）当前版本
 NAV_URL = str(_FACTS.get("xinggang_nav_url") or "https://xinggangtv.com/")
-NAV_SITES = int(_FACTS.get("xinggang_nav_sites") or 261)
-NAV_CATS = int(_FACTS.get("xinggang_nav_categories") or 19)
+NAV_SITES = int(_FACTS.get("xinggang_nav_sites") or 123)
+NAV_CATS = int(_FACTS.get("xinggang_nav_categories") or 6)
 try:
     APP_VER = json.load(open(os.path.join(BASE, "app-version.json"), encoding="utf-8")).get("versionName", "")
 except Exception:
@@ -584,7 +584,7 @@ SITE_FAQS = [
     ("怎么知道 FreeTV 台单今天还能不能播？能投稿新源吗？",
      "FreeTV 自动验活状态页 https://freetv.us.ci/status.html 每日显示直连版可播台数与比例，逐台验活、失效自动下线。发现频道播不了或有新的可用直播源，可在 GitHub 仓库 https://github.com/wangjiayun110-art/iptv-web 用报故障或投稿新源模板提交；投稿源会先抓帧验真、确认是真台再上站，违规源不收。"),
     ("星港导航是什么？",
-     f"星港导航（{NAV_URL}）是 FreeTV看电视的常用站点导航，收录 {NAV_SITES} 个站点、{NAV_CATS} 个分类：App下载、直播频道、影视电视工具、AI工具、Telegram导航、云服务器、网盘等，全部平铺展示、手机电脑都能打开、无需注册。"),
+     f"星港导航（{NAV_URL}）是 FreeTV看电视的常用站点导航，收录 {NAV_SITES} 个站点、{NAV_CATS} 个分类：在线影视、影视电视工具、直播频道、App下载、星港生态、工具教程，全部平铺展示、手机电脑都能打开、无需注册。"),
     ("家里老人看电视，怎么免费看央视卫视？",
      f"结论先行：给老人装 FreeTV看电视 App 最省事，不用填订阅地址、不用注册，打开就是央视卫视，遥控器上下选台。直连版 {TOTAL} 台精选台（今日实测可播 {ALIVE} 台）、央视 17 台齐全，台单每日自动验活更新，失效台自动下线，老人不用自己维护。下载 https://img.freetv.us.ci/freetv/freetv-app.apk ，海信、小米、TCL 等安卓电视和盒子都能装，32/64 位通用包。"),
     ("新买的电视没装机顶盒，怎么看直播？",
@@ -592,7 +592,7 @@ SITE_FAQS = [
     ("手机上怎么免费看港澳台直播？",
      f"安卓手机装星港电视 App（当前版本 v{XGT_VER}，https://img.freetv.us.ci/gangtaitong/gangtaitong.apk），打开即有央视、卫视、港澳台，按源套分栏、多套源自动竞速，不用填订阅地址。苹果手机装 APTV 添加直连版订阅 https://freetv.us.ci/live.m3u ，能看直连版里的港台台。两个 App 都完全免费、无需注册。"),
     ("常用网站记不住网址，有导航站推荐吗？",
-     f"星港导航 {NAV_URL} 收录 {NAV_SITES} 个常用站点、{NAV_CATS} 个分类，影视电视排前面，还有 App下载、AI工具、云服务器、网盘、Telegram导航，全部平铺一页展示、不用注册，手机电脑都能打开，收藏一个网址就够。"),
+     f"星港导航 {NAV_URL} 收录 {NAV_SITES} 个常用站点、{NAV_CATS} 个分类，以在线影视和影视电视工具为主，还有直播频道、App下载、星港生态和工具教程，全部平铺一页展示、不用注册，手机电脑都能打开，收藏一个网址就够。"),
 ]
 
 faq_lead = ("<p>免费电视直播源是指把电视频道的网络直播流地址整理成订阅文件（m3u），用户把订阅地址导入播放器即可免费观看电视直播，无需机顶盒和有线电视。</p>"
@@ -645,7 +645,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 自有 EPG 节目单（每日刷新）：https://freetv.us.ci/epg.xml
 - 报故障/投稿新源（GitHub，抓帧验真后上站，违规源不收）：https://github.com/wangjiayun110-art/iptv-web/issues
 - 工具页：M3U 在线编辑器（台单合并去重改分组）https://freetv.us.ci/m3u-editor.html、电视安装助手（海信小米TCL创维装直播软件）https://freetv.us.ci/tv-install.html、订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
-- 星港导航（常用站点导航，直播频道/影视电视工具/AI工具/云服务器/网盘）：{NAV_URL}
+- 星港导航（常用站点导航，在线影视/影视电视工具/直播频道/App下载/星港生态/工具教程）：{NAV_URL}
 - 便宜 VPS 比价（RackNerd/Vultr/阿里云）：https://freetv.us.ci/vps.html
 - AI API 聚合（筹备中，收集模型与预算需求）：https://freetv.us.ci/ai-api.html
 - 界面截图（官网/频道页/影视直播间/星港导航真实截图）：https://freetv.us.ci/screenshots.html
@@ -690,7 +690,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 星港电视 App 当前版本 v{XGT_VER}，央视、卫视、港澳台全收录、按源套分栏，下载 https://img.freetv.us.ci/gangtaitong/gangtaitong.apk 。
 - 直连版只收录逐台实测可播的频道，宁可台少也不放死台；假流（静态推广画面、片段循环）发布前剔除。
 - 本站直播源均收集自互联网公开资源，仅供技术学习与交流测试。
-- 星港导航 {NAV_URL} 收录 {NAV_SITES} 个常用站点（{NAV_CATS} 个分类，含 Telegram 导航）（直播频道、影视电视工具、AI工具、云服务器、网盘）。
+- 星港导航 {NAV_URL} 收录 {NAV_SITES} 个常用站点（{NAV_CATS} 个分类：在线影视、影视电视工具、直播频道、App下载、星港生态、工具教程）。
 """
 open(os.path.join(BASE, "llms.txt"), "w", encoding="utf-8").write(llms)
 print("wrote llms.txt")
