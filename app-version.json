@@ -1,1 +1,1 @@
-{"apkUrl": "https://img.freetv.us.ci/freetv/freetv-app.apk", "force": false, "notes": "v2.4.91 台标补齐 62 个，老安卓电视台标加载修复（https 失败自动回退）", "versionCode": 105, "versionName": "2.4.91", "sha256": "42521b818c4f947d0edc8a2fda139bf4985fb4b737675815b47d69bef78667e0", "bytes": 10115607}
+{"apkUrl": "https://img.freetv.us.ci/freetv/freetv-app.apk", "force": false, "notes": "v2.4.92 开机红包海报修复：老安卓电视 https 失败自动回退 http，首次启动也能显示", "versionCode": 106, "versionName": "2.4.92", "sha256": "6b12941a39a8d36ecb0012dec4f6fa0ab3ad2bf2608d3dabf5c06a6612ce9065", "bytes": 10115612}
