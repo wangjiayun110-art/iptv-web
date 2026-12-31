@@ -1,0 +1,140 @@
+{
+  "logo": "https://img.freetv.us.ci/{name}.png",
+  "sites": [
+    {
+      "key": "bfzy",
+      "name": "暴风资源",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "国产动漫",
+        "大陆综艺",
+        "短剧大全"
+      ]
+    },
+    {
+      "key": "lzi",
+      "name": "量子资源",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
+    },
+    {
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
+    },
+    {
+      "key": "rycj",
+      "name": "如意资源",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
+    },
+    {
+      "key": "uku",
+      "name": "UKU资源",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "国产剧",
+        "港澳剧",
+        "综艺",
+        "动漫",
+        "短剧"
+      ]
+    },
+    {
+      "key": "mdzy",
+      "name": "魔都资源",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "epg": "https://freetv.us.ci/epg.xml",
+      "logo": "https://img.freetv.us.ci/{name}.png",
+      "name": "FreeTV 精选直连（85台·每日验活）",
+      "type": 0,
+      "url": "https://freetv.us.ci/live.m3u"
+    },
+    {
+      "epg": "https://freetv.us.ci/epg.xml",
+      "logo": "https://img.freetv.us.ci/{name}.png",
+      "name": "星港电视 港台频道（138台·公开直连）",
+      "type": 0,
+      "url": "https://app.xinggangtv.com/xinggang-hktw.m3u"
+    },
+    {
+      "name": "FreeTV P2P 644台（酷9/需协议引擎）",
+      "type": 0,
+      "url": "https://freetv.us.ci/tvbus.m3u"
+    },
+    {
+      "name": "FreeTV 影视直播间（虎牙+斗鱼·3小时更新）",
+      "type": 0,
+      "url": "https://freetv.us.ci/yingshi.m3u"
+    }
+  ],
+  "parses": []
+}

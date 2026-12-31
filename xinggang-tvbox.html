@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>星港影视 TVBox 单仓接口 - 6 个影视源 + 4 组直播 | 星港电视</title>
-<meta name="description" content="星港影视 TVBox 单仓接口：https://app.xinggangtv.com/xinggang-tvbox.json，一个标准单仓 JSON 里含暴风、量子、非凡、如意、UKU、魔都 6 个影视采集源，以及星港电视港台频道（138 台）和 FreeTV 精选直连、P2P、影视直播间共四组直播，TVBox / 影视仓 / OK影视 填配置地址即可。">
+<meta name="description" content="星港影视 TVBox 单仓接口：https://app.xinggangtv.com/tv.json，一个标准单仓 JSON 里含暴风、量子、非凡、如意、UKU、魔都 6 个影视采集源，以及星港电视港台频道（138 台）和 FreeTV 精选直连、P2P、影视直播间共四组直播，TVBox / 影视仓 / OK影视 填配置地址即可。">
 <link rel="canonical" href="https://app.xinggangtv.com/xinggang-tvbox.html">
 <meta name="robots" content="index,follow">
 <meta property="og:title" content="星港影视 TVBox 单仓接口 - 6 个影视源 + 4 组直播">
@@ -23,14 +23,14 @@
 <meta name="twitter:image" content="https://img.freetv.us.ci/og.png">
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://app.xinggangtv.com/xinggang-tvbox.html#webpage", "name": "星港影视 TVBox 单仓接口 - 6 个影视源 + 4 组直播", "url": "https://app.xinggangtv.com/xinggang-tvbox.html", "description": "星港影视 TVBox 单仓接口：https://app.xinggangtv.com/xinggang-tvbox.json，一个标准单仓 JSON 里含 6 个影视采集源与四组直播（含星港电视港台频道 138 台）。", "inLanguage": "zh-CN", "dateModified": "2026-12-31", "isPartOf": {"@id": "https://freetv.us.ci/#website"}, "publisher": {"@id": "https://freetv.us.ci/#organization"}}
+{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://app.xinggangtv.com/xinggang-tvbox.html#webpage", "name": "星港影视 TVBox 单仓接口 - 6 个影视源 + 4 组直播", "url": "https://app.xinggangtv.com/xinggang-tvbox.html", "description": "星港影视 TVBox 单仓接口：https://app.xinggangtv.com/tv.json，一个标准单仓 JSON 里含 6 个影视采集源与四组直播（含星港电视港台频道 138 台）。", "inLanguage": "zh-CN", "dateModified": "2026-12-31", "isPartOf": {"@id": "https://freetv.us.ci/#website"}, "publisher": {"@id": "https://freetv.us.ci/#organization"}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FreeTV 免费直播源", "item": "https://freetv.us.ci/"}, {"@type": "ListItem", "position": 2, "name": "TVBox 接口教程", "item": "https://freetv.us.ci/tvbox.html"}, {"@type": "ListItem", "position": 3, "name": "星港影视 TVBox 单仓", "item": "https://app.xinggangtv.com/xinggang-tvbox.html"}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"星港影视 TVBox 单仓地址是什么？","acceptedAnswer":{"@type":"Answer","text":"地址是 https://app.xinggangtv.com/xinggang-tvbox.json。打开 TVBox、影视仓或 OK影视，进入设置中的配置地址，粘贴后确认，返回首页就能看到 6 个影视站点，直播分组在直播页里。"}},
+{"@type":"Question","name":"星港影视 TVBox 单仓地址是什么？","acceptedAnswer":{"@type":"Answer","text":"地址是 https://app.xinggangtv.com/tv.json。打开 TVBox、影视仓或 OK影视，进入设置中的配置地址，粘贴后确认，返回首页就能看到 6 个影视站点，直播分组在直播页里。"}},
 {"@type":"Question","name":"星港影视单仓和 FreeTV 的 tvbox.json 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"https://freetv.us.ci/tvbox.json 只有直播三组；星港影视单仓除了这三组，还多了星港电视港台频道（138 台，公开直链）和暴风、量子、非凡、如意、UKU、魔都 6 个影视点播站点，电影、剧集、综艺、动漫可以搜。只看直播用前者更轻。"}},
 {"@type":"Question","name":"单仓里的影视站点怎么打不开或搜不到？","acceptedAnswer":{"@type":"Answer","text":"影视站点直连上游采集源，个别网络或地区访问不稳定属正常，换一个站点试试；也可以先在 TVBox 接口检测页检查单仓结构是否正常。直播打不开先换同组其他频道，P2P 分组需要酷9等带协议引擎的播放器。"}},
 {"@type":"Question","name":"单仓里有哪些分类？","acceptedAnswer":{"@type":"Answer","text":"每个影视站点只开放常规分类：动作片、国产剧、香港剧、港澳剧、大陆综艺、综艺、动漫、国产动漫、短剧等，成人分类不在内。"}}
@@ -78,9 +78,9 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <div class="card">
 <h3>星港影视 TVBox 单仓</h3>
 <p>适用于 TVBox、影视仓、OK影视等支持自定义配置的播放器。标准单仓格式：sites 里是 6 个影视站点，lives 里是星港电视港台频道和 FreeTV 精选直连、P2P、影视直播间四组直播，没有第三方蜘蛛依赖，填地址就能加载。</p>
-<div class="suburl"><input id="apiUrl" readonly value="https://app.xinggangtv.com/xinggang-tvbox.json"><button onclick="copyUrl()">复制接口</button></div>
+<div class="suburl"><input id="apiUrl" readonly value="https://app.xinggangtv.com/tv.json"><button onclick="copyUrl()">复制接口</button></div>
 </div>
-<div class="note" style="margin-top:12px">备用地址：<code>https://freetv.us.ci/xinggang-tvbox.json</code>，和上面是同一份文件，哪个能打开用哪个。</div>
+<div class="note" style="margin-top:12px">备用地址：<code>https://freetv.us.ci/tv.json</code>；旧的长地址 <code>https://app.xinggangtv.com/tv.json</code> 也继续有效。几个地址都是同一份文件，哪个能打开用哪个。</div>
 
 <h2>里面有什么</h2>
 <div class="cards">
