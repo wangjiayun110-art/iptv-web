@@ -94,7 +94,7 @@ footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color
 {"@type":"Question","name":"为什么有的站点显示“爬虫”或“未检测”？","acceptedAnswer":{"@type":"Answer","text":"csp_ 开头的站点依赖播放器加载爬虫，本工具不能直接测其连通性；直连站点最多检测前 24 个，其余标为未检测。多仓最多检查前 10 个子仓，所有子仓合计最多抽测 24 个直连站点。"}},
 {"@type":"Question","name":"检测支持哪些接口地址？","acceptedAnswer":{"@type":"Answer","text":"只支持 IPv4 可访问的公网 http/https 地址，端口限 80、443、8080、8443；内网地址、其它端口和 IPv6 地址不检测。单次最多读取 600 KB 的接口内容，直接粘贴的 JSON 最多 512 KB。"}},
 {"@type":"Question","name":"检测结果里的干净地址是什么？","acceptedAnswer":{"@type":"Answer","text":"就是从你粘贴的内容里提取出的接口地址，保留原地址及其查询参数，去掉外部多余文字。多仓接口还会列出已检查的子仓地址，方便单独复制。"}},
-{"@type":"Question","name":"星港影视 TVBox 单仓是什么？","acceptedAnswer":{"@type":"Answer","text":"星港影视单仓地址是 https://app.xinggangtv.com/tv.json，标准单仓配置：sites 里有 6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放常规影视分类），lives 里是星港电视港台频道（138 台）和 FreeTV 精选直连、P2P、影视直播间四组直播，app.xinggangtv.com 和 freetv.us.ci 两个地址是同一份文件。点上面的「试试星港影视单仓」可以直接检测。"}}
+{"@type":"Question","name":"星港影视 TVBox 单仓是什么？","acceptedAnswer":{"@type":"Answer","text":"星港影视单仓地址是 https://xinggangtv.com/tv，标准单仓配置：sites 里有 6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放常规影视分类），lives 里是星港电视港台频道（138 台）和 FreeTV 精选直连、P2P、影视直播间四组直播，app.xinggangtv.com 和 freetv.us.ci 两个地址是同一份文件。点上面的「试试星港影视单仓」可以直接检测。"}}
 ]}
 </script>
 </head>
@@ -122,7 +122,7 @@ footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color
 
 <div class="card" id="backlinks">
 <h3>相关入口</h3>
-<p class="hint" style="line-height:2.2">找现成的 TVBox / IPTV 接口，去星港导航的接口目录：<a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">https://xinggangtv.com/interfaces</a><br>想用本站接口，看 TVBox 接口添加教程：<a href="tvbox.html">TVBox 直播源接口怎么添加</a>（直播接口 <a href="tvbox.json">https://freetv.us.ci/tvbox.json</a>，影视+直播单仓 <a href="https://app.xinggangtv.com/tv.json">https://app.xinggangtv.com/tv.json</a>，都可以直接粘到上面检测一下）</p>
+<p class="hint" style="line-height:2.2">找现成的 TVBox / IPTV 接口，去星港导航的接口目录：<a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">https://xinggangtv.com/interfaces</a><br>想用本站接口，看 TVBox 接口添加教程：<a href="tvbox.html">TVBox 直播源接口怎么添加</a>（直播接口 <a href="tvbox.json">https://freetv.us.ci/tvbox.json</a>，影视+直播单仓 <a href="https://xinggangtv.com/tv">https://xinggangtv.com/tv</a>，都可以直接粘到上面检测一下）</p>
 </div>
 
 <div class="card faq">
@@ -142,7 +142,7 @@ footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color
 <h3>检测结果里的干净地址是什么？</h3>
 <p>就是从你粘贴的内容里提取出的接口地址，保留原地址及其查询参数，去掉外部多余文字。多仓接口还会列出已检查的子仓地址，方便单独复制。</p>
 <h3>星港影视 TVBox 单仓是什么？</h3>
-<p>星港影视单仓地址是 https://app.xinggangtv.com/tv.json，标准单仓配置：sites 里有 6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放常规影视分类），lives 里是星港电视港台频道（138 台）和 FreeTV 精选直连、P2P、影视直播间四组直播，app.xinggangtv.com 和 freetv.us.ci 两个地址是同一份文件。点上面的「试试星港影视单仓」可以直接检测。</p>
+<p>星港影视单仓地址是 https://xinggangtv.com/tv，标准单仓配置：sites 里有 6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放常规影视分类），lives 里是星港电视港台频道（138 台）和 FreeTV 精选直连、P2P、影视直播间四组直播，app.xinggangtv.com 和 freetv.us.ci 两个地址是同一份文件。点上面的「试试星港影视单仓」可以直接检测。</p>
 </div>
 
 <footer>FreeTV 免费直播源 · <a href="./">首页</a> · <a href="tvbox.html">TVBox 接口教程</a> · <a href="checker.html">直播源检测</a> · <a href="m3u-editor.html">M3U 编辑器</a> · <a href="convert.html">格式转换</a> · <a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">星港导航接口目录</a><br>本站总访问量 <span id="ftv-site-pv">—</span> 次 · 访客数 <span id="ftv-site-uv">—</span> 人</footer>
@@ -155,13 +155,16 @@ function $(id){return document.getElementById(id);}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function secs(ms){return ms==null?'—':(ms>=1000?(ms/1000).toFixed(1)+' 秒':ms+' 毫秒');}
 function clearAll(){$('input').value='';$('result').innerHTML='';$('stat').textContent='';copyList=[];}
-function fillXg(){$('input').value='https://freetv.us.ci/tv.json';run();}
+function fillXg(){$('input').value='https://xinggangtv.com/tv';run();}
 function setStat(html,isErr){var s=$('stat');s.innerHTML=isErr?('<span class="bad">'+html+'</span>'):html;}
 function run(){
   var text=$('input').value.replace(/^\s+|\s+$/g,'');
   if(!text){alert('先粘贴 TVBox 接口地址或接口 JSON 内容');return;}
   var mirrorNote='';
-  if(/^https?:\/\/app\.xinggangtv\.com(\/|\?|$)/i.test(text)){
+  if(/^https?:\/\/(www\.)?xinggangtv\.com\/tv(\?.*)?$/i.test(text)){
+    text='https://freetv.us.ci/tv.json';
+    mirrorNote='（xinggangtv.com/tv 与 freetv.us.ci/tv.json 是同一份文件，已改用 freetv.us.ci 地址检测）';
+  }else if(/^https?:\/\/app\.xinggangtv\.com(\/|\?|$)/i.test(text)){
     text=text.replace(/^https?:\/\/app\.xinggangtv\.com/i,'https://freetv.us.ci');
     mirrorNote='（app.xinggangtv.com 与 freetv.us.ci 是同一份文件，已改用 freetv.us.ci 地址检测）';
   }
