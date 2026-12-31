@@ -1,8 +1,6 @@
 #EXTM3U
 # FreeTV 免费直播源 · 酷9 P2P 台单（tvbus）
 # 官网 https://freetv.us.ci/ · 台数随主播开播浮动 · 转载请保留出处
-#EXTINF:-1 tvg-id="TVB 功夫台" tvg-name="TVB 功夫台" group-title="港澳",TVB 功夫台
-http://47.93.121.23:8081/hls/sgmy/tvb-kungfu/index.m3u8
 #EXTINF:-1 group-title="大陸",CCTV1綜合
 tvbus://3BBc3zTuYpaA8jviVRfsDTbZtA2bfxsBudQL5GrMe7TWyk1o9c
 #EXTINF:-1 group-title="大陸",CCTV2財經
@@ -975,14 +973,10 @@ tvbus://3DZQbZALJrCQfpQxS1gwDmn1Ez7eSXCeZBm82FrgYje2iSgX97
 tvbus://37MLQNqRJn8bWQw57Mkhu3zWJ1fYE3t6cTZgGtXkN1KkKVkudk
 #EXTINF:-1 group-title="體育",BEIN SPORTS 1
 tvbus://3YEMcHm1MXReVu89Eb2mABYJGrMEWWPLpHHjdazcNXoM7bxVU7
-#EXTINF:-1 group-title="體育",BEIN SPORTS 1 ID
-tvbus://4EWXQ6kC3nkAK6V36wmt7Ptw3njGvFvJsTpW6WePWSJejNJ8ah
 #EXTINF:-1 group-title="體育",BEIN SPORTS 1 MY
 tvbus://3ZhdD11JeXHuRVBttrkPS9N43xiD68bC1LNXNjgjRjYBjRxMcv
 #EXTINF:-1 group-title="體育",BEIN SPORTS 2
 tvbus://4WJJuqu3kZLPKouJ9MNKdpcpZznc14HQTZ5iyd83Cv9fEzX6We
-#EXTINF:-1 group-title="體育",BEIN SPORTS 2 ID
-tvbus://4sdmL8iizmb8jyx9cApKF7TZrZMwrJLr1XWp8ywwoDYVxRTNAY
 #EXTINF:-1 group-title="體育",BEIN SPORTS 3
 tvbus://37MLQNqRJn8bWQw57Mkhu3zWJ1fYE3t6cTZgGtXkN1KkKVkudk
 #EXTINF:-1 group-title="體育",BEIN SPORTS 4
@@ -1181,8 +1175,6 @@ tvbus://3j9ddVkqgrBLssruVmQyhYSRu2kxdyYhBJhVbBN1F99cmVuN1n
 tvbus://4B9RcMSt1hQUbuZM2m4LUBkbvm3NLnSrD9BP55o2ujtjCddXK7
 #EXTINF:-1 group-title="新聞",非凡新聞
 tvbus://4pS6LgmNPcYDLhxED97FYyU6A1gSA9SMsvo289xFmFKDvptFQH
-#EXTINF:-1 group-title="少兒",ANIMAX IDN
-tvbus://4rP8nmcr7efoTX5TUnowYzsdjbR1H2Q7eF47Ms7x8U55bjHr2d
 #EXTINF:-1 group-title="少兒",ANIPLUS
 tvbus://31fwnSNy7qoTzECmVaVbZqzdLivp76QhzShTEEFKLi9112sfiW
 #EXTINF:-1 group-title="少兒",DISNEY CHANNEL
@@ -1203,8 +1195,6 @@ tvbus://3o1kzZCaGbiKLhWgxwkMwuUwRdELqCcPXjLYwsED2CL4iN4YVv
 tvbus://496AKL6kfZMtrYx9iYdsGCDyULcSGfrzeYUWj6iR9yV7AVdMY9
 #EXTINF:-1 group-title="少兒",NICK JR (ENG)
 tvbus://4YD296bvHyhvgVwweHqLm5mCJ8JnK1BwFKfyw2GmScdbuxPXVr
-#EXTINF:-1 group-title="少兒",NICK JR (IDN)
-tvbus://3hBvtvxbpxAwVUmWWMbG15Lk2SGSbYptPSapWMAJLmXoCQSPof
 #EXTINF:-1 group-title="少兒",NICK JR.兒童頻道
 tvbus://3WN3djXtW9YyX85Fc31xqUV8rdiR98UKAK6gD6TgYQ3tT9Yvh2
 #EXTINF:-1 group-title="少兒",NICK.JR
@@ -1411,37 +1401,3 @@ tvbus://4r2F6wkRZqaro2efbiREHQ31mZ16ujXXjqd1sy8QPSgUsvRGFK
 tvbus://4ccbHp6kVwNku144zsSiqiuuUyULSkAufPWNXcKZV7E1A4JFaC
 #EXTINF:-1 group-title="越南",VTV9 VN
 tvbus://3tEpBHTdnF14SxkSfhGQ1h2ez6Y9yS75idyLedusrGncCqY9hN
-#EXTINF:-1 group-title="印尼",AFC IN
-tvbus://3UMT8WTiVMU1q4KJrgq9XYeijmPCmjta8UgECUuv7JKcMqoxny
-#EXTINF:-1 group-title="印尼",ARIRANG
-tvbus://3icGM8eY2c39sFKKURKaqA417vKu5Ww85Q9MnFuPAziyAbbzMH
-#EXTINF:-1 group-title="印尼",AXN ID
-tvbus://3dGzNx28FMG27LNCdtMNHiifEM9p6cCBVTppcYXpHGgGvkPWmY
-#EXTINF:-1 group-title="印尼",BLOOMBERG ID
-tvbus://3nD3tVxDfQmK1AQSEgqFk37EnkUQabEGH9iKNGjdTcuuuTNkjE
-#EXTINF:-1 group-title="印尼",CHINESE DRAMA
-tvbus://3vqfATzx4eCJj13pa9mdGqkcC5JgSwNTcNhVHq3YXeN1W9eZLH
-#EXTINF:-1 group-title="印尼",CNBC  ID
-tvbus://3iQ583pR1hr9LLmXjJUtMg1XkHNYLcAucMVsFhx9HCVSLBUAx6
-#EXTINF:-1 group-title="印尼",HBO FAMILY ID
-tvbus://4AeLwb7Yh4A34P6XAPtv5SpKLSSZNLz8nSGsGFdsx5T8ovi9PC
-#EXTINF:-1 group-title="印尼",HBO HD ID
-tvbus://4h1ZJdMscRPwdsPVKp7LY2ZSVQ2WpnftFumJHiLn4xu3dzymNk
-#EXTINF:-1 group-title="印尼",I - KONSER ID
-tvbus://4s3fnpEVu15wnAXkSgsSZiAjRD7odS2CS4pCyiEk6S6RMSAyLJ
-#EXTINF:-1 group-title="印尼",KOMPAS TV
-tvbus://4L26Rh886sD5UT8HEth2T3a3m8HuGYZxVf1hYp7vDeqd7HDinV
-#EXTINF:-1 group-title="印尼",LOVE NATURE
-tvbus://3ExMjyoRFQNAyLTZZZDpCUWctBXehfF7bfqn9peBrjoGATLWZc
-#EXTINF:-1 group-title="印尼",METRO TV
-tvbus://3E3ekJx7arf26JxUf8959WvFZf5WPoj5Scr6TnjCfJ5XbcocD6
-#EXTINF:-1 group-title="印尼",PRAMBORS
-tvbus://4gViKeVZkgPF1qF4uf2FToMz4oJfQTSNk6xKYyiZvqhSVyHDNW
-#EXTINF:-1 group-title="印尼",RODJA TV
-tvbus://48s6PMo8d8oWhFD7aEowHCLQPGzvGgKUJxvPgg4yTziDhoyWC5
-#EXTINF:-1 group-title="印尼",SCTV
-tvbus://3cTHYMprkLZeVpvRziK6SSJGGiuSWzzhjqc1PdsbJZrbugHiBK
-#EXTINF:-1 group-title="印尼",TRANS TV ID
-tvbus://3VrPjWYP2aeGu6g26FZNrHXZjvjBdS3gbqZfkNKfjJEfhotmhn
-#EXTINF:-1 group-title="印尼",TVMU ID
-tvbus://4RGRnwEx5Hyu1R3rfStB7pu9weqKbtcvq3VFVpn9Wfud6hq2rJ
