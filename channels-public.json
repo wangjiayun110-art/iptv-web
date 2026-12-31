@@ -79,8 +79,7 @@
   "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
   "logo": "湖南卫视.png",
   "sources": [
-   "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws"
+   "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -89,10 +88,9 @@
   "group": "央视卫视",
   "logo": "湖南卫视.png",
   "sources": [
-   "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8",
-   "http://ottalhd.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.ts",
-   "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hunws"
+   "http://120.238.94.82:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://ottalhd.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.ts"
   ]
  },
  {
@@ -236,12 +234,12 @@
  {
   "group": "央视卫视",
   "name": "CCTV-6 电影",
-  "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
+  "url": "https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td",
   "logo": "CCTV-6电影.png",
   "sources": [
-   "http://120.198.86.251:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://47.100.80.251:50001/624878396",
-   "https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td"
+   "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8",
+   "http://120.198.86.251:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -378,7 +376,6 @@
   "url": "http://8.138.7.223/tv/cwjd.php",
   "logo": "重温经典.png",
   "sources": [
-   "http://183.162.120.239:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://38.75.136.137:98/gslb/dsdqpub/cwjd.m3u8?auth=testpub",
    "http://198.204.228.26/live/cwjd.m3u8",
    "http://107.150.60.122/live/cwjd.m3u8"
@@ -419,12 +416,8 @@
  {
   "group": "央视卫视",
   "name": "怀旧剧场",
-  "url": "http://183.162.120.239:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "logo": "怀旧剧场.png",
-  "sources": [
-   "http://111.61.236.247:9081/hls/67/index.m3u8",
-   "http://183.164.84.146:4022/rtp/238.1.79.61:4624"
-  ]
+  "url": "http://111.61.236.247:9081/hls/67/index.m3u8",
+  "logo": "怀旧剧场.png"
  },
  {
   "group": "央视卫视",
