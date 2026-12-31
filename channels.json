@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 07:07",
+ "updated": "2026-12-31 11:12",
  "total": 86,
  "alive": 85,
  "channels": [
@@ -621,12 +621,14 @@
    "alive": true,
    "alive_sources": [
     "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14",
+    "http://j.s.bkpcp.top/jj/cctv14"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
     "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14",
+    "http://j.s.bkpcp.top/jj/cctv14"
    ]
   },
   {
@@ -641,11 +643,13 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15"
    ]
   },
   {
@@ -660,11 +664,13 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16"
    ],
    "alive_urls": [
     "http://183.129.255.66:8480/hls/17/index.m3u8",
-    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16"
    ]
   },
   {
