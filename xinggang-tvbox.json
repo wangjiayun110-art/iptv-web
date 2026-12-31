@@ -10,7 +10,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "categories": ["动作片", "国产剧", "香港剧", "国产动漫", "大陆综艺", "短剧大全"]
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "国产动漫",
+        "大陆综艺",
+        "短剧大全"
+      ]
     },
     {
       "key": "lzi",
@@ -21,7 +28,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "categories": ["动作片", "国产剧", "香港剧", "大陆综艺", "国产动漫", "短剧"]
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
     },
     {
       "key": "ffzy",
@@ -32,7 +46,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "categories": ["动作片", "国产剧", "香港剧", "大陆综艺", "国产动漫", "短剧"]
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
     },
     {
       "key": "rycj",
@@ -43,7 +64,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "categories": ["动作片", "国产剧", "香港剧", "大陆综艺", "国产动漫", "短剧"]
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
     },
     {
       "key": "uku",
@@ -54,7 +82,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "categories": ["动作片", "国产剧", "港澳剧", "综艺", "动漫", "短剧"]
+      "categories": [
+        "动作片",
+        "国产剧",
+        "港澳剧",
+        "综艺",
+        "动漫",
+        "短剧"
+      ]
     },
     {
       "key": "mdzy",
@@ -65,7 +100,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "categories": ["动作片", "国产剧", "香港剧", "大陆综艺", "国产动漫", "短剧"]
+      "categories": [
+        "动作片",
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "国产动漫",
+        "短剧"
+      ]
     }
   ],
   "lives": [
@@ -75,6 +117,13 @@
       "name": "FreeTV 精选直连（85台·每日验活）",
       "type": 0,
       "url": "https://freetv.us.ci/live.m3u"
+    },
+    {
+      "epg": "https://freetv.us.ci/epg.xml",
+      "logo": "https://img.freetv.us.ci/{name}.png",
+      "name": "星港电视 港台频道（138台·公开直连）",
+      "type": 0,
+      "url": "https://app.xinggangtv.com/xinggang-hktw.m3u"
     },
     {
       "name": "FreeTV P2P 644台（酷9/需协议引擎）",
