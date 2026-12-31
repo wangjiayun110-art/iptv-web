@@ -260,15 +260,15 @@ function render(d){
       var ps2=d.probe_summary||{};
       html+='<div class="card"><h3>站点连通性</h3>';
       var desc='共 '+(d.sites_total||sites.length)+' 个站点：直连 '+(ps2.http||0)+' 个，爬虫 '+(ps2.csp||0)+' 个，其它 '+(ps2.other||0)+' 个，无地址 '+(ps2.none||0)+' 个。';
-      if(ps2.checked) desc+=' 已测 '+ps2.checked+' 个直连站点：有响应 '+(ps2.ok||0)+'，无响应 '+(ps2.fail||0)+'。';
-      if(ps2.truncated) desc+=' 直连站点超过 '+ps2.checked+' 个，只抽测了前 '+ps2.checked+' 个。';
+      if(ps2.checked) desc+=' 已测 '+ps2.checked+' 个直连站点：有响应 '+(ps2.ok||0)+'，未通过 '+(ps2.fail||0)+'。';
+      if(ps2.truncated) desc+=' 直连地址超过 24 个，只抽测前 24 个，其余未检测。';
       html+='<p class="hint" style="margin-top:0">'+esc(desc)+'</p>';
       html+='<div class="list">';
       for(var i=0;i<sites.length;i++){
         var s=sites[i],st,cls,meta;
         if(s.status==='ok'){cls='ok';st='有响应 ✓';meta='直连'+(s.http?' · HTTP '+s.http:'')+(s.ms!=null?' · '+s.ms+' ms':'')+(s.note?' · '+s.note:'');}
-        else if(s.status==='fail'){cls='bad';st='无响应 ✗';meta=(s.note||'连不上')+(s.ms!=null?' · '+s.ms+' ms':'');}
-        else if(s.kind==='http'){cls='wait';st='未检测';meta='超出抽测数量';}
+        else if(s.status==='fail'){cls='bad';st='未通过 ✗';meta=(s.note||'连不上')+(s.ms!=null?' · '+s.ms+' ms':'');}
+        else if(s.kind==='http'){cls='wait';st='未检测';meta=s.note||'超出抽测数量';}
         else if(s.kind==='csp'){cls='wait';st='爬虫';meta='依赖 spider.jar，不测连通性';}
         else if(s.kind==='none'){cls='wait';st='无地址';meta='没填 api 字段';}
         else {cls='wait';st='其它';meta='不是 http 地址，不测';}
@@ -303,10 +303,10 @@ function render(d){
       html+='<div class="line"><span class="st '+cls2+'">'+st2+'</span><span class="nm">'+esc(r.name||'子仓 '+(k+1))+'</span><span class="meta">'+esc(meta2)+'</span>'+(r.url?'<button class="ghost mini" onclick="copyIdx('+idx+',this)">复制</button><span class="url">'+esc(r.url)+'</span>':'')+'</div>';
       var ds=r.sites_detail||[];
       for(var z=0;z<ds.length;z++){
-        var q=ds[z], qs=q.status==='ok'?'有响应':q.status==='fail'?'无响应':q.kind==='csp'?'爬虫':'未检测';
+        var q=ds[z], qs=q.status==='ok'?'有响应':q.status==='fail'?'未通过':q.kind==='csp'?'爬虫':'未检测';
         var qc=q.status==='ok'?'ok':q.status==='fail'?'bad':'wait';
         var qm;
-        if(q.status==='skip'){qm=q.kind==='csp'?'依赖爬虫，未检测':(q.kind==='http'?'超出抽测数量':'不是 http 地址');}
+        if(q.status==='skip'){qm=q.note||(q.kind==='csp'?'依赖爬虫，未检测':(q.kind==='http'?'超出抽测数量':'不是 http 地址'));}
         else if(q.status==='ok'){qm='HTTP '+(q.http||'')+' · '+(q.ms!=null?q.ms+' ms':'');}
         else{qm=(q.note||'连不上')+(q.ms!=null?' · '+q.ms+' ms':'');}
         html+='<div class="line"><span class="st '+qc+'">'+qs+'</span><span class="nm">'+esc(q.name)+'</span><span class="meta">'+esc(qm)+'</span></div>';
