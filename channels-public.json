@@ -417,7 +417,12 @@
   "group": "央视卫视",
   "name": "怀旧剧场",
   "url": "http://111.61.236.247:9081/hls/67/index.m3u8",
-  "logo": "怀旧剧场.png"
+  "logo": "怀旧剧场.png",
+  "sources": [
+   "http://907698324.xyz:7088/udp/239.253.43.5:5146",
+   "http://yanshifen.top:8889/rtp/239.253.43.25:5146",
+   "http://yanshifen.top:8889/rtp/239.253.43.5:5146"
+  ]
  },
  {
   "group": "央视卫视",
@@ -426,7 +431,10 @@
   "logo": "风云足球.png",
   "sources": [
    "http://183.164.84.146:4022/rtp/238.1.79.57:4592",
-   "http://60.223.78.230:7000/rtp/226.0.2.225:9712"
+   "http://60.223.78.230:7000/rtp/226.0.2.225:9712",
+   "http://907698324.xyz:7088/udp/239.253.43.14:5146",
+   "http://yanshifen.top:8889/rtp/239.253.43.20:5146",
+   "http://114.97.146.17:8888/rtp/238.1.79.57:4592"
   ]
  },
  {
@@ -904,7 +912,8 @@
   "logo": "中国农林卫视.png",
   "sources": [
    "http://47.100.80.251:50001/956904896",
-   "http://bobohome.ignorelist.com:20247/migu?id=956904896"
+   "http://bobohome.ignorelist.com:20247/migu?id=956904896",
+   "http://116.9.34.111:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  }
 ]
