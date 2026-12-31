@@ -93,7 +93,8 @@ footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color
 {"@type":"Question","name":"哪些情况会导致检测失败？","acceptedAnswer":{"@type":"Answer","text":"常见的有：地址写错或接口已失效（HTTP 404）、对方拒绝访问（HTTP 403）、连接超时或域名解析失败、返回的是网页而不是 JSON（比如填成了网站首页或 GitHub 页面而不是 raw 地址）、JSON 被截断或语法错误，以及粘贴的内容里没有 sites 或 urls 字段。"}},
 {"@type":"Question","name":"为什么有的站点显示“爬虫”或“未检测”？","acceptedAnswer":{"@type":"Answer","text":"csp_ 开头的站点依赖播放器加载爬虫，本工具不能直接测其连通性；直连站点最多检测前 24 个，其余标为未检测。多仓最多检查前 10 个子仓，所有子仓合计最多抽测 24 个直连站点。"}},
 {"@type":"Question","name":"检测支持哪些接口地址？","acceptedAnswer":{"@type":"Answer","text":"只支持 IPv4 可访问的公网 http/https 地址，端口限 80、443、8080、8443；内网地址、其它端口和 IPv6 地址不检测。单次最多读取 600 KB 的接口内容，直接粘贴的 JSON 最多 512 KB。"}},
-{"@type":"Question","name":"检测结果里的干净地址是什么？","acceptedAnswer":{"@type":"Answer","text":"就是从你粘贴的内容里提取出的接口地址，保留原地址及其查询参数，去掉外部多余文字。多仓接口还会列出已检查的子仓地址，方便单独复制。"}}
+{"@type":"Question","name":"检测结果里的干净地址是什么？","acceptedAnswer":{"@type":"Answer","text":"就是从你粘贴的内容里提取出的接口地址，保留原地址及其查询参数，去掉外部多余文字。多仓接口还会列出已检查的子仓地址，方便单独复制。"}},
+{"@type":"Question","name":"星港影视 TVBox 单仓是什么？","acceptedAnswer":{"@type":"Answer","text":"星港影视单仓地址是 https://app.xinggangtv.com/xinggang-tvbox.json，标准单仓配置：sites 里有 6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放常规影视分类），lives 里是 FreeTV 精选直连、P2P、影视直播间三组直播。点上面的「试试星港影视单仓」可以直接检测。"}}
 ]}
 </script>
 </head>
@@ -111,6 +112,7 @@ footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color
 <div class="row">
 <button id="btn" onclick="run()">开始检测</button>
 <button class="ghost" onclick="clearAll()">清空</button>
+<button class="ghost" onclick="fillXg()">试试星港影视单仓</button>
 <span class="stat" id="stat"></span>
 </div>
 <p class="hint">检测在东京服务器进行：读取接口 JSON 并探测站点地址，不转发视频流、不保存内容。直连探测只表示服务器有响应，不代表内容可播放。只支持可通过 IPv4 访问的 http/https 公网地址（80、443、8080、8443 端口），内网地址不检测。</p>
@@ -120,7 +122,7 @@ footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color
 
 <div class="card" id="backlinks">
 <h3>相关入口</h3>
-<p class="hint" style="line-height:2.2">找现成的 TVBox / IPTV 接口，去星港导航的接口目录：<a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">https://xinggangtv.com/interfaces</a><br>想用本站接口，看 TVBox 接口添加教程：<a href="tvbox.html">TVBox 直播源接口怎么添加</a>（地址 <a href="tvbox.json">https://freetv.us.ci/tvbox.json</a>，也可以直接粘到上面检测一下）</p>
+<p class="hint" style="line-height:2.2">找现成的 TVBox / IPTV 接口，去星港导航的接口目录：<a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">https://xinggangtv.com/interfaces</a><br>想用本站接口，看 TVBox 接口添加教程：<a href="tvbox.html">TVBox 直播源接口怎么添加</a>（直播接口 <a href="tvbox.json">https://freetv.us.ci/tvbox.json</a>，影视+直播单仓 <a href="https://app.xinggangtv.com/xinggang-tvbox.json">https://app.xinggangtv.com/xinggang-tvbox.json</a>，都可以直接粘到上面检测一下）</p>
 </div>
 
 <div class="card faq">
@@ -139,6 +141,8 @@ footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color
 <p>只支持 IPv4 可访问的公网 http/https 地址，端口限 80、443、8080、8443；内网地址、其它端口和 IPv6 地址不检测。单次最多读取 600 KB 的接口内容，直接粘贴的 JSON 最多 512 KB。</p>
 <h3>检测结果里的干净地址是什么？</h3>
 <p>就是从你粘贴的内容里提取出的接口地址，保留原地址及其查询参数，去掉外部多余文字。多仓接口还会列出已检查的子仓地址，方便单独复制。</p>
+<h3>星港影视 TVBox 单仓是什么？</h3>
+<p>星港影视单仓地址是 https://app.xinggangtv.com/xinggang-tvbox.json，标准单仓配置：sites 里有 6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放常规影视分类），lives 里是 FreeTV 精选直连、P2P、影视直播间三组直播。点上面的「试试星港影视单仓」可以直接检测。</p>
 </div>
 
 <footer>FreeTV 免费直播源 · <a href="./">首页</a> · <a href="tvbox.html">TVBox 接口教程</a> · <a href="checker.html">直播源检测</a> · <a href="m3u-editor.html">M3U 编辑器</a> · <a href="convert.html">格式转换</a> · <a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">星港导航接口目录</a><br>本站总访问量 <span id="ftv-site-pv">—</span> 次 · 访客数 <span id="ftv-site-uv">—</span> 人</footer>
@@ -151,6 +155,7 @@ function $(id){return document.getElementById(id);}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function secs(ms){return ms==null?'—':(ms>=1000?(ms/1000).toFixed(1)+' 秒':ms+' 毫秒');}
 function clearAll(){$('input').value='';$('result').innerHTML='';$('stat').textContent='';copyList=[];}
+function fillXg(){$('input').value='https://app.xinggangtv.com/xinggang-tvbox.json';run();}
 function setStat(html,isErr){var s=$('stat');s.innerHTML=isErr?('<span class="bad">'+html+'</span>'):html;}
 function run(){
   var text=$('input').value.replace(/^\s+|\s+$/g,'');

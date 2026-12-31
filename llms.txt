@@ -10,12 +10,13 @@
 - P2P 版订阅（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间订阅（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
 - TVBox 接口（TVBox/影视仓/OK影视）：https://freetv.us.ci/tvbox.json
+- 星港影视 TVBox 单仓（6 个影视采集源 + 3 组直播）：https://app.xinggangtv.com/xinggang-tvbox.json
 
 ## 站点结构
 
 - 首页（全部订阅与频道列表）：https://freetv.us.ci/
 - 频道分类页（每页含该分类全部频道名与可播状态）：央视卫视 https://freetv.us.ci/cctv-weishi.html、港澳台 https://freetv.us.ci/gangao-tai.html、新闻 https://freetv.us.ci/xinwen.html、纪录片 https://freetv.us.ci/jilupian.html、影视直播间 https://freetv.us.ci/yingshi.html、P2P 直播源 https://freetv.us.ci/p2p.html
-- 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、电脑看直播 https://freetv.us.ci/pc.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
+- 教程页：TVBox 接口 https://freetv.us.ci/tvbox.html、星港影视单仓 https://app.xinggangtv.com/xinggang-tvbox.html、APTV 添加订阅 https://freetv.us.ci/aptv.html、电脑看直播 https://freetv.us.ci/pc.html、酷9 导入 P2P https://freetv.us.ci/ku9-p2p.html
 - 常见问题汇总：https://freetv.us.ci/faq.html
 - 自动验活状态页（每日可播台数与比例）：https://freetv.us.ci/status.html
 - 自有 EPG 节目单（每日刷新）：https://freetv.us.ci/epg.xml
@@ -37,6 +38,7 @@
 - 直连版（live.m3u）与影视直播间（yingshi.m3u）：通用 m3u，支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
 - P2P 版（tvbus.m3u）：只有支持 P2P 协议引擎的播放器能播，推荐安卓端改版酷9（自带协议引擎，下载 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播）；APTV、TiviMate、VLC 不支持 P2P。
 - TVBox 接口（tvbox.json）：TVBox、影视仓、OK影视填入配置地址即可，含精选直连、P2P、影视直播间三组直播。
+- 星港影视 TVBox 单仓（xinggang-tvbox.json）：标准单仓配置，sites 有 6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放动作片、国产剧、香港剧、大陆综艺、国产动漫、短剧等常规分类），lives 为 FreeTV 精选直连、P2P、影视直播间三组直播，另带 EPG 与台标；只看直播用 tvbox.json 更轻，想搜影视用单仓。
 
 ## 更新机制
 
@@ -67,6 +69,10 @@ FreeTV 提供四个订阅地址：直连版 https://freetv.us.ci/live.m3u（86 �
 **TVBox 直播源接口地址是什么？怎么添加？**
 
 FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法：打开 TVBox，进入设置中的配置地址（数据源），粘贴接口地址并确认，返回首页进入直播即可选台。接口包含精选直连、P2P、影视直播间三组直播，台单每日自动更新，无需手动更换接口。详细步骤见本站 TVBox 接口教程 https://freetv.us.ci/tvbox.html。
+
+**星港影视 TVBox 单仓地址是什么？**
+
+星港影视单仓地址是 https://app.xinggangtv.com/xinggang-tvbox.json，标准单仓 JSON：6 个影视采集源（暴风、量子、非凡、如意、UKU、魔都，只开放常规影视分类）加 FreeTV 精选直连、P2P、影视直播间三组直播。添加方法和 TVBox 接口一样，详细介绍见 https://app.xinggangtv.com/xinggang-tvbox.html。
 
 **酷9 怎么播 P2P 直播源？**
 
