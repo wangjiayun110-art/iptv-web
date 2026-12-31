@@ -160,9 +160,14 @@ function setStat(html,isErr){var s=$('stat');s.innerHTML=isErr?('<span class="ba
 function run(){
   var text=$('input').value.replace(/^\s+|\s+$/g,'');
   if(!text){alert('先粘贴 TVBox 接口地址或接口 JSON 内容');return;}
+  var mirrorNote='';
+  if(/^https?:\/\/app\.xinggangtv\.com(\/|\?|$)/i.test(text)){
+    text=text.replace(/^https?:\/\/app\.xinggangtv\.com/i,'https://freetv.us.ci');
+    mirrorNote='（app.xinggangtv.com 与 freetv.us.ci 是同一份文件，已改用 freetv.us.ci 地址检测）';
+  }
   var btn=$('btn');
   btn.disabled=true;$('result').innerHTML='';copyList=[];
-  setStat('检测中，请稍等…（站点多的接口要几秒）',false);
+  setStat('检测中，请稍等…（站点多的接口要几秒）'+mirrorNote,false);
   var xhr=new XMLHttpRequest();
   xhr.open('POST',API,true);
   xhr.setRequestHeader('Content-Type','application/json');
