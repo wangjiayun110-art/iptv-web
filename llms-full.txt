@@ -169,6 +169,7 @@ P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流�
 
 - 直播源订阅生成器（https://freetv.us.ci/generator.html）：勾选频道生成专属 m3u 订阅。
 - 直播源在线检测（https://freetv.us.ci/checker.html）：在线检测 m3u 直播源能不能播。
+- TVBox 接口在线检测（https://app.xinggangtv.com/tvbox-check.html）：检查单仓/多仓配置、统计站点直播解析，抽测直连站点响应。
 - 电视台标下载（https://freetv.us.ci/logos.html）：下载频道台标 PNG。
 - 直播源格式转换（https://freetv.us.ci/convert.html）：M3U、TXT、JSON 格式互转。
 - 电视免费看央视卫视教程（https://freetv.us.ci/tv-free-cctv.html）：不用机顶盒，装 App 或填订阅看央视 17 台与省级卫视。

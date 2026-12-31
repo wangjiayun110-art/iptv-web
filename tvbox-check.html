@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TVBox接口检测在线 - 检测TVBox接口是否可用、单仓多仓和站点数量 | FreeTV看电视</title>
+<meta name="description" content="免费在线检测 TVBox 接口：粘贴接口地址或接口 JSON，检查能否打开、结构是否正确、是单仓还是多仓，统计站点、直播源、解析数量，抽测站点连通性，给出中文错误提示和可复制的干净接口地址。">
+<link rel="canonical" href="https://app.xinggangtv.com/tvbox-check.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0b1220">
+<meta name="keywords" content="TVBox接口检测,TVBox接口在线检测,TVBox接口是否可用,TVBox接口测试,TVBox单仓多仓,TVBox接口地址检测">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FreeTV 免费直播源">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="TVBox接口检测在线 - 检测TVBox接口是否可用 | FreeTV看电视">
+<meta property="og:description" content="粘贴 TVBox 接口地址，检查 JSON 结构、单仓还是多仓、站点/直播/解析数量，抽测站点连通性，给出中文错误提示和干净地址。">
+<meta property="og:url" content="https://app.xinggangtv.com/tvbox-check.html">
+<meta property="og:image" content="https://img.freetv.us.ci/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TVBox接口检测在线 | FreeTV">
+<meta name="twitter:description" content="在线检测 TVBox 接口是否可用：单仓/多仓、站点数量、站点连通性。">
+<meta name="twitter:image" content="https://img.freetv.us.ci/og.png">
+<style>
+:root{--bg:#0b1220;--card:#131c30;--card2:#1a2742;--text:#eef2f8;--muted:#9fb0c9;--accent:#38bdf8;--accent2:#818cf8;--ok:#34d399;--bad:#f87171;--warn:#fbbf24;--border:#263453}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 60px}
+header{padding:36px 0 6px;text-align:center}
+header h1{font-size:1.9rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--muted);margin-top:6px;font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;margin-top:18px}
+.card h3{margin-bottom:10px;font-size:1.05rem}
+.card h4{margin:16px 0 8px;font-size:.98rem;color:var(--text)}
+textarea{width:100%;height:150px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:12px;font-size:.82rem;font-family:ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+input[type=text]{background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:9px 10px;font-size:.85rem}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+button{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04121f;border:0;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;font-size:.95rem}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.ghost{background:var(--card2);color:var(--text);border:1px solid var(--border)}
+button.mini{padding:5px 12px;font-size:.8rem}
+.stat{color:var(--muted);font-size:.92rem}.stat b{color:var(--ok)}
+.hint{color:var(--muted);font-size:.86rem;margin-top:10px}
+.warnbox{margin-top:14px;background:#2a2110;border:1px solid var(--warn);border-radius:10px;padding:12px 14px;font-size:.9rem}
+.warnbox strong{color:var(--warn)}
+.verdict{margin-top:18px;border:1px solid var(--border);border-radius:14px;padding:16px 18px;background:var(--card)}
+.verdict.ok{border-color:rgba(52,211,153,.55);background:rgba(52,211,153,.07)}
+.verdict.bad{border-color:rgba(248,113,113,.55);background:rgba(248,113,113,.07)}
+.verdict h3{font-size:1.12rem;margin-bottom:4px}
+.verdict .sub{color:var(--muted);font-size:.88rem;margin-top:4px}
+.verdict .big{font-size:.98rem;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-top:14px}
+.stbox{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+.stbox b{display:block;font-size:1.22rem;line-height:1.3}
+.stbox span{color:var(--muted);font-size:.78rem}
+.clean{display:flex;gap:8px;margin-top:12px;align-items:center}
+.clean input{flex:1;min-width:0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem}
+.list{margin-top:8px;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.line{display:flex;gap:6px 10px;flex-wrap:wrap;align-items:baseline;padding:8px 12px;border-top:1px solid var(--border);font-size:.86rem}
+.line:first-child{border-top:0}
+.line .st{min-width:66px;white-space:nowrap}
+.line .nm{font-weight:600;word-break:break-all}
+.line .meta{color:var(--muted);font-size:.8rem}
+.line .url{flex:1 1 100%;word-break:break-all;color:var(--muted);font-size:.74rem}
+.line .sp{flex:1}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}.wait{color:var(--muted);font-weight:700}
+.faq h3{font-size:1rem;margin-top:14px}
+.faq p{color:var(--muted);font-size:.9rem;margin-top:4px}
+footer{margin-top:36px;border-top:1px solid var(--border);padding-top:18px;color:var(--muted);font-size:.82rem;text-align:center}
+@media (max-width:640px){
+  header h1{font-size:1.45rem}
+  .card{padding:14px}
+  textarea{height:130px;font-size:.78rem}
+  button{flex:1 1 42%;text-align:center;padding:12px 8px}
+  button.mini{flex:0 0 auto;padding:6px 10px}
+  .clean{flex-wrap:wrap}
+  .clean input{flex:1 1 100%}
+  .line .st{min-width:58px}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"TVBox 接口在线检测","url":"https://app.xinggangtv.com/tvbox-check.html","description":"粘贴 TVBox 接口地址或接口 JSON，检查能否打开、结构是否正确、是单仓还是多仓，统计站点、直播源、解析数量，抽测站点连通性，给出中文错误提示和可复制的干净接口地址。","applicationCategory":"MultimediaApplication","operatingSystem":"Web","inLanguage":"zh-CN","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"isPartOf":{"@type":"WebSite","name":"FreeTV 免费直播源","url":"https://freetv.us.ci/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"FreeTV 免费直播源","item":"https://freetv.us.ci/"},{"@type":"ListItem","position":2,"name":"TVBox 接口检测","item":"https://app.xinggangtv.com/tvbox-check.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"TVBox 接口检测能查出什么？","acceptedAnswer":{"@type":"Answer","text":"粘贴接口地址后，会检查能不能打开、返回的 JSON 是否可解析、是单仓还是多仓，统计站点、直播源、解析的数量，并抽测直连站点的连通性；接口打不开或格式不对时会给出中文原因和排查建议。"}},
+{"@type":"Question","name":"单仓接口和多仓接口有什么区别？","acceptedAnswer":{"@type":"Answer","text":"单仓接口通常直接包含 sites（站点）、lives（直播源）或 parses（解析）列表；多仓接口通过 urls 列出多个子仓地址，不同播放器支持的格式可能不同。"}},
+{"@type":"Question","name":"检测显示接口有效，为什么 TVBox 里还是看不了？","acceptedAnswer":{"@type":"Answer","text":"结构可识别只说明配置格式符合基本要求，不代表站点一定可用。直连站点检测只看服务器是否响应，不验证内容或播放；爬虫站点未检测，结果还会受网络、地区和播放器版本影响。"}},
+{"@type":"Question","name":"哪些情况会导致检测失败？","acceptedAnswer":{"@type":"Answer","text":"常见的有：地址写错或接口已失效（HTTP 404）、对方拒绝访问（HTTP 403）、连接超时或域名解析失败、返回的是网页而不是 JSON（比如填成了网站首页或 GitHub 页面而不是 raw 地址）、JSON 被截断或语法错误，以及粘贴的内容里没有 sites 或 urls 字段。"}},
+{"@type":"Question","name":"为什么有的站点显示“爬虫”或“未检测”？","acceptedAnswer":{"@type":"Answer","text":"csp_ 开头的站点依赖播放器加载爬虫，本工具不能直接测其连通性；直连站点最多检测前 24 个，其余标为未检测。多仓最多检查前 10 个子仓，所有子仓合计最多抽测 24 个直连站点。"}},
+{"@type":"Question","name":"检测支持哪些接口地址？","acceptedAnswer":{"@type":"Answer","text":"只支持 IPv4 可访问的公网 http/https 地址，端口限 80、443、8080、8443；内网地址、其它端口和 IPv6 地址不检测。单次最多读取 600 KB 的接口内容，直接粘贴的 JSON 最多 512 KB。"}},
+{"@type":"Question","name":"检测结果里的干净地址是什么？","acceptedAnswer":{"@type":"Answer","text":"就是从你粘贴的内容里提取出的接口地址，保留原地址及其查询参数，去掉外部多余文字。多仓接口还会列出已检查的子仓地址，方便单独复制。"}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>🧪 TVBox 接口在线检测</h1>
+<p>粘贴接口地址，检查 JSON 结构、单仓还是多仓、站点 / 直播源 / 解析数量，抽测站点连通性</p>
+<p><a href="./">← 返回 FreeTV 首页</a></p>
+</header>
+
+<div class="card">
+<h3>粘贴 TVBox 接口地址，或直接粘贴接口 JSON 内容</h3>
+<textarea id="input" placeholder="http://example.com/tvbox.json&#10;也可以直接粘贴接口返回的整段 JSON（以 { 开头）"></textarea>
+<div class="row">
+<button id="btn" onclick="run()">开始检测</button>
+<button class="ghost" onclick="clearAll()">清空</button>
+<span class="stat" id="stat"></span>
+</div>
+<p class="hint">检测在东京服务器进行：读取接口 JSON 并探测站点地址，不转发视频流、不保存内容。直连探测只表示服务器有响应，不代表内容可播放。只支持可通过 IPv4 访问的 http/https 公网地址（80、443、8080、8443 端口），内网地址不检测。</p>
+</div>
+
+<div id="result"></div>
+
+<div class="card" id="backlinks">
+<h3>相关入口</h3>
+<p class="hint" style="line-height:2.2">找现成的 TVBox / IPTV 接口，去星港导航的接口目录：<a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">https://xinggangtv.com/interfaces</a><br>想用本站接口，看 TVBox 接口添加教程：<a href="tvbox.html">TVBox 直播源接口怎么添加</a>（地址 <a href="tvbox.json">https://freetv.us.ci/tvbox.json</a>，也可以直接粘到上面检测一下）</p>
+</div>
+
+<div class="card faq">
+<h3>常见问题</h3>
+<h3>TVBox 接口检测能查出什么？</h3>
+<p>粘贴接口地址后，会检查能不能打开、返回的 JSON 是否可解析、是单仓还是多仓，统计站点、直播源、解析的数量，并抽测直连站点的连通性；接口打不开或格式不对时会给出中文原因和排查建议。</p>
+<h3>单仓接口和多仓接口有什么区别？</h3>
+<p>单仓接口通常直接包含 sites（站点）、lives（直播源）或 parses（解析）列表；多仓接口通过 urls 列出多个子仓地址，不同播放器支持的格式可能不同。</p>
+<h3>检测显示接口有效，为什么 TVBox 里还是看不了？</h3>
+<p>结构可识别只说明配置格式符合基本要求，不代表站点一定可用。直连站点检测只看服务器是否响应，不验证内容或播放；爬虫站点未检测，结果还会受网络、地区和播放器版本影响。</p>
+<h3>哪些情况会导致检测失败？</h3>
+<p>常见的有：地址写错或接口已失效（HTTP 404）、对方拒绝访问（HTTP 403）、连接超时或域名解析失败、返回的是网页而不是 JSON（比如填成了网站首页或 GitHub 页面而不是 raw 地址）、JSON 被截断或语法错误，以及粘贴的内容里没有 sites 或 urls 字段。</p>
+<h3>为什么有的站点显示“爬虫”或“未检测”？</h3>
+<p>csp_ 开头的站点依赖播放器加载爬虫，本工具不能直接测其连通性；直连站点最多检测前 24 个，其余标为未检测。多仓最多检查前 10 个子仓，所有子仓合计最多抽测 24 个直连站点。</p>
+<h3>检测支持哪些接口地址？</h3>
+<p>只支持 IPv4 可访问的公网 http/https 地址，端口限 80、443、8080、8443；内网地址、其它端口和 IPv6 地址不检测。单次最多读取 600 KB 的接口内容，直接粘贴的 JSON 最多 512 KB。</p>
+<h3>检测结果里的干净地址是什么？</h3>
+<p>就是从你粘贴的内容里提取出的接口地址，保留原地址及其查询参数，去掉外部多余文字。多仓接口还会列出已检查的子仓地址，方便单独复制。</p>
+</div>
+
+<footer>FreeTV 免费直播源 · <a href="./">首页</a> · <a href="tvbox.html">TVBox 接口教程</a> · <a href="checker.html">直播源检测</a> · <a href="m3u-editor.html">M3U 编辑器</a> · <a href="convert.html">格式转换</a> · <a href="https://xinggangtv.com/interfaces" target="_blank" rel="noopener">星港导航接口目录</a><br>本站总访问量 <span id="ftv-site-pv">—</span> 次 · 访客数 <span id="ftv-site-uv">—</span> 人</footer>
+</div>
+
+<script>
+var API = 'https://app.xinggangtv.com/tvbox-api/';
+var copyList = [];
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function secs(ms){return ms==null?'—':(ms>=1000?(ms/1000).toFixed(1)+' 秒':ms+' 毫秒');}
+function clearAll(){$('input').value='';$('result').innerHTML='';$('stat').textContent='';copyList=[];}
+function setStat(html,isErr){var s=$('stat');s.innerHTML=isErr?('<span class="bad">'+html+'</span>'):html;}
+function run(){
+  var text=$('input').value.replace(/^\s+|\s+$/g,'');
+  if(!text){alert('先粘贴 TVBox 接口地址或接口 JSON 内容');return;}
+  var btn=$('btn');
+  btn.disabled=true;$('result').innerHTML='';copyList=[];
+  setStat('检测中，请稍等…（站点多的接口要几秒）',false);
+  var xhr=new XMLHttpRequest();
+  xhr.open('POST',API,true);
+  xhr.setRequestHeader('Content-Type','application/json');
+  if('timeout' in xhr) xhr.timeout=65000;
+  xhr.onreadystatechange=function(){
+    if(xhr.readyState!==4) return;
+    btn.disabled=false;
+    if(xhr.status===429){setStat('检测太频繁了，请稍等几秒再试',true);return;}
+    if(xhr.status===503){setStat('检测的人有点多，稍等几秒再试',true);return;}
+    var data=null;
+    try{data=JSON.parse(xhr.responseText);}catch(e){}
+    if(!data){
+      setStat('检测失败：服务器没有正常返回（'+(xhr.status||'网络错误')+'），请稍后再试',true);
+      return;
+    }
+    if(xhr.status!==200 && !data.error){
+      setStat('检测失败：'+(data.error||('服务器返回 '+xhr.status)),true);
+      return;
+    }
+    setStat(data.ok?'检测完成':'检测完成，未能确认接口有效',!data.ok);
+    render(data);
+  };
+  xhr.onerror=function(){
+    btn.disabled=false;
+    setStat('连不上检测服务器，请检查网络后再试',true);
+  };
+  xhr.ontimeout=function(){
+    btn.disabled=false;
+    setStat('检测超时了，接口可能太慢，稍后再试一次',true);
+  };
+  xhr.send(JSON.stringify({input:text}));
+}
+function kindLabel(k){
+  if(k==='csp') return '爬虫';
+  if(k==='http') return '直连';
+  if(k==='none') return '无地址';
+  return '其它';
+}
+function render(d){
+  var html='';
+  var el=d.elapsed_ms!=null?secs(d.elapsed_ms):'';
+  if(!d.ok){
+    html+='<div class="verdict bad"><h3>❌ 未能确认接口有效</h3>';
+    html+='<p class="big">'+esc(d.error||'检测失败')+'</p>';
+    if(d.hint) html+='<p class="sub">'+esc(d.hint)+'</p>';
+    var bits=[];
+    if(d.http&&d.http.status) bits.push('HTTP '+d.http.status);
+    if(el) bits.push('耗时 '+el);
+    if(bits.length) html+='<p class="sub">'+esc(bits.join(' · '))+'</p>';
+    html+='</div>';
+    if(d.clean_url){
+      copyList.push(d.clean_url);
+      html+='<div class="card"><h3>提取到的接口地址</h3><div class="clean"><input type="text" readonly value="'+esc(d.clean_url)+'" onclick="this.select()"><button class="mini" onclick="copyIdx(0,this)">复制地址</button></div></div>';
+    }
+    $('result').innerHTML=html;
+    return;
+  }
+  var c=d.counts||{};
+  var isMulti=d.type==='multi';
+  // 结论
+  html+='<div class="verdict ok"><h3>✅ 配置结构可识别 · '+esc(d.type_label||(isMulti?'多仓':'单仓'))+'</h3>';
+  var sub=[];
+  if(d.mode==='content') sub.push('粘贴的 JSON 内容校验通过');
+  if(d.http&&d.http.status) sub.push('HTTP '+d.http.status+(d.http.bytes?' · '+(d.http.bytes>=1024?(d.http.bytes/1024).toFixed(1)+' KB':d.http.bytes+' 字节'):''));
+  if(el) sub.push('总耗时 '+el);
+  if(sub.length) html+='<p class="sub">'+esc(sub.join(' · '))+'</p>';
+  // 数字
+  html+='<div class="grid">';
+  if(isMulti){
+    html+='<div class="stbox"><b>'+(c.repos_ok||0)+' / '+(c.urls||0)+'</b><span>结构可识别 / 总数</span></div>';
+    html+='<div class="stbox"><b>'+(c.sites||0)+'</b><span>站点（已识别子仓合计）</span></div>';
+    html+='<div class="stbox"><b>'+(c.lives||0)+'</b><span>直播源</span></div>';
+    html+='<div class="stbox"><b>'+(c.parses||0)+'</b><span>解析</span></div>';
+    var mp=d.probe_summary||{};html+='<div class="stbox"><b>'+(mp.ok||0)+' / '+(mp.checked||0)+'</b><span>直连站点有响应 / 已测</span></div>';
+  }else{
+    html+='<div class="stbox"><b>'+(c.sites||0)+'</b><span>站点</span></div>';
+    html+='<div class="stbox"><b>'+(c.lives||0)+'</b><span>直播源</span></div>';
+    html+='<div class="stbox"><b>'+(c.parses||0)+'</b><span>解析</span></div>';
+    var ps=d.probe_summary||{};
+    if((c.sites||0)>0){
+      html+='<div class="stbox"><b>'+(ps.ok||0)+' / '+(ps.checked||0)+'</b><span>直连站点有响应 / 已测</span></div>';
+    }
+  }
+  html+='</div></div>';
+
+  // 干净地址
+  if(d.mode!=='content'){
+    html+='<div class="card"><h3>干净接口地址（点复制）</h3>';
+    var clean=d.clean_url||d.url||'';
+    copyList.push(clean);
+    html+='<div class="clean"><input type="text" readonly value="'+esc(clean)+'" onclick="this.select()"><button class="mini" onclick="copyIdx(0,this)">复制地址</button></div>';
+    if(d.http&&d.http.final_url&&d.http.final_url!==d.url) html+='<p class="hint">接口发生了跳转，上面保留的是原始地址。</p>';
+    html+='</div>';
+  }
+
+  if(!isMulti){
+    // 站点连通性
+    var sites=d.sites||[];
+    if(sites.length){
+      var ps2=d.probe_summary||{};
+      html+='<div class="card"><h3>站点连通性</h3>';
+      var desc='共 '+(d.sites_total||sites.length)+' 个站点：直连 '+(ps2.http||0)+' 个，爬虫 '+(ps2.csp||0)+' 个，其它 '+(ps2.other||0)+' 个，无地址 '+(ps2.none||0)+' 个。';
+      if(ps2.checked) desc+=' 已测 '+ps2.checked+' 个直连站点：有响应 '+(ps2.ok||0)+'，无响应 '+(ps2.fail||0)+'。';
+      if(ps2.truncated) desc+=' 直连站点超过 '+ps2.checked+' 个，只抽测了前 '+ps2.checked+' 个。';
+      html+='<p class="hint" style="margin-top:0">'+esc(desc)+'</p>';
+      html+='<div class="list">';
+      for(var i=0;i<sites.length;i++){
+        var s=sites[i],st,cls,meta;
+        if(s.status==='ok'){cls='ok';st='有响应 ✓';meta='直连'+(s.http?' · HTTP '+s.http:'')+(s.ms!=null?' · '+s.ms+' ms':'')+(s.note?' · '+s.note:'');}
+        else if(s.status==='fail'){cls='bad';st='无响应 ✗';meta=(s.note||'连不上')+(s.ms!=null?' · '+s.ms+' ms':'');}
+        else if(s.kind==='http'){cls='wait';st='未检测';meta='超出抽测数量';}
+        else if(s.kind==='csp'){cls='wait';st='爬虫';meta='依赖 spider.jar，不测连通性';}
+        else if(s.kind==='none'){cls='wait';st='无地址';meta='没填 api 字段';}
+        else {cls='wait';st='其它';meta='不是 http 地址，不测';}
+        html+='<div class="line"><span class="st '+cls+'">'+st+'</span><span class="nm">'+esc(s.name)+'</span><span class="meta">'+esc(kindLabel(s.kind)+' · '+meta)+'</span>'+(s.api?'<span class="url">'+esc(s.api)+'</span>':'')+'</div>';
+      }
+      html+='</div></div>';
+    }else if((c.lives||0)>0){
+      html+='<div class="card"><h3>站点</h3><p class="hint" style="margin-top:0">这个接口没有 sites 站点，只有直播源，填进 TVBox 当直播接口用。</p></div>';
+    }
+    // 直播源列表
+    if(d.lives&&d.lives.length){
+      html+='<div class="card"><h3>直播源（'+d.lives.length+' 个）</h3><div class="list">';
+      for(var j=0;j<d.lives.length;j++){
+        var l=d.lives[j];
+        html+='<div class="line"><span class="nm">'+esc(l.name||'未命名')+'</span><span class="url">'+esc(l.url||'')+'</span></div>';
+      }
+      html+='</div></div>';
+    }
+    if(d.spider){
+      html+='<div class="card"><h3>蜘蛛（spider）</h3><p class="hint" style="margin-top:0;word-break:break-all">'+esc(d.spider)+'</p><p class="hint">csp_ 开头的爬虫站点要靠这个 jar 包，地址打不开时那些站点就用不了。</p></div>';
+    }
+  }else{
+    // 多仓子仓列表
+    var repos=d.repos||[];
+    html+='<div class="card"><h3>子仓检测（'+repos.length+' 个）</h3><p class="hint" style="margin-top:0">最多检查前 10 个子仓，直连站点合计抽测前 24 个；未检查的子仓不计入合计。</p><div class="list">';
+    for(var k=0;k<repos.length;k++){
+      var r=repos[k],st2,cls2,meta2;
+      if(r.status==='ok'){cls2='ok';st2='结构可识别';meta2='站点 '+r.sites+' · 直播 '+r.lives+' · 解析 '+r.parses+(r.ms!=null?' · '+secs(r.ms):'');if(r.error)meta2+=' · '+r.error;}
+      else if(r.status==='skip'){cls2='wait';st2='未检测';meta2=r.error||'暂不支持';}
+      else{cls2='bad';st2='未通过';meta2=(r.error||'拉取失败')+(r.http?'（HTTP '+r.http+'）':'')+(r.ms!=null?' · '+secs(r.ms):'');}
+      var idx=copyList.length;copyList.push(r.url);
+      html+='<div class="line"><span class="st '+cls2+'">'+st2+'</span><span class="nm">'+esc(r.name||'子仓 '+(k+1))+'</span><span class="meta">'+esc(meta2)+'</span>'+(r.url?'<button class="ghost mini" onclick="copyIdx('+idx+',this)">复制</button><span class="url">'+esc(r.url)+'</span>':'')+'</div>';
+      var ds=r.sites_detail||[];
+      for(var z=0;z<ds.length;z++){
+        var q=ds[z], qs=q.status==='ok'?'有响应':q.status==='fail'?'无响应':q.kind==='csp'?'爬虫':'未检测';
+        var qc=q.status==='ok'?'ok':q.status==='fail'?'bad':'wait';
+        var qm;
+        if(q.status==='skip'){qm=q.kind==='csp'?'依赖爬虫，未检测':(q.kind==='http'?'超出抽测数量':'不是 http 地址');}
+        else if(q.status==='ok'){qm='HTTP '+(q.http||'')+' · '+(q.ms!=null?q.ms+' ms':'');}
+        else{qm=(q.note||'连不上')+(q.ms!=null?' · '+q.ms+' ms':'');}
+        html+='<div class="line"><span class="st '+qc+'">'+qs+'</span><span class="nm">'+esc(q.name)+'</span><span class="meta">'+esc(qm)+'</span></div>';
+      }
+    }
+    html+='</div></div>';
+  }
+
+  // 提醒
+  if(d.warnings&&d.warnings.length){
+    html+='<div class="warnbox"><strong>提示</strong><br>';
+    for(var w=0;w<d.warnings.length;w++) html+='· '+esc(d.warnings[w])+'<br>';
+    html+='</div>';
+  }
+  $('result').innerHTML=html;
+}
+function copyIdx(i,btn){
+  var val=copyList[i]||'';
+  if(!val) return;
+  var done=function(){var old=btn.textContent;btn.textContent='已复制';setTimeout(function(){btn.textContent=old;},1500);};
+  var fallback=function(){
+    var ta=document.createElement('textarea');
+    ta.value=val;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}catch(e){alert('复制失败，请长按地址手动复制');}
+    document.body.removeChild(ta);
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(val).then(done,fallback);
+  }else{fallback();}
+}
+</script>
+<script src="stats.js" defer></script>
+</body>
+</html>
