@@ -1,1 +1,1 @@
-{"apkUrl": "https://img.freetv.us.ci/gangtaitong/gangtaitong.apk", "force": false, "notes": "星港电视 1.0.56", "versionCode": 57, "versionName": "1.0.56", "sha256": "f2a64d6f98d7182439ab1e10d22556e4d456bc9fa348e4316d72dc0748f3336f", "bytes": 10062161}
+{"apkUrl": "https://img.freetv.us.ci/gangtaitong/gangtaitong.apk", "force": false, "notes": "星港电视 1.0.63：修复台标显示、源按钮乱序与跳回源1、单次离线死等黑屏与连环跳台、切台黑屏串音、顶部跑马灯与右下角实时网速、底栏透明度与分类截断。", "versionCode": 64, "versionName": "1.0.63", "sha256": "d14a4a722aaf4378982a3f5d16e06b3d79cfab62bc795b292140d42c3d66c147", "bytes": 10050410}
