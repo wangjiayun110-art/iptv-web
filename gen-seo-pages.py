@@ -538,7 +538,7 @@ SITE_FAQS = [
     ("FreeTV 的订阅地址有哪些？",
      f"FreeTV 提供四个订阅地址：直连版 https://freetv.us.ci/live.m3u（{TOTAL} 台精选台、今日实测可播 {ALIVE} 台，通用 m3u，推荐大多数用户使用）；P2P 版 https://freetv.us.ci/tvbus.m3u（600+ 港台日频道，改版酷9专用）；影视直播间 https://freetv.us.ci/yingshi.m3u（{YS_TOTAL} 间虎牙、斗鱼影视轮播房）；TVBox 接口 https://freetv.us.ci/tvbox.json（TVBox、影视仓、OK影视填入配置地址即可）。"),
     ("TVBox 直播源接口地址是什么？怎么添加？",
-     "FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法：打开 TVBox，进入设置中的配置地址（数据源），粘贴接口地址并确认，返回首页进入直播即可选台。接口包含精选直连、P2P、影视直播间三组直播，台单每日自动更新，无需手动更换接口。详细步骤见本站 TVBox 接口教程 https://freetv.us.ci/tvbox.html。"),
+     "FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法：打开 TVBox，进入设置中的配置地址（数据源），粘贴接口地址并确认，返回首页进入直播即可选台。接口包含精选直连与影视直播间两组直连（P2P 请直接订阅 https://freetv.us.ci/tvbus.m3u），台单每日自动更新，无需手动更换接口。详细步骤见本站 TVBox 接口教程 https://freetv.us.ci/tvbox.html。"),
     ("酷9 怎么播 P2P 直播源？",
      "酷9 播放 P2P 直播源需要协议引擎把 tvbus:// 等 P2P 地址转成可播流。最简单的方法是安装改版酷9（2.2.5.2 版，自带 p2p/p3p/mitv 等协议引擎，下载地址 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播），再在直播源管理中添加订阅地址 https://freetv.us.ci/tvbus.m3u，即可观看翡翠台、民视、凤凰中文等 600+ 港台日频道。详细步骤见本站酷9 导入 P2P 教程 https://freetv.us.ci/ku9-p2p.html。"),
     ("APTV 怎么添加直播源订阅？",
@@ -660,7 +660,7 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 
 - 直连版（live.m3u）与影视直播间（yingshi.m3u）：通用 m3u，支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
 - P2P 版（tvbus.m3u）：只有支持 P2P 协议引擎的播放器能播，推荐安卓端改版酷9（自带协议引擎，下载 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播）；APTV、TiviMate、VLC 不支持 P2P。
-- TVBox 接口（tvbox.json）：TVBox、影视仓、OK影视填入配置地址即可，含精选直连、P2P、影视直播间三组直播。
+- TVBox 接口（tvbox.json）：TVBox、影视仓、OK影视填入配置地址即可，含精选直连与影视直播间两组直连（P2P 请直接订阅 https://freetv.us.ci/tvbus.m3u）。
 
 ## 更新机制
 
@@ -740,7 +740,7 @@ P2P 直播源是指采用点对点（P2P）协议、由观众之间互相传流�
 1. 复制接口地址：复制 FreeTV 接口地址 https://freetv.us.ci/tvbox.json。
 2. 打开配置设置：打开 TVBox，进入设置中的配置地址（或数据源）设置。
 3. 粘贴并确认：粘贴接口地址后确认，等待配置加载完成。
-4. 进入直播选台：返回首页进入直播，在精选直连、P2P、影视直播间三组中选台观看；P2P 分组需要协议引擎，普通 TVBox 请使用精选直连分组。
+4. 进入直播选台：返回首页进入直播，在精选直连与影视直播间两组直连中选台观看（P2P 请用改版酷9等直接订阅 https://freetv.us.ci/tvbus.m3u）。
 
 ## 教程：APTV 添加直播源订阅（https://freetv.us.ci/aptv.html）
 

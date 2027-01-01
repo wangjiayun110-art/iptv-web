@@ -31,7 +31,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"星港影视 TVBox 单仓地址是什么？","acceptedAnswer":{"@type":"Answer","text":"地址是 https://xinggangtv.com/tv。打开 TVBox、影视仓或 OK影视，进入设置中的配置地址，粘贴后确认，返回首页就能看到 6 个影视站点，直播分组在直播页里。"}},
-{"@type":"Question","name":"星港影视单仓和 FreeTV 的 tvbox.json 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"https://freetv.us.ci/tvbox.json 是 FreeTV 纯直播接口（含 P2P 组）；星港影视单仓面向 TVBox / 影视仓 / OK影视，去掉了需要协议引擎的 P2P 组，改为 FreeTV 精选直连（85 台）、星港电视港台频道（138 台，公开直链）、影视直播间（901 间）三组直连直播，并加入暴风、UKU、巨量、红牛、金鹰、光速 6 个国内实测可播的影视点播站点。"}},
+{"@type":"Question","name":"星港影视单仓和 FreeTV 的 tvbox.json 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"https://freetv.us.ci/tvbox.json 是 FreeTV 纯直连直播接口（精选直连与影视直播间两组直连，已摘除 P2P 组；P2P 请直接订阅 https://freetv.us.ci/tvbus.m3u）；星港影视单仓面向 TVBox / 影视仓 / OK影视，去掉了需要协议引擎的 P2P 组，改为 FreeTV 精选直连（85 台）、星港电视港台频道（138 台，公开直链）、影视直播间（901 间）三组直连直播，并加入暴风、UKU、巨量、红牛、金鹰、光速 6 个国内实测可播的影视点播站点。"}},
 {"@type":"Question","name":"单仓里的影视站点怎么打不开或搜不到？","acceptedAnswer":{"@type":"Answer","text":"影视站点直连上游采集源，个别网络或地区访问不稳定属正常，换一个站点试试；也可以先在 TVBox 接口检测页检查单仓结构是否正常。直播打不开先换同组其他频道；只看直播也可以在 OK影视的「直播」栏单独填 https://freetv.us.ci/live.m3u 或 https://app.xinggangtv.com/xinggang-hktw.m3u。"}},
 {"@type":"Question","name":"单仓里有哪些分类？","acceptedAnswer":{"@type":"Answer","text":"每个影视站点只开放常规分类：动作片、国产剧、香港剧、港澳剧、大陆综艺、综艺、动漫、国产动漫、短剧等，成人分类不在内。"}}
 ]}
@@ -85,7 +85,7 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <h2>里面有什么</h2>
 <div class="cards">
 <div class="card"><h3>6 个影视站点</h3><p>暴风（新备用域）、UKU、巨量、红牛、金鹰、光速，均从国内网络实测接口、封面图和真实播放分片通过后收录，不开放成人分类，片源更新快。</p></div>
-<div class="card"><h3>3 组直播</h3><p>FreeTV 精选直连 85 台（央视卫视、每日验活）、星港电视港台频道 138 台（香港、台湾、澳门和东南亚华语台，公开直链）、影视直播间 901 间（虎牙+斗鱼轮播）。已移除普通 TVBox / OK影视无法播放的 P2P 分组；要用酷9 看 P2P 可继续用 <a href="https://freetv.us.ci/tvbox.json">tvbox.json</a>。</p></div>
+<div class="card"><h3>3 组直播</h3><p>FreeTV 精选直连 85 台（央视卫视、每日验活）、星港电视港台频道 138 台（香港、台湾、澳门和东南亚华语台，公开直链）、影视直播间 901 间（虎牙+斗鱼轮播）。已移除普通 TVBox / OK影视无法播放的 P2P 分组；要用酷9 看 P2P 请直接订阅 <a href="https://freetv.us.ci/tvbus.m3u">tvbus.m3u</a>。</p></div>
 <div class="card"><h3>只开常规分类</h3><p>每个站点只保留动作片、国产剧、香港剧、大陆综艺、国产动漫、短剧等常规分类，成人分类不在内。</p></div>
 </div>
 
@@ -113,7 +113,7 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 
 <h2>常见问题</h2>
 <div class="cards">
-<div class="card"><h3>星港影视单仓和 tvbox.json 怎么选？</h3><p>只想看 FreeTV 那三组直播，用 <a href="https://freetv.us.ci/tvbox.json">https://freetv.us.ci/tvbox.json</a>，配置更轻；想顺手搜电影、剧集、综艺、动漫，或者想看港台频道，用星港影视单仓。</p></div>
+<div class="card"><h3>星港影视单仓和 tvbox.json 怎么选？</h3><p>只想看 FreeTV 精选直连与影视直播间两组直连，用 <a href="https://freetv.us.ci/tvbox.json">https://freetv.us.ci/tvbox.json</a>，配置更轻（P2P 请直接订阅 <code>tvbus.m3u</code>）；想顺手搜电影、剧集、综艺、动漫，或者想看港台频道，用星港影视单仓。</p></div>
 <div class="card"><h3>影视站点打不开或搜不到？</h3><p>影视站点直连上游采集源，个别网络或地区不稳定属正常，换一个站点试试；直播打不开先换同组其他频道。</p></div>
 <div class="card"><h3>接口会变吗？</h3><p>地址固定不变。影视站点和直播分组有增减时只更新 JSON 内容，不用重新填地址。</p></div>
 <div class="card"><h3>还能用别的播放器吗？</h3><p>直播也可以单独订阅：港台频道 <a href="https://app.xinggangtv.com/xinggang-hktw.m3u">xinggang-hktw.m3u</a>（138 台），以及 <a href="https://freetv.us.ci/live.m3u">live.m3u</a>（85 台）、<a href="https://freetv.us.ci/yingshi.m3u">yingshi.m3u</a>（901 间），TiviMate、VLC、OK影视都能加；P2P 需用改版酷9订阅 <a href="https://freetv.us.ci/tvbus.m3u">tvbus.m3u</a>。</p></div>

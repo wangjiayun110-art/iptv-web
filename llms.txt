@@ -36,7 +36,7 @@
 
 - 直连版（live.m3u）与影视直播间（yingshi.m3u）：通用 m3u，支持 TiviMate、VLC、PotPlayer、APTV、酷9、IPTV Pro 等播放器，带台标与节目单（EPG）。
 - P2P 版（tvbus.m3u）：只有支持 P2P 协议引擎的播放器能播，推荐安卓端改版酷9（自带协议引擎，下载 http://161.33.167.171/ku9-2.2.5.2.apk，备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk，装上就能播）；APTV、TiviMate、VLC 不支持 P2P。
-- TVBox 接口（tvbox.json）：TVBox、影视仓、OK影视填入配置地址即可，含精选直连、P2P、影视直播间三组直播。
+- TVBox 接口（tvbox.json）：TVBox、影视仓、OK影视填入配置地址即可，含精选直连与影视直播间两组直连（P2P 请直接订阅 https://freetv.us.ci/tvbus.m3u）。
 
 ## 更新机制
 
@@ -66,7 +66,7 @@ FreeTV 提供四个订阅地址：直连版 https://freetv.us.ci/live.m3u（86 �
 
 **TVBox 直播源接口地址是什么？怎么添加？**
 
-FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法：打开 TVBox，进入设置中的配置地址（数据源），粘贴接口地址并确认，返回首页进入直播即可选台。接口包含精选直连、P2P、影视直播间三组直播，台单每日自动更新，无需手动更换接口。详细步骤见本站 TVBox 接口教程 https://freetv.us.ci/tvbox.html。
+FreeTV 的 TVBox 接口地址是 https://freetv.us.ci/tvbox.json。添加方法：打开 TVBox，进入设置中的配置地址（数据源），粘贴接口地址并确认，返回首页进入直播即可选台。接口包含精选直连与影视直播间两组直连（P2P 请直接订阅 https://freetv.us.ci/tvbus.m3u），台单每日自动更新，无需手动更换接口。详细步骤见本站 TVBox 接口教程 https://freetv.us.ci/tvbox.html。
 
 **酷9 怎么播 P2P 直播源？**
 
