@@ -41,18 +41,18 @@ https://freetv.us.ci/live.m3u
 
 支持 TiviMate、VLC、PotPlayer、酷9 等播放器，带台标与节目单。
 
-### 4. TVBox 接口
-
+### 4. TVBox 接口（主推短链，无 tvbus）
 ```
-https://freetv.us.ci/tvbox.json
+https://xinggangtv.com/tv
 ```
-
-导入教程见官网。
+6 个国内实测影视源 + 3 组直连直播（含 FreeTV 精选与星港电视港台频道），无 tvbus。[使用教程](https://app.xinggangtv.com/xinggang-tvbox.html) · 更多接口见[星港导航接口目录](https://xinggangtv.com/interfaces)。
+纯直播旧地址（供参考）：`https://freetv.us.ci/tvbox.json`。
 
 ## 工具
 
 官网免费工具（打开就能用，不用注册）：
 
+- [TVBox 接口在线检测](https://app.xinggangtv.com/tvbox-check.html)：粘贴网址或 JSON，检查单仓/多仓结构、站点数、直播源数与响应耗时
 - [M3U 在线编辑器](https://freetv.us.ci/m3u-editor.html)：台单合并、去重、改台名分组，导出 m3u/txt
 - [电视安装助手](https://freetv.us.ci/tv-install.html)：海信/小米/TCL/创维等品牌装直播软件步骤
 - [直播源检测](https://freetv.us.ci/checker.html)：在线测 m3u 能不能播、分辨率码率
@@ -62,7 +62,7 @@ https://freetv.us.ci/tvbox.json
 
 ## 星港导航
 
-常用站点收进一个首页：在线影视、影视电视工具、直播频道、App下载、星港生态、工具教程，建议收藏：**https://xinggangtv.com/**（123 站）
+免费无广告的影视与电视工具导航（在线影视、影视电视工具、直播频道、App下载、星港生态、工具教程），建议收藏：**https://xinggangtv.com/**（124 站）· [TVBox / IPTV 接口目录](https://xinggangtv.com/interfaces)
 
 
 ## 节目单（EPG）与存活状态
