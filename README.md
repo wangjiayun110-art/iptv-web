@@ -46,7 +46,6 @@ https://freetv.us.ci/live.m3u
 https://xinggangtv.com/tv
 ```
 6 个国内实测影视源 + 3 组直连直播（含 FreeTV 精选与星港电视港台频道），无 tvbus。[使用教程](https://app.xinggangtv.com/xinggang-tvbox.html) · 更多接口见[星港导航接口目录](https://xinggangtv.com/interfaces)。
-纯直播旧地址（供参考）：`https://freetv.us.ci/tvbox.json`。
 
 ## 工具
 
