@@ -110,6 +110,15 @@ def main():
         cc['sources'] = us[1:]
         cc['alive_sources'] = [u for u, o in zip(us[1:], uok[1:]) if o]
         cc['alive_urls'] = [u for u, o in zip(us, uok) if o]
+        import sys as _sys
+        if '/home/ubuntu' not in _sys.path:
+            _sys.path.insert(0, '/home/ubuntu')
+        try:
+            from adult_filter import is_adult_entry as _is_adult
+            if _is_adult('', cc['urls'][0] if cc.get('urls') else '', name=cc.get('name',''), group=cc.get('group','')):
+                continue
+        except ImportError:
+            pass
         chans_out.append(cc)
     json.dump({'updated': now, 'total': len(chans), 'alive': sum(alive), 'channels': chans_out},
               open(CJ, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
