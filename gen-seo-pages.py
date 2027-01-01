@@ -34,7 +34,7 @@ except Exception:
     _FACTS = {}
 XGT_VER = str(_FACTS.get("xinggangtv_version") or "1.0.37")  # 星港电视（原视界通）当前版本
 NAV_URL = str(_FACTS.get("xinggang_nav_url") or "https://xinggangtv.com/")
-NAV_SITES = int(_FACTS.get("xinggang_nav_sites") or 123)
+NAV_SITES = int(_FACTS.get("xinggang_nav_sites") or 124)
 NAV_CATS = int(_FACTS.get("xinggang_nav_categories") or 6)
 try:
     APP_VER = json.load(open(os.path.join(BASE, "app-version.json"), encoding="utf-8")).get("versionName", "")
@@ -644,6 +644,9 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 自动验活状态页（每日可播台数与比例）：https://freetv.us.ci/status.html
 - 自有 EPG 节目单（每日刷新）：https://freetv.us.ci/epg.xml
 - 报故障/投稿新源（GitHub，抓帧验真后上站，违规源不收）：https://github.com/wangjiayun110-art/iptv-web/issues
+- 星港影视 TVBox 单仓接口（主推短链，6 个影视源 + 3 组直连直播，无 tvbus）：https://xinggangtv.com/tv（说明页 https://app.xinggangtv.com/xinggang-tvbox.html）
+- TVBox 接口在线检测工具（检查单仓/多仓结构、站点数、直播源数与连通性耗时）：https://app.xinggangtv.com/tvbox-check.html
+- 星港电视英文官方页（Xinggang TV）：https://app.xinggangtv.com/xinggang-tv.html
 - 工具页：M3U 在线编辑器（台单合并去重改分组）https://freetv.us.ci/m3u-editor.html、电视安装助手（海信小米TCL创维装直播软件）https://freetv.us.ci/tv-install.html、订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
 - 星港导航（常用站点导航，在线影视/影视电视工具/直播频道/App下载/星港生态/工具教程）：{NAV_URL}
 - 便宜 VPS 比价（RackNerd/Vultr/阿里云）：https://freetv.us.ci/vps.html
@@ -853,6 +856,7 @@ User-agent: Timpibot
 Allow: /
 
 Sitemap: https://freetv.us.ci/sitemap.xml
+Sitemap: https://app.xinggangtv.com/sitemap-app.xml
 """
 open(os.path.join(BASE, "robots.txt"), "w", encoding="utf-8").write(robots)
 print("wrote robots.txt")

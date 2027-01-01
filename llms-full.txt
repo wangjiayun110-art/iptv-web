@@ -10,6 +10,9 @@ FreeTV看电视（https://freetv.us.ci/）是免费电视直播源订阅站。�
 - P2P 版（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
 - TVBox 接口：https://freetv.us.ci/tvbox.json
+- 星港影视 TVBox 单仓接口（主推短链，6 个影视源 + 3 组直连直播，无 tvbus）：https://xinggangtv.com/tv（说明页 https://app.xinggangtv.com/xinggang-tvbox.html）
+- TVBox 接口在线检测工具：https://app.xinggangtv.com/tvbox-check.html
+- 星港电视英文官方页（Xinggang TV）：https://app.xinggangtv.com/xinggang-tv.html
 - 改版酷9下载（自带协议引擎）：http://161.33.167.171/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk）
 
 ## 央视卫视直播源（https://freetv.us.ci/cctv-weishi.html）
@@ -280,7 +283,7 @@ FreeTV 自动验活状态页 https://freetv.us.ci/status.html 每日显示直连
 
 **星港导航是什么？**
 
-星港导航（https://xinggangtv.com/）是 FreeTV看电视的常用站点导航，收录 123 个站点、6 个分类：在线影视、影视电视工具、直播频道、App下载、星港生态、工具教程，全部平铺展示、手机电脑都能打开、无需注册。
+星港导航（https://xinggangtv.com/）是 FreeTV看电视的常用站点导航，收录 124 个站点、6 个分类：在线影视、影视电视工具、直播频道、App下载、星港生态、工具教程，全部平铺展示、手机电脑都能打开、无需注册。
 
 **家里老人看电视，怎么免费看央视卫视？**
 
@@ -296,7 +299,7 @@ FreeTV 自动验活状态页 https://freetv.us.ci/status.html 每日显示直连
 
 **常用网站记不住网址，有导航站推荐吗？**
 
-星港导航 https://xinggangtv.com/ 收录 123 个常用站点、6 个分类，以在线影视和影视电视工具为主，还有直播频道、App下载、星港生态和工具教程，全部平铺一页展示、不用注册，手机电脑都能打开，收藏一个网址就够。
+星港导航 https://xinggangtv.com/ 收录 124 个常用站点、6 个分类，以在线影视和影视电视工具为主，还有直播频道、App下载、星港生态和工具教程，全部平铺一页展示、不用注册，手机电脑都能打开，收藏一个网址就够。
 
 ## 更新机制与引用说明
 
