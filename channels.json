@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 11:10",
+ "updated": "2027-01-01 17:16",
  "total": 86,
  "alive": 85,
  "channels": [
@@ -650,11 +650,13 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16"
    ],
    "alive_urls": [
     "http://183.129.255.66:8480/hls/17/index.m3u8",
-    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16"
    ]
   },
   {
@@ -776,12 +778,14 @@
    "alive": true,
    "alive_sources": [
     "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws"
    ],
    "alive_urls": [
     "http://60.187.244.18:85/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws"
    ]
   },
   {
