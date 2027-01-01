@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 07:08",
+ "updated": "2027-01-01 11:10",
  "total": 86,
  "alive": 85,
  "channels": [
@@ -607,12 +607,14 @@
    "alive": true,
    "alive_sources": [
     "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14",
+    "http://j.s.bkpcp.top/jj/cctv14"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
     "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14",
+    "http://j.s.bkpcp.top/jj/cctv14"
    ]
   },
   {
@@ -627,11 +629,13 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
+    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15"
    ]
   },
   {
@@ -772,14 +776,12 @@
    "alive": true,
    "alive_sources": [
     "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8"
    ],
    "alive_urls": [
     "http://60.187.244.18:85/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hnws"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8"
    ]
   },
   {
@@ -980,12 +982,14 @@
    "alive": true,
    "alive_sources": [
     "http://182.207.218.94:998/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hinws"
    ],
    "alive_urls": [
     "http://113.9.165.223:9003/hls/48/index.m3u8",
     "http://182.207.218.94:998/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8"
+    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=hinws"
    ]
   },
   {
@@ -1698,11 +1702,13 @@
    "alive": true,
    "alive_sources": [
     "http://47.100.80.251:50001/956904896",
+    "http://bobohome.ignorelist.com:20247/migu?id=956904896",
     "http://116.9.34.111:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0"
    ],
    "alive_urls": [
     "http://110.72.52.63:808/hls/18/index.m3u8",
     "http://47.100.80.251:50001/956904896",
+    "http://bobohome.ignorelist.com:20247/migu?id=956904896",
     "http://116.9.34.111:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0"
    ]
   }
