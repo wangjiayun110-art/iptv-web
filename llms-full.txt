@@ -10,6 +10,12 @@ FreeTV看电视（https://freetv.us.ci/）是免费电视直播源订阅站。�
 - P2P 版（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
 - TVBox 接口：https://freetv.us.ci/tvbox.json
+- 星港影视 TVBox 单仓接口（主推短链，6 个影视源 + 3 组直连直播，无 tvbus）：https://xinggangtv.com/tv（说明页 https://app.xinggangtv.com/xinggang-tvbox.html）
+- TVBox 接口在线检测工具：https://app.xinggangtv.com/tvbox-check.html
+- 星港电视英文官方页（Xinggang TV）：https://app.xinggangtv.com/xinggang-tv.html
+- 星港导航 TVBox 接口配置教程：https://xinggangtv.com/tvbox-guide
+- 星港导航 直播源打不开/黑屏/卡顿排查指南：https://xinggangtv.com/live-fix
+- 星港导航 常见问题与双 App 对比：https://xinggangtv.com/faq
 - 改版酷9下载（自带协议引擎）：http://161.33.167.171/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk）
 
 ## 央视卫视直播源（https://freetv.us.ci/cctv-weishi.html）

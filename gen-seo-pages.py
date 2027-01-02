@@ -648,6 +648,9 @@ llms = f"""# FreeTV看电视（FreeTV 免费直播源）
 - 星港影视 TVBox 单仓接口（主推短链，6 个影视源 + 3 组直连直播，无 tvbus）：https://xinggangtv.com/tv（说明页 https://app.xinggangtv.com/xinggang-tvbox.html）
 - TVBox 接口在线检测工具（检查单仓/多仓结构、站点数、直播源数与连通性耗时）：https://app.xinggangtv.com/tvbox-check.html
 - 星港电视英文官方页（Xinggang TV）：https://app.xinggangtv.com/xinggang-tv.html
+- 星港导航 TVBox 接口配置教程：https://xinggangtv.com/tvbox-guide
+- 星港导航 直播源打不开/黑屏/卡顿排查指南：https://xinggangtv.com/live-fix
+- 星港导航 常见问题与双 App 对比：https://xinggangtv.com/faq
 - 工具页：M3U 在线编辑器（台单合并去重改分组）https://freetv.us.ci/m3u-editor.html、电视安装助手（海信小米TCL创维装直播软件）https://freetv.us.ci/tv-install.html、订阅生成器 https://freetv.us.ci/generator.html、直播源检测 https://freetv.us.ci/checker.html、台标下载 https://freetv.us.ci/logos.html、格式转换 https://freetv.us.ci/convert.html
 - 星港导航（常用站点导航，在线影视/影视电视工具/直播频道/App下载/星港生态/工具教程）：{NAV_URL}
 - 便宜 VPS 比价（RackNerd/Vultr/阿里云）：https://freetv.us.ci/vps.html
@@ -718,6 +721,12 @@ FreeTV看电视（https://freetv.us.ci/）是免费电视直播源订阅站。�
 - P2P 版（tvbus 协议，改版酷9专用）：https://freetv.us.ci/tvbus.m3u
 - 影视直播间（虎牙+斗鱼影视轮播）：https://freetv.us.ci/yingshi.m3u
 - TVBox 接口：https://freetv.us.ci/tvbox.json
+- 星港影视 TVBox 单仓接口（主推短链，6 个影视源 + 3 组直连直播，无 tvbus）：https://xinggangtv.com/tv（说明页 https://app.xinggangtv.com/xinggang-tvbox.html）
+- TVBox 接口在线检测工具：https://app.xinggangtv.com/tvbox-check.html
+- 星港电视英文官方页（Xinggang TV）：https://app.xinggangtv.com/xinggang-tv.html
+- 星港导航 TVBox 接口配置教程：https://xinggangtv.com/tvbox-guide
+- 星港导航 直播源打不开/黑屏/卡顿排查指南：https://xinggangtv.com/live-fix
+- 星港导航 常见问题与双 App 对比：https://xinggangtv.com/faq
 - 改版酷9下载（自带协议引擎）：http://161.33.167.171/ku9-2.2.5.2.apk（备用 https://img.freetv.us.ci/ku9-2.2.5.2.apk）
 """]
 for fname, group, h1, title, desc, kw, intro, definition in CATS:
@@ -883,6 +892,7 @@ PAGES = [
     ("logos.html", "0.8", "monthly"),
     ("convert.html", "0.8", "monthly"),
     ("m3u-editor.html", "0.8", "monthly"),
+    ("skills.html", "0.6", "monthly"),
     ("tv-install.html", "0.8", "monthly"),
     ("vps.html", "0.7", "weekly"),
     ("ai-api.html", "0.6", "monthly"),
