@@ -1200,7 +1200,7 @@
   {
    "group": "央视卫视",
    "name": "新疆卫视",
-   "url": "http://1.192.247.121:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "url": "http://112.99.193.34:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
    "logo": "https://img.freetv.us.ci/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png",
    "sources": [
     "http://122.141.60.94:8888/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -1214,7 +1214,7 @@
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8"
    ],
    "alive_urls": [
-    "http://1.192.247.121:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://112.99.193.34:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://122.141.60.94:8888/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://182.207.218.94:998/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8"

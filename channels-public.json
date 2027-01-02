@@ -624,7 +624,7 @@
  {
   "group": "央视卫视",
   "name": "新疆卫视",
-  "url": "http://1.192.247.121:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "url": "http://112.99.193.34:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
   "logo": "新疆卫视.png",
   "sources": [
    "http://122.141.60.94:8888/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0",
