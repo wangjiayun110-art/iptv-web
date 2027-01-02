@@ -198,7 +198,9 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://img.freetv.us.ci/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",厦门卫视
 http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://img.freetv.us.ci/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",吉林卫视
-http://1.192.247.121:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.11.239.36:808/hls/10/index.m3u8
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://img.freetv.us.ci/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",吉林卫视
+http://61.143.43.2:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://img.freetv.us.ci/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",吉林卫视
 http://101.66.194.149:85/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://img.freetv.us.ci/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",吉林卫视
@@ -256,9 +258,11 @@ http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid
 #EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E4%B8%9C%E7%BB%BC%E8%89%BA.png" group-title="央视卫视",山东综艺
 http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山西卫视
-http://1.192.247.121:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/SXWS/SXWS.m3u8
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山西卫视
+http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://img.freetv.us.ci/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",山西卫视
+http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广东卫视
 http://183.162.120.239:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://img.freetv.us.ci/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",广东卫视
@@ -322,8 +326,6 @@ https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",浙江卫视
 http://101.66.195.168:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",浙江卫视
-http://1.192.247.121:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",浙江卫视
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=zjws
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",浙江卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
@@ -338,19 +340,17 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://img.freetv.us.ci/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",海南卫视
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=hinws
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",深圳卫视
-http://110.241.189.123:808/hls/23/index.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",深圳卫视
-http://1.192.247.121:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",深圳卫视
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=szws
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://img.freetv.us.ci/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",深圳卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖北卫视
-http://1.192.247.121:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖北卫视
-http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+http://60.187.244.200:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖北卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖北卫视
+http://101.66.194.243:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://img.freetv.us.ci/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",湖南卫视
@@ -409,8 +409,6 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
 http://182.207.218.94:998/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://img.freetv.us.ci/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",青海卫视
 http://120.198.84.146:9901/tsfile/live/1057_1.m3u8
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://img.freetv.us.ci/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",青海卫视
-http://1.192.247.121:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://img.freetv.us.ci/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="央视卫视",青海卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
 #EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="https://img.freetv.us.ci/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="央视卫视",风云足球
