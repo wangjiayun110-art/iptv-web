@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02 11:14",
+ "updated": "2027-01-02 17:10",
  "total": 86,
- "alive": 84,
+ "alive": 85,
  "channels": [
   {
    "group": "央视卫视",
@@ -580,13 +580,11 @@
    "alive": true,
    "alive_sources": [
     "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13",
     "https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8",
     "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv13",
     "https://ldncctvwbcdks.v.kcdnvip.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?BR=td"
    ]
   },
@@ -604,14 +602,12 @@
    "alive": true,
    "alive_sources": [
     "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14",
-    "http://j.s.bkpcp.top/jj/cctv14"
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8",
     "http://120.198.86.251:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14",
-    "http://j.s.bkpcp.top/jj/cctv14"
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv14"
    ]
   },
   {
@@ -626,13 +622,11 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15"
+    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
    ],
    "alive_urls": [
     "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv15"
+    "http://101.66.198.104:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0"
    ]
   },
   {
@@ -647,11 +641,13 @@
    ],
    "alive": true,
    "alive_sources": [
-    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16"
    ],
    "alive_urls": [
     "http://183.129.255.66:8480/hls/17/index.m3u8",
-    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv16"
    ]
   },
   {
@@ -1501,9 +1497,14 @@
     "http://198.204.228.26/live/chchd.m3u8",
     "http://47.100.80.251:50001/952383261"
    ],
-   "alive": false,
-   "alive_sources": [],
-   "alive_urls": []
+   "alive": true,
+   "alive_sources": [
+    "http://k.061899.xyz/k.php?id=ymdy"
+   ],
+   "alive_urls": [
+    "http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub",
+    "http://k.061899.xyz/k.php?id=ymdy"
+   ]
   },
   {
    "group": "电影",

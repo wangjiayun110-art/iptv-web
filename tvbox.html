@@ -31,7 +31,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"TVBox 直播源接口怎么添加？","acceptedAnswer":{"@type":"Answer","text":"打开 TVBox，进入设置-配置地址，粘贴接口地址 https://freetv.us.ci/tvbox.json 后确认，返回首页进入直播即可选台观看；想连影视一起看，可以填星港影视单仓 https://xinggangtv.com/tv。"}},
-{"@type":"Question","name":"星港影视 TVBox 单仓是什么？和直播接口有什么区别？","acceptedAnswer":{"@type":"Answer","text":"星港影视单仓地址是 https://xinggangtv.com/tv，改为面向 TVBox / 影视仓 / OK影视 的三组直连直播（FreeTV 精选直连 84 台、星港电视港台频道 138 台、影视直播间 901 间，已去掉 P2P 组）和 6 个国内实测可播的影视点播站点（暴风、UKU、巨量、红牛、金鹰、光速），电影、剧集、综艺、动漫可以在 TVBox 里直接搜；只看 FreeTV 直播用 https://freetv.us.ci/tvbox.json 更轻。"}},
+{"@type":"Question","name":"星港影视 TVBox 单仓是什么？和直播接口有什么区别？","acceptedAnswer":{"@type":"Answer","text":"星港影视单仓地址是 https://xinggangtv.com/tv，改为面向 TVBox / 影视仓 / OK影视 的三组直连直播（FreeTV 精选直连 85 台、星港电视港台频道 138 台、影视直播间 901 间，已去掉 P2P 组）和 6 个国内实测可播的影视点播站点（暴风、UKU、巨量、红牛、金鹰、光速），电影、剧集、综艺、动漫可以在 TVBox 里直接搜；只看 FreeTV 直播用 https://freetv.us.ci/tvbox.json 更轻。"}},
 {"@type":"Question","name":"TVBox 接口里的直播源多久更新？","acceptedAnswer":{"@type":"Answer","text":"FreeTV 直播源每日自动检测，失效频道自动下线、新源自动加入，TVBox 每次打开都会拉取最新台单，无需手动更新接口。"}},
 {"@type":"Question","name":"TVBox 添加接口后直播打不开怎么办？","acceptedAnswer":{"@type":"Answer","text":"先在设置里清除缓存并重启应用；个别频道在部分网络下打不开属正常，可换同组其他频道；tvbox.json 仅含精选直连与影视直播间两组直连（P2P 请用改版酷9等直接订阅 https://freetv.us.ci/tvbus.m3u）。"}}
 ]}
@@ -76,12 +76,12 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <h2>接口地址（点复制）</h2>
 <div class="card">
 <h3>星港影视 TVBox 单仓（影视 + 直播）</h3>
-<p>适用于 TVBox、影视仓、OK影视等播放器。一个地址里既有 6 个国内实测可播的影视点播站点（暴风、UKU、巨量、红牛、金鹰、光速），也有三组直连直播（FreeTV 精选直连 84 台、星港电视港台频道 138 台、影视直播间 901 间），电影、剧集、综艺、动漫可以直接搜。<a href="xinggang-tvbox.html">单仓详情</a></p>
+<p>适用于 TVBox、影视仓、OK影视等播放器。一个地址里既有 6 个国内实测可播的影视点播站点（暴风、UKU、巨量、红牛、金鹰、光速），也有三组直连直播（FreeTV 精选直连 85 台、星港电视港台频道 138 台、影视直播间 901 间），电影、剧集、综艺、动漫可以直接搜。<a href="xinggang-tvbox.html">单仓详情</a></p>
 <div class="suburl"><input id="apiUrlXg" readonly value="https://xinggangtv.com/tv"><button onclick="copyUrl('apiUrlXg',this)">复制接口</button></div>
 </div>
 <div class="card" style="margin-top:16px">
 <h3>FreeTV TVBox 接口（纯直播）</h3>
-<p>只要直播、配置越轻越好，用这个。接口内含 2 个直连直播分组：精选直连 84 台、影视直播间（P2P 请直接订阅 <code>https://freetv.us.ci/tvbus.m3u</code>）。</p>
+<p>只要直播、配置越轻越好，用这个。接口内含 2 个直连直播分组：精选直连 85 台、影视直播间（P2P 请直接订阅 <code>https://freetv.us.ci/tvbus.m3u</code>）。</p>
 <div class="suburl"><input id="apiUrl" readonly value="https://freetv.us.ci/tvbox.json"><button onclick="copyUrl()">复制接口</button></div>
 </div>
 
@@ -96,7 +96,7 @@ footer{margin-top:44px;border-top:1px solid var(--border);padding-top:18px;color
 <h2>接口里有什么</h2>
 <div class="cards">
 <div class="card"><h3>星港影视单仓：6 个影视站</h3><p>暴风（新备用域）、UKU、巨量、红牛、金鹰、光速 6 个国内实测可播采集源，开放电影、剧集、综艺、动漫、短剧等常规分类，不开放成人分类。</p></div>
-<div class="card"><h3>精选直连 84 台</h3><p>央视卫视 76、港澳台 0、新闻 1、电影 3、纪录片 4。全部直连源，每日自动检测，死台自动下线。</p></div>
+<div class="card"><h3>精选直连 85 台</h3><p>央视卫视 76、港澳台 0、新闻 1、电影 4、纪录片 4。全部直连源，每日自动检测，死台自动下线。</p></div>
 <div class="card"><h3>P2P 独立订阅</h3><p>已从 <code>tvbox.json</code> 摘除；需要看 P2P 频道请用支持协议引擎的播放器（如改版酷9）直接订阅 <code>https://freetv.us.ci/tvbus.m3u</code>。</p></div>
 <div class="card"><h3>影视直播间</h3><p>虎牙+斗鱼影视类直播间约 990 间，每 3 小时自动更新验活，主播下播属正常。</p></div>
 </div>
