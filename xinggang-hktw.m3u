@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://freetv.us.ci/epg.xml" url-tvg="https://freetv.us.ci/epg.xml"
-# 星港电视 港台频道 · 生成于 2026-12-31 14:35 (Asia/Shanghai) · 共 138 个频道
+# 星港电视 港台频道 · 生成于 2027-01-02 10:21 (Asia/Shanghai) · 共 137 个频道
 # 频道与分组来自星港电视 App 台单，仅收录公开直连，反代或需代理的频道未收录。
 # 本站直播源收集自互联网公开资源，仅供学习交流测试，请在24小时内删除。
 #EXTINF:-1 tvg-id="RHK 31" tvg-name="RHK 31" tvg-logo="https://img.freetv.us.ci/RHK31.png" group-title="港澳台",RHK 31
@@ -240,8 +240,6 @@ https://cdn.qd.je/163189/chu
 https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" tvg-logo="https://img.freetv.us.ci/%E6%BE%B3%E8%A7%86%E6%BE%B3%E9%97%A8.png" group-title="新台",澳视澳门
 https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8
-#EXTINF:-1 tvg-id="耀才财经" tvg-name="耀才财经" tvg-logo="https://img.freetv.us.ci/%E8%80%80%E6%89%8D%E8%B4%A2%E7%BB%8F.png" group-title="新台",耀才财经
-https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 #EXTINF:-1 tvg-id="美亚C+" tvg-name="美亚C+" tvg-logo="" group-title="新台",美亚C+
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 #EXTINF:-1 tvg-id="龙华电影" tvg-name="龙华电影" tvg-logo="https://img.freetv.us.ci/%E9%BE%99%E5%8D%8E%E7%94%B5%E5%BD%B1.png" group-title="港台",龙华电影
